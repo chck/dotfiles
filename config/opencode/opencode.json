@@ -1,35 +1,72 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "model": "ollama/qwen3.6:35b-a3b-coding",
-  "provider": {
+  "agents": {
+    "title": {
+      "model": "ollama/local-title"
+    }
+  },
+  "providers": {
     "ollama": {
-      "npm": "@ai-sdk/openai-compatible",
+      "package": "@opencode/ai/providers/openai-compatible",
       "name": "Ollama (local)",
-      "options": {
-        "baseURL": "http://localhost:11434/v1"
+      "settings": {
+        "baseURL": "http://127.0.0.1:11434/v1"
+      },
+      "compatibility": {
+        "maxTokensField": "max_tokens"
+      },
+      "body": {
+        "reasoning_effort": "none",
+        "max_tokens": 8192
       },
       "models": {
         "qwen3.6:35b-a3b-coding": {
-          "name": "qwen3.6 35B-A3B coding",
-          "tool_call": true,
-          "reasoning": true,
-          "attachment": true,
-          "temperature": true,
+          "name": "Qwen3.6 35B-A3B coding",
+          "capabilities": {
+            "tools": true,
+            "reasoning": {
+              "supported": true,
+              "toggle": true
+            }
+          },
           "limit": {
             "context": 131072,
-            "output": 32768
+            "output": 8192
+          },
+          "variants": [
+            {
+              "id": "thinking",
+              "body": {
+                "reasoning_effort": "low"
+              }
+            }
+          ]
+        },
+        "local-title": {
+          "modelID": "qwen3.6:35b-a3b-coding",
+          "name": "Local title (bounded)",
+          "body": {
+            "reasoning_effort": "none",
+            "max_tokens": 256
+          },
+          "limit": {
+            "context": 131072,
+            "output": 256
           }
         }
       }
     }
   },
   "mcp": {
-    "claude-mem": {
-      "type": "local",
-      "command": [
-        "{env:HOME}/.local/share/mise/installs/bun/latest/bin/bun",
-        "{env:HOME}/.config/claude/plugins/marketplaces/thedotmack/plugin/scripts/mcp-server.cjs"
-      ]
+    "servers": {
+      "claude-mem": {
+        "type": "local",
+        "command": [
+          "{env:HOME}/.local/share/mise/installs/bun/latest/bin/bun",
+          "{env:HOME}/.config/claude/plugins/marketplaces/thedotmack/plugin/scripts/mcp-server.cjs"
+        ]
+      }
     }
   }
 }
