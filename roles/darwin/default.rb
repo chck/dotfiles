@@ -140,7 +140,6 @@ include_cookbook 'ngrok'
 include_cookbook 'telnet'
 include_cookbook 'wget'
 include_cookbook 'monolith'
-include_cookbook 'cloudflare-warp'
 
 # --- security ---
 include_cookbook 'yubico-authenticator'
