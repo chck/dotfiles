@@ -24,6 +24,12 @@ run() {
   "$@" || failed+=("$*")
 }
 
+# Private tap formulae download release assets through the GitHub API and need
+# a token. Borrow gh's login for this process only; nothing is written to disk.
+if [[ -z ${HOMEBREW_GITHUB_API_TOKEN:-} ]] && command -v gh > /dev/null 2>&1; then
+  export HOMEBREW_GITHUB_API_TOKEN="$(gh auth token 2> /dev/null)"
+fi
+
 case "$(uname)" in
   Darwin)
     # Bare `brew upgrade` already covers outdated casks, and Homebrew runs its
