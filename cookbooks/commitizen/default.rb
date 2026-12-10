@@ -4,7 +4,10 @@
 # config/.zsh/lib/languages.zsh, so every pnpm call below prepends it itself.
 # `pnpm ls -g` needs it too: without it the guard exits non-zero and the install
 # runs on every provision.
-pnpm_env = %(PATH="$HOME/Library/pnpm/bin:$PATH")
+# pnpm itself comes from mise, whose shims dir is only on PATH in a shell that ran
+# `mise activate`. A fresh machine provisions from a shell without it, so the
+# shims dir is prepended too or `pnpm` is "command not found".
+pnpm_env = %(PATH="$HOME/.local/share/mise/shims:$HOME/Library/pnpm/bin:$PATH")
 
 execute "#{pnpm_env} pnpm i -g commitizen" do
   not_if "#{pnpm_env} pnpm ls -g --depth=0 | grep commitizen"
