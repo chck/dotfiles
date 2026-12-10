@@ -197,8 +197,12 @@ when 'darwin'
   # agent jump to a definition instead of pulling a whole file into a context
   # that is re-read every turn. Declared here because `claude plugins install`
   # rewrites settings.json, which is merged from the tracked file.
+  #
+  # The marketplace is refreshed first: the copy cloned when Claude Code was
+  # first run can predate these plugins, and install then fails with
+  # `Plugin ... not found in marketplace`.
   ['pyright-lsp', 'typescript-lsp'].each do |lsp|
-    execute "mise exec -- claude plugins install #{lsp}@claude-plugins-official --scope user" do
+    execute "mise exec -- claude plugins marketplace update claude-plugins-official && mise exec -- claude plugins install #{lsp}@claude-plugins-official --scope user" do
       not_if {
         f = File.expand_path('~/.config/claude/plugins/installed_plugins.json')
         File.exist?(f) && File.read(f).include?("#{lsp}@claude-plugins-official")
