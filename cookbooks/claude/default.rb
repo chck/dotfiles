@@ -58,14 +58,14 @@ when 'darwin'
   # settings.json already enables "claude-code-wakatime@wakatime": true.
   # The API key lives in ~/.wakatime.cfg (secret, not managed here) — the plugin
   # prompts for it on first run, and wakatime-cli self-installs to ~/.wakatime/.
-  execute 'claude plugins marketplace add https://github.com/wakatime/claude-code-wakatime.git' do
+  execute 'mise exec -- claude plugins marketplace add https://github.com/wakatime/claude-code-wakatime.git' do
     not_if {
       f = File.expand_path('~/.config/claude/plugins/known_marketplaces.json')
       File.exist?(f) && File.read(f).include?('"wakatime"')
     }
   end
 
-  execute 'claude plugins install claude-code-wakatime@wakatime --scope user' do
+  execute 'mise exec -- claude plugins install claude-code-wakatime@wakatime --scope user' do
     not_if {
       f = File.expand_path('~/.config/claude/plugins/installed_plugins.json')
       File.exist?(f) && File.read(f).include?('claude-code-wakatime@wakatime')
@@ -105,14 +105,14 @@ when 'darwin'
   execute 'mise exec -- apm install -g --only apm'
 
   # thedotmack/claude-mem: persistent memory plugin for Claude Code.
-  execute 'claude plugins marketplace add https://github.com/thedotmack/claude-mem.git' do
+  execute 'mise exec -- claude plugins marketplace add https://github.com/thedotmack/claude-mem.git' do
     not_if {
       f = File.expand_path('~/.config/claude/plugins/known_marketplaces.json')
       File.exist?(f) && File.read(f).include?('"thedotmack"')
     }
   end
 
-  execute 'claude plugins install claude-mem@thedotmack --scope user' do
+  execute 'mise exec -- claude plugins install claude-mem@thedotmack --scope user' do
     not_if {
       f = File.expand_path('~/.config/claude/plugins/installed_plugins.json')
       File.exist?(f) && File.read(f).include?('claude-mem@thedotmack')
@@ -126,14 +126,14 @@ when 'darwin'
   # settings.json already enables "diagram-design@diagram-design": true.
   # PNG export additionally needs Playwright (`pip install playwright &&
   # playwright install chromium`); HTML and SVG output need nothing.
-  execute 'claude plugins marketplace add https://github.com/cathrynlavery/diagram-design.git' do
+  execute 'mise exec -- claude plugins marketplace add https://github.com/cathrynlavery/diagram-design.git' do
     not_if {
       f = File.expand_path('~/.config/claude/plugins/known_marketplaces.json')
       File.exist?(f) && File.read(f).include?('"diagram-design"')
     }
   end
 
-  execute 'claude plugins install diagram-design@diagram-design --scope user' do
+  execute 'mise exec -- claude plugins install diagram-design@diagram-design --scope user' do
     not_if {
       f = File.expand_path('~/.config/claude/plugins/installed_plugins.json')
       File.exist?(f) && File.read(f).include?('diagram-design@diagram-design')
@@ -148,14 +148,14 @@ when 'darwin'
   # `node`, which mise provides (config/mise/config.toml).
   # Only the MIT plugin is installed here — not the BSL-1.1 `@caveman-ai/cli`
   # proxy, which would route every provider call through a local process.
-  execute 'claude plugins marketplace add https://github.com/JuliusBrussee/caveman.git' do
+  execute 'mise exec -- claude plugins marketplace add https://github.com/JuliusBrussee/caveman.git' do
     not_if {
       f = File.expand_path('~/.config/claude/plugins/known_marketplaces.json')
       File.exist?(f) && File.read(f).include?('"caveman"')
     }
   end
 
-  execute 'claude plugins install caveman@caveman --scope user' do
+  execute 'mise exec -- claude plugins install caveman@caveman --scope user' do
     not_if {
       f = File.expand_path('~/.config/claude/plugins/installed_plugins.json')
       File.exist?(f) && File.read(f).include?('caveman@caveman')
@@ -173,14 +173,14 @@ when 'darwin'
   # wrong answer in testing) and `generic` (the catch-all truncator).
   # `disabled_processors` is deliberately only honoured from the global config,
   # never from a repository, so it belongs here rather than in a project file.
-  execute 'claude plugins marketplace add anthropics/claude-plugins-community' do
+  execute 'mise exec -- claude plugins marketplace add anthropics/claude-plugins-community' do
     not_if {
       f = File.expand_path('~/.config/claude/plugins/known_marketplaces.json')
       File.exist?(f) && File.read(f).include?('claude-plugins-community')
     }
   end
 
-  execute 'claude plugins install token-saver --scope user' do
+  execute 'mise exec -- claude plugins install token-saver --scope user' do
     not_if {
       f = File.expand_path('~/.config/claude/plugins/installed_plugins.json')
       File.exist?(f) && File.read(f).include?('token-saver@claude-community')
@@ -198,7 +198,7 @@ when 'darwin'
   # that is re-read every turn. Declared here because `claude plugins install`
   # rewrites settings.json, which is merged from the tracked file.
   ['pyright-lsp', 'typescript-lsp'].each do |lsp|
-    execute "claude plugins install #{lsp}@claude-plugins-official --scope user" do
+    execute "mise exec -- claude plugins install #{lsp}@claude-plugins-official --scope user" do
       not_if {
         f = File.expand_path('~/.config/claude/plugins/installed_plugins.json')
         File.exist?(f) && File.read(f).include?("#{lsp}@claude-plugins-official")
