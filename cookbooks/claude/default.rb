@@ -198,9 +198,18 @@ when 'darwin'
   # that is re-read every turn. Declared here because `claude plugins install`
   # rewrites settings.json, which is merged from the tracked file.
   #
-  # The marketplace is refreshed first: the copy cloned when Claude Code was
-  # first run can predate these plugins, and install then fails with
+  # The marketplace is registered explicitly: a fresh machine lists the built-in
+  # one as `anthropic-plugin-directory`, so `claude-plugins-official` does not
+  # exist until it is added. It is then refreshed before each install, because a
+  # copy cloned earlier can predate these plugins and install fails with
   # `Plugin ... not found in marketplace`.
+  execute 'mise exec -- claude plugins marketplace add anthropics/claude-plugins-official' do
+    not_if {
+      f = File.expand_path('~/.config/claude/plugins/known_marketplaces.json')
+      File.exist?(f) && File.read(f).include?('"claude-plugins-official"')
+    }
+  end
+
   ['pyright-lsp', 'typescript-lsp'].each do |lsp|
     execute "mise exec -- claude plugins marketplace update claude-plugins-official && mise exec -- claude plugins install #{lsp}@claude-plugins-official --scope user" do
       not_if {
