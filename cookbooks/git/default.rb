@@ -78,7 +78,3 @@ EOS
 else
   raise NotImplementedError
 end
-
-execute 'gh extension install github/gh-copilot' do
-  not_if 'gh extension list | grep github/gh-copilot'
-end
