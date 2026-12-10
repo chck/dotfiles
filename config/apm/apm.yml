@@ -41,14 +41,14 @@ dependencies:
     # reports it as installable either way, so it will not catch the mistake).
     # The ghq layout makes this path reproducible across machines.
     - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-    # ibelick/ui-skills — design-engineer skills (MIT)
-    - ibelick/ui-skills/skills/baseline-ui
-    - ibelick/ui-skills/skills/create-design-md
-    - ibelick/ui-skills/skills/fixing-accessibility
-    - ibelick/ui-skills/skills/fixing-metadata
-    - ibelick/ui-skills/skills/fixing-motion-performance
-    - ibelick/ui-skills/skills/improve-ui
-    - ibelick/ui-skills/skills/ui-skills-root
+    # ibelick/skills — design-engineer skills (MIT)
+    - ibelick/skills/skills/baseline-ui
+    - ibelick/skills/skills/create-design-md
+    - ibelick/skills/skills/fixing-accessibility
+    - ibelick/skills/skills/fixing-metadata
+    - ibelick/skills/skills/fixing-motion-performance
+    - ibelick/skills/skills/improve-ui
+    - ibelick/skills/skills/ui-skills-root
     # anthropics/skills
     - anthropics/skills/skills/frontend-design
     # vercel-labs/skills — find-skills, the `npx skills` discovery skill (MIT)
@@ -73,7 +73,6 @@ dependencies:
     - mattpocock/skills/skills/engineering/domain-modeling
     - mattpocock/skills/skills/engineering/prototype
     - mattpocock/skills/skills/engineering/research
-    - mattpocock/skills/skills/engineering/resolving-merge-conflicts
     - mattpocock/skills/skills/engineering/tdd
     # vercel-labs/agent-browser — browser automation CLI skill, paired with
     # cookbooks/agent-browser (Apache-2.0). The skill is a discovery stub; the

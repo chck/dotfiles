@@ -72,7 +72,7 @@ when 'darwin'
     }
   end
 
-  # Third-party skills (ibelick/ui-skills, anthropics/skills) are declared in
+  # Third-party skills (ibelick/skills, anthropics/skills) are declared in
   # config/apm/apm.yml and deployed by apm, which is installed via mise, to
   # ~/.config/claude/skills/ for Claude Code and ~/.agents/skills/ for the other
   # agents — one directory per target declared in that manifest. This replaced
