@@ -3,16 +3,19 @@ url_prefix = "https://github.com/bcicen/ctop/releases/download/v#{version}/ctop-
 
 case node[:platform]
 when 'darwin'
-  url = "#{url_prefix}-darwin-amd64"
+  # Not github_binary: /usr/local/bin is root-owned on Apple Silicon, so its
+  # sudo-less mv fails, and the release only ships a darwin-amd64 binary.
+  execute 'brew install ctop' do
+    not_if 'which ctop'
+  end
 when 'ubuntu'
-  url = "#{url_prefix}-linux-amd64"
+  github_binary 'ctop' do
+    raw_url "#{url_prefix}-linux-amd64"
+  end
 when 'redhat'
-  url = "#{url_prefix}-linux-arm64"
+  github_binary 'ctop' do
+    raw_url "#{url_prefix}-linux-arm64"
+  end
 else
   raise NotImplementedError
 end
-
-github_binary 'ctop' do
-  raw_url url
-end
-
