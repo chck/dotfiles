@@ -84,9 +84,11 @@ when 'darwin'
     }
   end
 
+  # Query only the target marketplace: listing all plugins can wait on unrelated
+  # remote catalogs, blocking every install guard and the rest of provisioning.
   execute "#{codex_cli} plugin add personal-skills@chck" do
     not_if {
-      `#{codex_cli} plugin list 2>/dev/null`.include?('personal-skills@chck')
+      `#{codex_cli} plugin list --marketplace chck 2>/dev/null`.include?('personal-skills@chck')
     }
   end
 
@@ -100,7 +102,7 @@ when 'darwin'
 
   execute "#{codex_cli} plugin add codex-cli-wakatime@wakatime" do
     not_if {
-      `#{codex_cli} plugin list 2>/dev/null`.include?('codex-cli-wakatime@wakatime')
+      `#{codex_cli} plugin list --marketplace wakatime 2>/dev/null`.include?('codex-cli-wakatime@wakatime')
     }
   end
 
@@ -114,7 +116,7 @@ when 'darwin'
 
   execute "#{codex_cli} plugin add diagram-design@diagram-design" do
     not_if {
-      `#{codex_cli} plugin list 2>/dev/null`.include?('diagram-design@diagram-design')
+      `#{codex_cli} plugin list --marketplace diagram-design 2>/dev/null`.include?('diagram-design@diagram-design')
     }
   end
 
@@ -161,7 +163,7 @@ when 'darwin'
   ].each do |plugin|
     execute "#{codex_cli} plugin add #{plugin}" do
       not_if {
-        `#{codex_cli} plugin list 2>/dev/null`.include?(plugin)
+        `#{codex_cli} plugin list --marketplace #{plugin.split('@').last} 2>/dev/null`.include?(plugin)
       }
     end
   end
