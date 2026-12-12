@@ -206,6 +206,7 @@ include_cookbook 'font-jetbrains-mono-nerd-font'
 # --- system / hardware ---
 include_cookbook 'macfuse'
 include_cookbook 'puremac'
+include_cookbook 'mole'
 include_cookbook 'geekbench'
 
 # --- desktop apps ---
