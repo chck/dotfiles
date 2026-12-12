@@ -1,6 +1,6 @@
 case node[:platform]
 when 'darwin'
-  execute 'brew trust --formula quarylabs/quary/sqruff && brew install quarylabs/quary/sqruff' do
+  execute 'brew install sqruff' do
     not_if "which sqruff"
   end
 else
