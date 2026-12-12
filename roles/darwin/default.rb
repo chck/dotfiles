@@ -19,7 +19,6 @@ include_cookbook 'mise'
 include_cookbook 'aqua'
 include_cookbook 'rust'
 include_cookbook 'mas'
-include_cookbook 'touchid-sudo'
 
 # --- browsers ---
 # Early on purpose: the run is sequential, so installing browsers up front lets
