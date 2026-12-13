@@ -98,8 +98,8 @@ when 'darwin'
   # A copy and not a symlink: apm rewrites the lock by replacing the file, even on
   # a run that changes nothing, so a symlink would be swapped for a real file on
   # the first install and the repository copy would go stale unnoticed. For the
-  # same reason this never overwrites an existing lock. After `apm update`, copy
-  # ~/.apm/apm.lock.yaml back to config/apm/apm.lock.yaml and commit it.
+  # same reason this never overwrites an existing lock. `apm-lock` (cookbooks/apm-lock)
+  # runs the update and copies the lock back to config/apm/apm.lock.yaml.
   apm_lock = File.join(dotfiles_root, 'config/apm/apm.lock.yaml')
 
   execute "cp #{apm_lock} ~/.apm/apm.lock.yaml" do

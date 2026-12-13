@@ -12,7 +12,8 @@
 # The versions apm resolved are recorded in apm.lock.yaml next to this file. It is
 # copied to ~/.apm/ on a machine that has none (cookbooks/claude), never linked:
 # apm replaces its lock file on every run, which would turn a symlink into a plain
-# file. After `apm update`, copy ~/.apm/apm.lock.yaml back here and commit it.
+# file. Run `apm-lock` to update the skills and copy the lock back, then commit it.
+# Do not pin an entry with `#sha`: `apm update` refuses to run while one exists.
 name: chck-dotfiles
 version: 1.0.0
 description: Agent skills for chck/dotfiles
@@ -98,16 +99,17 @@ dependencies:
     # fall back to the default without it. `arena` and `show-me-your-work`
     # also cite a few `principle-*` skills in passing ("per the X principle"); those
     # are one-line hints and are left out too. `arena`, `how`, `why` and `unslop`
-    # are dependencies of `blast-radius` and `architect`. Pinned to one commit so
-    # an upstream change is a reviewed diff here.
-    - backnotprop/pstack/skills/blast-radius#a1940ee2ebf6759bf801878b114f895d40dd0e50
-    - backnotprop/pstack/skills/architect#a1940ee2ebf6759bf801878b114f895d40dd0e50
-    - backnotprop/pstack/skills/principle-prove-it-works#a1940ee2ebf6759bf801878b114f895d40dd0e50
-    - backnotprop/pstack/skills/show-me-your-work#a1940ee2ebf6759bf801878b114f895d40dd0e50
-    - backnotprop/pstack/skills/arena#a1940ee2ebf6759bf801878b114f895d40dd0e50
-    - backnotprop/pstack/skills/how#a1940ee2ebf6759bf801878b114f895d40dd0e50
-    - backnotprop/pstack/skills/why#a1940ee2ebf6759bf801878b114f895d40dd0e50
-    - backnotprop/pstack/skills/unslop#a1940ee2ebf6759bf801878b114f895d40dd0e50
+    # are dependencies of `blast-radius` and `architect`. Not pinned with `#sha`:
+    # `apm update` refuses to run while any entry carries one. The commit is held
+    # by apm.lock.yaml, so an upstream change shows up as a diff there.
+    - backnotprop/pstack/skills/blast-radius
+    - backnotprop/pstack/skills/architect
+    - backnotprop/pstack/skills/principle-prove-it-works
+    - backnotprop/pstack/skills/show-me-your-work
+    - backnotprop/pstack/skills/arena
+    - backnotprop/pstack/skills/how
+    - backnotprop/pstack/skills/why
+    - backnotprop/pstack/skills/unslop
   # Context7 is registered in the apm MCP registry and can be deployed to each
   # target. MCP entries are registry-resolved by apm, even when a URL is also
   # supplied, so keep unregistered servers out of this manifest.

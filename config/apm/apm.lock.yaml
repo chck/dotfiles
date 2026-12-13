@@ -198,7 +198,6 @@ dependencies:
   name: architect
   host: github.com
   resolved_commit: a1940ee2ebf6759bf801878b114f895d40dd0e50
-  resolved_ref: a1940ee2ebf6759bf801878b114f895d40dd0e50
   version: unknown
   virtual_path: skills/architect
   is_virtual: true
@@ -220,7 +219,6 @@ dependencies:
   name: arena
   host: github.com
   resolved_commit: a1940ee2ebf6759bf801878b114f895d40dd0e50
-  resolved_ref: a1940ee2ebf6759bf801878b114f895d40dd0e50
   version: unknown
   virtual_path: skills/arena
   is_virtual: true
@@ -242,7 +240,6 @@ dependencies:
   name: blast-radius
   host: github.com
   resolved_commit: a1940ee2ebf6759bf801878b114f895d40dd0e50
-  resolved_ref: a1940ee2ebf6759bf801878b114f895d40dd0e50
   version: unknown
   virtual_path: skills/blast-radius
   is_virtual: true
@@ -264,7 +261,6 @@ dependencies:
   name: how
   host: github.com
   resolved_commit: a1940ee2ebf6759bf801878b114f895d40dd0e50
-  resolved_ref: a1940ee2ebf6759bf801878b114f895d40dd0e50
   version: unknown
   virtual_path: skills/how
   is_virtual: true
@@ -286,7 +282,6 @@ dependencies:
   name: principle-prove-it-works
   host: github.com
   resolved_commit: a1940ee2ebf6759bf801878b114f895d40dd0e50
-  resolved_ref: a1940ee2ebf6759bf801878b114f895d40dd0e50
   version: unknown
   virtual_path: skills/principle-prove-it-works
   is_virtual: true
@@ -308,7 +303,6 @@ dependencies:
   name: show-me-your-work
   host: github.com
   resolved_commit: a1940ee2ebf6759bf801878b114f895d40dd0e50
-  resolved_ref: a1940ee2ebf6759bf801878b114f895d40dd0e50
   version: unknown
   virtual_path: skills/show-me-your-work
   is_virtual: true
@@ -338,7 +332,6 @@ dependencies:
   name: unslop
   host: github.com
   resolved_commit: a1940ee2ebf6759bf801878b114f895d40dd0e50
-  resolved_ref: a1940ee2ebf6759bf801878b114f895d40dd0e50
   version: unknown
   virtual_path: skills/unslop
   is_virtual: true
@@ -360,7 +353,6 @@ dependencies:
   name: why
   host: github.com
   resolved_commit: a1940ee2ebf6759bf801878b114f895d40dd0e50
-  resolved_ref: a1940ee2ebf6759bf801878b114f895d40dd0e50
   version: unknown
   virtual_path: skills/why
   is_virtual: true

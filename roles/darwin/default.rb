@@ -72,6 +72,7 @@ include_cookbook 'datagrip'
 
 # --- AI agents ---
 include_cookbook 'claude'
+include_cookbook 'apm-lock'
 include_cookbook 'gemini'
 include_cookbook 'codex'
 include_cookbook 'opencode'
