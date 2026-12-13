@@ -91,9 +91,11 @@ dependencies:
     # above cover them, and `poteto-mode` with the other `principle-*` skills is
     # left out because it would compete with the terse style in config/AGENTS.md.
     # The skills that name `poteto-mode` only use it to pick subagent effort and
-    # fall back to the default without it. `arena`, `how`, `why` and `unslop` are
-    # dependencies of `blast-radius` and `architect`. Pinned to one commit, like
-    # obsidian-vault's apm.yml, so an upstream change is a reviewed diff here.
+    # fall back to the default without it. `arena` and `show-me-your-work`
+    # also cite a few `principle-*` skills in passing ("per the X principle"); those
+    # are one-line hints and are left out too. `arena`, `how`, `why` and `unslop`
+    # are dependencies of `blast-radius` and `architect`. Pinned to one commit so
+    # an upstream change is a reviewed diff here.
     - backnotprop/pstack/skills/blast-radius#a1940ee2ebf6759bf801878b114f895d40dd0e50
     - backnotprop/pstack/skills/architect#a1940ee2ebf6759bf801878b114f895d40dd0e50
     - backnotprop/pstack/skills/principle-prove-it-works#a1940ee2ebf6759bf801878b114f895d40dd0e50

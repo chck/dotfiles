@@ -82,11 +82,14 @@ src/app_name
   makes the first one say to run the skill without asking.
 
 ## Verification
-- Before non-trivial implementation, run the `architect` skill to sketch types,
+- The pstack skills below set `disable-model-invocation: true`: the agent cannot
+  start them itself. Suggest the slash command to the user at the moment it applies,
+  and follow the skill once the user has run it
+- Before non-trivial implementation, suggest `/architect` to sketch types,
   signatures and module layout first
-- When reviewing a diff, run the `blast-radius` skill on top of the `review` skill
+- When reviewing a diff, suggest `/blast-radius` on top of the `review` skill
   to find what the change could break outside the diff
-- Before declaring work done, follow the `principle-prove-it-works` skill: check
+- Before declaring work done, suggest `/principle-prove-it-works`: check
   the real artifact, not a proxy
 - `poteto-mode` is deliberately not installed; ignore its mentions inside pstack skills
 
