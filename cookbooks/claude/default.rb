@@ -93,6 +93,20 @@ when 'darwin'
     force true
   end
 
+  # Seed the lock on a machine that has none, so a fresh Mac resolves every
+  # dependency to the commit recorded in the repository instead of to the latest.
+  # A copy and not a symlink: apm rewrites the lock by replacing the file, even on
+  # a run that changes nothing, so a symlink would be swapped for a real file on
+  # the first install and the repository copy would go stale unnoticed. For the
+  # same reason this never overwrites an existing lock. After `apm update`, copy
+  # ~/.apm/apm.lock.yaml back to config/apm/apm.lock.yaml and commit it.
+  apm_lock = File.join(dotfiles_root, 'config/apm/apm.lock.yaml')
+
+  execute "cp #{apm_lock} ~/.apm/apm.lock.yaml" do
+    only_if "test -f #{apm_lock}"
+    not_if 'test -f ~/.apm/apm.lock.yaml'
+  end
+
   # Runs on every provision so newly declared skills are picked up. Goes through
   # `mise exec` because apm is a mise-managed shim and mitamae's /bin/sh does not
   # have the shim directory on PATH.

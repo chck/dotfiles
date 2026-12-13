@@ -1,0 +1,3980 @@
+lockfile_version: '1'
+generated_at: '2026-12-13T15:45:53.326882+00:00'
+apm_version: 0.28.0
+dependencies:
+- repo_url: _local/personal-skills
+  name: personal-skills
+  version: 1.3.0
+  package_type: marketplace_plugin
+  deployed_files:
+  - .agents/skills/add-cookbook
+  - .agents/skills/add-cookbook/SKILL.md
+  - .agents/skills/commit
+  - .agents/skills/commit/SKILL.md
+  - .agents/skills/git-wt
+  - .agents/skills/git-wt/SKILL.md
+  - .agents/skills/init-agents-repo
+  - .agents/skills/init-agents-repo/SKILL.md
+  - .agents/skills/init-infra
+  - .agents/skills/init-infra/SKILL.md
+  - .agents/skills/pr-map
+  - .agents/skills/pr-map/SKILL.md
+  - .agents/skills/pr-map/references/png-diagram.md
+  - .agents/skills/pr-map/references/reviewer-mode.md
+  - .agents/skills/pr-map/references/staleness.md
+  - .agents/skills/pr-map/scripts/_refs.py
+  - .agents/skills/pr-map/scripts/_stale.py
+  - .agents/skills/pr-map/scripts/check-model.py
+  - .agents/skills/pr-map/scripts/check-refs.py
+  - .agents/skills/pr-map/scripts/link-refs.py
+  - .agents/skills/pr-map/scripts/nudge.py
+  - .agents/skills/pr-map/scripts/publish-asset.sh
+  - .agents/skills/pr-map/scripts/rasterize.py
+  - .agents/skills/pr-map/scripts/render-section.py
+  - .agents/skills/pr-map/scripts/stale-check.py
+  - .agents/skills/pr-map/scripts/verify-evidence.py
+  - .agents/skills/review-pr-comments
+  - .agents/skills/review-pr-comments/SKILL.md
+  - .agents/skills/session-grep
+  - .agents/skills/session-grep/SKILL.md
+  - .agents/skills/session-grep/exclude.conf
+  - .agents/skills/session-grep/scripts/search.sh
+  - .agents/skills/skill-audit
+  - .agents/skills/skill-audit/SKILL.md
+  - .agents/skills/skill-audit/scripts/collect.sh
+  - .agents/skills/work-digest
+  - .agents/skills/work-digest/SKILL.md
+  - .agents/skills/work-digest/scripts/collect.sh
+  - .config/claude/skills/add-cookbook
+  - .config/claude/skills/add-cookbook/SKILL.md
+  - .config/claude/skills/commit
+  - .config/claude/skills/commit/SKILL.md
+  - .config/claude/skills/git-wt
+  - .config/claude/skills/git-wt/SKILL.md
+  - .config/claude/skills/init-agents-repo
+  - .config/claude/skills/init-agents-repo/SKILL.md
+  - .config/claude/skills/init-infra
+  - .config/claude/skills/init-infra/SKILL.md
+  - .config/claude/skills/pr-explainer
+  - .config/claude/skills/pr-explainer/SKILL.md
+  - .config/claude/skills/pr-explainer/references/reviewer-mode.md
+  - .config/claude/skills/pr-explainer/scripts/_refs.py
+  - .config/claude/skills/pr-explainer/scripts/_stale.py
+  - .config/claude/skills/pr-explainer/scripts/check-model.py
+  - .config/claude/skills/pr-explainer/scripts/check-refs.py
+  - .config/claude/skills/pr-explainer/scripts/link-refs.py
+  - .config/claude/skills/pr-explainer/scripts/nudge.py
+  - .config/claude/skills/pr-explainer/scripts/publish-asset.sh
+  - .config/claude/skills/pr-explainer/scripts/rasterize.py
+  - .config/claude/skills/pr-explainer/scripts/stale-check.py
+  - .config/claude/skills/pr-map
+  - .config/claude/skills/pr-map/SKILL.md
+  - .config/claude/skills/pr-map/references/png-diagram.md
+  - .config/claude/skills/pr-map/references/reviewer-mode.md
+  - .config/claude/skills/pr-map/references/staleness.md
+  - .config/claude/skills/pr-map/scripts/__pycache__/_refs.cpython-314.pyc
+  - .config/claude/skills/pr-map/scripts/__pycache__/_refs.cpython-315.pyc
+  - .config/claude/skills/pr-map/scripts/__pycache__/_stale.cpython-314.pyc
+  - .config/claude/skills/pr-map/scripts/__pycache__/_stale.cpython-315.pyc
+  - .config/claude/skills/pr-map/scripts/_refs.py
+  - .config/claude/skills/pr-map/scripts/_stale.py
+  - .config/claude/skills/pr-map/scripts/check-model.py
+  - .config/claude/skills/pr-map/scripts/check-refs.py
+  - .config/claude/skills/pr-map/scripts/link-refs.py
+  - .config/claude/skills/pr-map/scripts/nudge.py
+  - .config/claude/skills/pr-map/scripts/publish-asset.sh
+  - .config/claude/skills/pr-map/scripts/rasterize.py
+  - .config/claude/skills/pr-map/scripts/render-section.py
+  - .config/claude/skills/pr-map/scripts/stale-check.py
+  - .config/claude/skills/pr-map/scripts/verify-evidence.py
+  - .config/claude/skills/review-pr-comments
+  - .config/claude/skills/review-pr-comments/SKILL.md
+  - .config/claude/skills/session-grep
+  - .config/claude/skills/session-grep/SKILL.md
+  - .config/claude/skills/session-grep/exclude.conf
+  - .config/claude/skills/session-grep/scripts/search.sh
+  - .config/claude/skills/skill-audit
+  - .config/claude/skills/skill-audit/SKILL.md
+  - .config/claude/skills/skill-audit/scripts/collect.sh
+  - .config/claude/skills/work-digest
+  - .config/claude/skills/work-digest/SKILL.md
+  - .config/claude/skills/work-digest/scripts/collect.sh
+  deployed_file_hashes:
+    .agents/skills/add-cookbook/SKILL.md: sha256:89f9b4fd6ada5428498ca07fbf44ac5fe743f78584a73378b27d14d10d8dbe28
+    .agents/skills/commit/SKILL.md: sha256:ccebb3c290b3eda1f639161ec2e2e8a96c77ecd1a8aa55892ca34be88d1faf42
+    .agents/skills/git-wt/SKILL.md: sha256:7c075e5cd5bf134677e7e60f763f8c79d5fa5fa68e8fdfad602ba29729f2d1a9
+    .agents/skills/init-agents-repo/SKILL.md: sha256:c1b0b5bb6d2f3436620e7e665abb3836b345b15df32f4ecc0a3d93f75e7c074f
+    .agents/skills/init-infra/SKILL.md: sha256:663bbde451a2b1e9cd4d156dcd1cb64e8796ee55a863b7bcdb786a59c4b4fb1c
+    .agents/skills/pr-map/SKILL.md: sha256:278852a3eb9a766ddc7f551958f4cc2177db8da32f94b6e9f7cc718e14fb6da9
+    .agents/skills/pr-map/references/png-diagram.md: sha256:689c5e27da70fd0ef808b03dda55d0f1db323e1fe616ff1da5f160ce1497fc68
+    .agents/skills/pr-map/references/reviewer-mode.md: sha256:243f48d6630d5bad51df30ba71b1bf02e72d187bd7524a2f9f467f420acfb504
+    .agents/skills/pr-map/references/staleness.md: sha256:decdca684c528d887bdc42646e5c4f5327236f8d9cfc13a50174068e82855066
+    .agents/skills/pr-map/scripts/_refs.py: sha256:e02e27792e08cb6b5455c1080c9e792232c760c40645aab58fec0455bff4be06
+    .agents/skills/pr-map/scripts/_stale.py: sha256:bc3f644c5d2ac0507f0f09d6113b89306ac5bec0d6d11fb7ed05030f30d1da23
+    .agents/skills/pr-map/scripts/check-model.py: sha256:d6f73d86584a2dd0f34e7457fc5406da763dd8ccb39d903c202448ffa8fbd648
+    .agents/skills/pr-map/scripts/check-refs.py: sha256:ebcb38b691e8dd5a84d89929223db0953ecdced662bdb9a66d498ca5e869e940
+    .agents/skills/pr-map/scripts/link-refs.py: sha256:11a9db6addbdbbb2cbb350e3daf1acc01bab227c8f626de1577093c24363ae74
+    .agents/skills/pr-map/scripts/nudge.py: sha256:2b4fb0a5050eaa513cba54ba55acb14f1e08d9af412d813dc173210626b8cb05
+    .agents/skills/pr-map/scripts/publish-asset.sh: sha256:046d775d8d6fc8ca0e83d6d647144f16049cc4292dd5a0b27893d3ae3cb30fad
+    .agents/skills/pr-map/scripts/rasterize.py: sha256:2cb0c315b13ad49cdd58faa5327331c90454cfaf31890ce42b934ed1fd08b419
+    .agents/skills/pr-map/scripts/render-section.py: sha256:fb75503c25efeb6b381b4fee11b0e6726091ccb25068d648573b0862d492a379
+    .agents/skills/pr-map/scripts/stale-check.py: sha256:f30500cb4714323cbc59ac81c38a1638323e94b7848e85172f0102a83d94eaa5
+    .agents/skills/pr-map/scripts/verify-evidence.py: sha256:c00aace4e66281ab265b5d722b03d1737f7eb71a5c7ced79d78df5dd6904a82b
+    .agents/skills/review-pr-comments/SKILL.md: sha256:0a526a46c122de5eae80efa9db36783f5d36fed76644618cd591ee22798b0794
+    .agents/skills/session-grep/SKILL.md: sha256:ed69db9c32880345f5e5d1c755414561c2d15849ee8178e1ac37cbb3cb925f20
+    .agents/skills/session-grep/exclude.conf: sha256:6a5d3c6140e3332e625cd457a9a9bdd7fcb60a1723eccd2d0f743016405c95a2
+    .agents/skills/session-grep/scripts/search.sh: sha256:385632d6df6128e1e5f39901a637ed5ab7769f64eeddcbd0b84d68d174bc95c5
+    .agents/skills/skill-audit/SKILL.md: sha256:bb2431a0bebadc21c593e0b8af63e04ea25acf681be2b05f31ae4d07e8d9b0c2
+    .agents/skills/skill-audit/scripts/collect.sh: sha256:3ce302ecd8cf218a04fb8e0ac0665e3bd2db561b3129432bef6a0631c68ecf76
+    .agents/skills/work-digest/SKILL.md: sha256:03e383bb9a4c1fc82391cc56f01c92a3314718d37203e42fbb55ba6f57f99491
+    .agents/skills/work-digest/scripts/collect.sh: sha256:ed10baf54692f0ff1cb8a2c204c1d6b7521e866cd0d212811c1db79db36a6241
+    .config/claude/skills/add-cookbook/SKILL.md: sha256:89f9b4fd6ada5428498ca07fbf44ac5fe743f78584a73378b27d14d10d8dbe28
+    .config/claude/skills/commit/SKILL.md: sha256:ccebb3c290b3eda1f639161ec2e2e8a96c77ecd1a8aa55892ca34be88d1faf42
+    .config/claude/skills/git-wt/SKILL.md: sha256:7c075e5cd5bf134677e7e60f763f8c79d5fa5fa68e8fdfad602ba29729f2d1a9
+    .config/claude/skills/init-agents-repo/SKILL.md: sha256:c1b0b5bb6d2f3436620e7e665abb3836b345b15df32f4ecc0a3d93f75e7c074f
+    .config/claude/skills/init-infra/SKILL.md: sha256:663bbde451a2b1e9cd4d156dcd1cb64e8796ee55a863b7bcdb786a59c4b4fb1c
+    .config/claude/skills/pr-explainer/SKILL.md: sha256:226ab60dfc543523325b6e91419fe6d8c352924d84a2ea766ecdb53ba0acf754
+    .config/claude/skills/pr-explainer/references/reviewer-mode.md: sha256:86198eb7aea057eba2fc1ca015e317f07cb86e98f13fbcc744178f0c85bec557
+    .config/claude/skills/pr-explainer/scripts/_refs.py: sha256:bf9755249b03cd631cdd808faaf4b98df35a3f840020f3e4f076d819aef116bb
+    .config/claude/skills/pr-explainer/scripts/_stale.py: sha256:bc3f644c5d2ac0507f0f09d6113b89306ac5bec0d6d11fb7ed05030f30d1da23
+    .config/claude/skills/pr-explainer/scripts/check-model.py: sha256:4f5b71cfcdb3246e2dfb802a9db2fdac33a240b596c9cd8c4dcf3769028c46ef
+    .config/claude/skills/pr-explainer/scripts/check-refs.py: sha256:ebcb38b691e8dd5a84d89929223db0953ecdced662bdb9a66d498ca5e869e940
+    .config/claude/skills/pr-explainer/scripts/link-refs.py: sha256:11a9db6addbdbbb2cbb350e3daf1acc01bab227c8f626de1577093c24363ae74
+    .config/claude/skills/pr-explainer/scripts/nudge.py: sha256:dc2792f19880e8fb8c5adcf101a0b1cd551d54e78777ad4eec34959417aee82e
+    .config/claude/skills/pr-explainer/scripts/publish-asset.sh: sha256:046d775d8d6fc8ca0e83d6d647144f16049cc4292dd5a0b27893d3ae3cb30fad
+    .config/claude/skills/pr-explainer/scripts/rasterize.py: sha256:2cb0c315b13ad49cdd58faa5327331c90454cfaf31890ce42b934ed1fd08b419
+    .config/claude/skills/pr-explainer/scripts/stale-check.py: sha256:536968590709d5a411506e1ec52c245e1f28e5803acd6ef320a48d43379f2e91
+    .config/claude/skills/pr-map/SKILL.md: sha256:278852a3eb9a766ddc7f551958f4cc2177db8da32f94b6e9f7cc718e14fb6da9
+    .config/claude/skills/pr-map/references/png-diagram.md: sha256:689c5e27da70fd0ef808b03dda55d0f1db323e1fe616ff1da5f160ce1497fc68
+    .config/claude/skills/pr-map/references/reviewer-mode.md: sha256:243f48d6630d5bad51df30ba71b1bf02e72d187bd7524a2f9f467f420acfb504
+    .config/claude/skills/pr-map/references/staleness.md: sha256:decdca684c528d887bdc42646e5c4f5327236f8d9cfc13a50174068e82855066
+    .config/claude/skills/pr-map/scripts/__pycache__/_refs.cpython-314.pyc: sha256:f5fdb0f858fde1b67bc1a2cb3b3ece07fb84e245729a12fccbb16db1b50c9cd9
+    .config/claude/skills/pr-map/scripts/__pycache__/_refs.cpython-315.pyc: sha256:779789b0ba9752c5964ef56e2d1d3bf22b770b91b8ada12a584efb5821052391
+    .config/claude/skills/pr-map/scripts/__pycache__/_stale.cpython-314.pyc: sha256:d68205c75888fafc1c732977646d2450f139a7b11261db0595c506af6b6439c7
+    .config/claude/skills/pr-map/scripts/__pycache__/_stale.cpython-315.pyc: sha256:b41ab2842c2fb6e392ba5a830b834e34a7e74d31bc5d321dcee323e212f6448c
+    .config/claude/skills/pr-map/scripts/_refs.py: sha256:e02e27792e08cb6b5455c1080c9e792232c760c40645aab58fec0455bff4be06
+    .config/claude/skills/pr-map/scripts/_stale.py: sha256:bc3f644c5d2ac0507f0f09d6113b89306ac5bec0d6d11fb7ed05030f30d1da23
+    .config/claude/skills/pr-map/scripts/check-model.py: sha256:d6f73d86584a2dd0f34e7457fc5406da763dd8ccb39d903c202448ffa8fbd648
+    .config/claude/skills/pr-map/scripts/check-refs.py: sha256:ebcb38b691e8dd5a84d89929223db0953ecdced662bdb9a66d498ca5e869e940
+    .config/claude/skills/pr-map/scripts/link-refs.py: sha256:11a9db6addbdbbb2cbb350e3daf1acc01bab227c8f626de1577093c24363ae74
+    .config/claude/skills/pr-map/scripts/nudge.py: sha256:2b4fb0a5050eaa513cba54ba55acb14f1e08d9af412d813dc173210626b8cb05
+    .config/claude/skills/pr-map/scripts/publish-asset.sh: sha256:046d775d8d6fc8ca0e83d6d647144f16049cc4292dd5a0b27893d3ae3cb30fad
+    .config/claude/skills/pr-map/scripts/rasterize.py: sha256:2cb0c315b13ad49cdd58faa5327331c90454cfaf31890ce42b934ed1fd08b419
+    .config/claude/skills/pr-map/scripts/render-section.py: sha256:fb75503c25efeb6b381b4fee11b0e6726091ccb25068d648573b0862d492a379
+    .config/claude/skills/pr-map/scripts/stale-check.py: sha256:f30500cb4714323cbc59ac81c38a1638323e94b7848e85172f0102a83d94eaa5
+    .config/claude/skills/pr-map/scripts/verify-evidence.py: sha256:c00aace4e66281ab265b5d722b03d1737f7eb71a5c7ced79d78df5dd6904a82b
+    .config/claude/skills/review-pr-comments/SKILL.md: sha256:0a526a46c122de5eae80efa9db36783f5d36fed76644618cd591ee22798b0794
+    .config/claude/skills/session-grep/SKILL.md: sha256:ed69db9c32880345f5e5d1c755414561c2d15849ee8178e1ac37cbb3cb925f20
+    .config/claude/skills/session-grep/exclude.conf: sha256:6a5d3c6140e3332e625cd457a9a9bdd7fcb60a1723eccd2d0f743016405c95a2
+    .config/claude/skills/session-grep/scripts/search.sh: sha256:385632d6df6128e1e5f39901a637ed5ab7769f64eeddcbd0b84d68d174bc95c5
+    .config/claude/skills/skill-audit/SKILL.md: sha256:bb2431a0bebadc21c593e0b8af63e04ea25acf681be2b05f31ae4d07e8d9b0c2
+    .config/claude/skills/skill-audit/scripts/collect.sh: sha256:3ce302ecd8cf218a04fb8e0ac0665e3bd2db561b3129432bef6a0631c68ecf76
+    .config/claude/skills/work-digest/SKILL.md: sha256:03e383bb9a4c1fc82391cc56f01c92a3314718d37203e42fbb55ba6f57f99491
+    .config/claude/skills/work-digest/scripts/collect.sh: sha256:ed10baf54692f0ff1cb8a2c204c1d6b7521e866cd0d212811c1db79db36a6241
+  source: local
+  local_path: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+- repo_url: anthropics/skills
+  name: frontend-design
+  host: github.com
+  resolved_commit: f6656c1256d5a8adfa37db9110046ef20bac644c
+  version: unknown
+  virtual_path: skills/frontend-design
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/frontend-design
+  - .agents/skills/frontend-design/LICENSE.txt
+  - .agents/skills/frontend-design/SKILL.md
+  - .config/claude/skills/frontend-design
+  - .config/claude/skills/frontend-design/LICENSE.txt
+  - .config/claude/skills/frontend-design/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/frontend-design/LICENSE.txt: sha256:0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594
+    .agents/skills/frontend-design/SKILL.md: sha256:1608ea77fbb6fc30d13a97d12cfa8ebf31358d40f0dd97beed24829d6b3f45dd
+    .config/claude/skills/frontend-design/LICENSE.txt: sha256:0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594
+    .config/claude/skills/frontend-design/SKILL.md: sha256:1608ea77fbb6fc30d13a97d12cfa8ebf31358d40f0dd97beed24829d6b3f45dd
+  content_hash: sha256:4eabc66183767153e404b39d1b839b1c37f2d82d86f0a0d7e880a579d8d62336
+- repo_url: backnotprop/pstack
+  name: architect
+  host: github.com
+  resolved_commit: a1940ee2ebf6759bf801878b114f895d40dd0e50
+  resolved_ref: a1940ee2ebf6759bf801878b114f895d40dd0e50
+  version: unknown
+  virtual_path: skills/architect
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/architect
+  - .agents/skills/architect/SKILL.md
+  - .agents/skills/architect/agents/openai.yaml
+  - .config/claude/skills/architect
+  - .config/claude/skills/architect/SKILL.md
+  - .config/claude/skills/architect/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/architect/SKILL.md: sha256:aea83d7aa109eb73402182701b14c289844663ad9c8f959fedbef2df66787ce0
+    .agents/skills/architect/agents/openai.yaml: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+    .config/claude/skills/architect/SKILL.md: sha256:aea83d7aa109eb73402182701b14c289844663ad9c8f959fedbef2df66787ce0
+    .config/claude/skills/architect/agents/openai.yaml: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+  content_hash: sha256:5daf5b51d34d9f22781a3e3f6fc1595001bb1e8b0b662fb6da1203e7a8dc352f
+- repo_url: backnotprop/pstack
+  name: arena
+  host: github.com
+  resolved_commit: a1940ee2ebf6759bf801878b114f895d40dd0e50
+  resolved_ref: a1940ee2ebf6759bf801878b114f895d40dd0e50
+  version: unknown
+  virtual_path: skills/arena
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/arena
+  - .agents/skills/arena/SKILL.md
+  - .agents/skills/arena/agents/openai.yaml
+  - .config/claude/skills/arena
+  - .config/claude/skills/arena/SKILL.md
+  - .config/claude/skills/arena/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/arena/SKILL.md: sha256:378f97354f4b8151f3e70c29e8828d0ca04275de1b3cfbba947e30aaa35a175d
+    .agents/skills/arena/agents/openai.yaml: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+    .config/claude/skills/arena/SKILL.md: sha256:378f97354f4b8151f3e70c29e8828d0ca04275de1b3cfbba947e30aaa35a175d
+    .config/claude/skills/arena/agents/openai.yaml: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+  content_hash: sha256:d04635dc9845cc378b6241f3ac19ced3dfdf0fedac7f8fd3cd69242d24e82cbe
+- repo_url: backnotprop/pstack
+  name: blast-radius
+  host: github.com
+  resolved_commit: a1940ee2ebf6759bf801878b114f895d40dd0e50
+  resolved_ref: a1940ee2ebf6759bf801878b114f895d40dd0e50
+  version: unknown
+  virtual_path: skills/blast-radius
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/blast-radius
+  - .agents/skills/blast-radius/SKILL.md
+  - .agents/skills/blast-radius/agents/openai.yaml
+  - .config/claude/skills/blast-radius
+  - .config/claude/skills/blast-radius/SKILL.md
+  - .config/claude/skills/blast-radius/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/blast-radius/SKILL.md: sha256:4248d03e22365207d2e5f90c9542720f80a88a6b42fd542ef88dde3cf9f9223f
+    .agents/skills/blast-radius/agents/openai.yaml: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+    .config/claude/skills/blast-radius/SKILL.md: sha256:4248d03e22365207d2e5f90c9542720f80a88a6b42fd542ef88dde3cf9f9223f
+    .config/claude/skills/blast-radius/agents/openai.yaml: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+  content_hash: sha256:b9841e059d25c16da4eb86eae70fa9bec86e6a290452dd15f8b7ca55a7f16386
+- repo_url: backnotprop/pstack
+  name: how
+  host: github.com
+  resolved_commit: a1940ee2ebf6759bf801878b114f895d40dd0e50
+  resolved_ref: a1940ee2ebf6759bf801878b114f895d40dd0e50
+  version: unknown
+  virtual_path: skills/how
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/how
+  - .agents/skills/how/SKILL.md
+  - .agents/skills/how/agents/openai.yaml
+  - .config/claude/skills/how
+  - .config/claude/skills/how/SKILL.md
+  - .config/claude/skills/how/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/how/SKILL.md: sha256:b911c4eac292e458e6685e445562c3aed98155b2be80b43d6d1ed1aa2b13c154
+    .agents/skills/how/agents/openai.yaml: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+    .config/claude/skills/how/SKILL.md: sha256:b911c4eac292e458e6685e445562c3aed98155b2be80b43d6d1ed1aa2b13c154
+    .config/claude/skills/how/agents/openai.yaml: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+  content_hash: sha256:c296d877868fa101bfb2c068f2229806b12ed250fa8000c39af62b55701a2a65
+- repo_url: backnotprop/pstack
+  name: principle-prove-it-works
+  host: github.com
+  resolved_commit: a1940ee2ebf6759bf801878b114f895d40dd0e50
+  resolved_ref: a1940ee2ebf6759bf801878b114f895d40dd0e50
+  version: unknown
+  virtual_path: skills/principle-prove-it-works
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/principle-prove-it-works
+  - .agents/skills/principle-prove-it-works/SKILL.md
+  - .agents/skills/principle-prove-it-works/agents/openai.yaml
+  - .config/claude/skills/principle-prove-it-works
+  - .config/claude/skills/principle-prove-it-works/SKILL.md
+  - .config/claude/skills/principle-prove-it-works/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/principle-prove-it-works/SKILL.md: sha256:3d6c482e341974cfcb8d19ebf66fb1d4274d8673af35e36d3c231a6aa9e03f25
+    .agents/skills/principle-prove-it-works/agents/openai.yaml: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+    .config/claude/skills/principle-prove-it-works/SKILL.md: sha256:3d6c482e341974cfcb8d19ebf66fb1d4274d8673af35e36d3c231a6aa9e03f25
+    .config/claude/skills/principle-prove-it-works/agents/openai.yaml: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+  content_hash: sha256:2dc46be483da705d9959e601d875fe12980ef659e3a14f19d7b3752bf9a6ea21
+- repo_url: backnotprop/pstack
+  name: show-me-your-work
+  host: github.com
+  resolved_commit: a1940ee2ebf6759bf801878b114f895d40dd0e50
+  resolved_ref: a1940ee2ebf6759bf801878b114f895d40dd0e50
+  version: unknown
+  virtual_path: skills/show-me-your-work
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/show-me-your-work
+  - .agents/skills/show-me-your-work/SKILL.md
+  - .agents/skills/show-me-your-work/agents/openai.yaml
+  - .agents/skills/show-me-your-work/references/decision-log-template.tsv
+  - .agents/skills/show-me-your-work/scripts/log.sh
+  - .config/claude/skills/show-me-your-work
+  - .config/claude/skills/show-me-your-work/SKILL.md
+  - .config/claude/skills/show-me-your-work/agents/openai.yaml
+  - .config/claude/skills/show-me-your-work/references/decision-log-template.tsv
+  - .config/claude/skills/show-me-your-work/scripts/log.sh
+  deployed_file_hashes:
+    .agents/skills/show-me-your-work/SKILL.md: sha256:c681a767b7b59d064ee721b38afa6148cbdbc06f6392c0b7e23bd72840fb3098
+    .agents/skills/show-me-your-work/agents/openai.yaml: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+    .agents/skills/show-me-your-work/references/decision-log-template.tsv: sha256:6779378006a2f5225e8c06deb84f1d913fb532041ebbb6e50d94600bfe3f4b76
+    .agents/skills/show-me-your-work/scripts/log.sh: sha256:a65a4bc5fb7cdeadbdb7b7ff1ca4682f4d9c42420942b2977cd17b46c4ac338e
+    .config/claude/skills/show-me-your-work/SKILL.md: sha256:c681a767b7b59d064ee721b38afa6148cbdbc06f6392c0b7e23bd72840fb3098
+    .config/claude/skills/show-me-your-work/agents/openai.yaml: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+    .config/claude/skills/show-me-your-work/references/decision-log-template.tsv: sha256:6779378006a2f5225e8c06deb84f1d913fb532041ebbb6e50d94600bfe3f4b76
+    .config/claude/skills/show-me-your-work/scripts/log.sh: sha256:a65a4bc5fb7cdeadbdb7b7ff1ca4682f4d9c42420942b2977cd17b46c4ac338e
+  content_hash: sha256:ed57892ee382d423d9f7c884d87e8bd39496d7981f117b8327bbf46ce9b8814c
+- repo_url: backnotprop/pstack
+  name: unslop
+  host: github.com
+  resolved_commit: a1940ee2ebf6759bf801878b114f895d40dd0e50
+  resolved_ref: a1940ee2ebf6759bf801878b114f895d40dd0e50
+  version: unknown
+  virtual_path: skills/unslop
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/unslop
+  - .agents/skills/unslop/SKILL.md
+  - .agents/skills/unslop/agents/openai.yaml
+  - .config/claude/skills/unslop
+  - .config/claude/skills/unslop/SKILL.md
+  - .config/claude/skills/unslop/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/unslop/SKILL.md: sha256:2b823fd069e031c1420180be8e0d4f5e2fd25bf2c428049e5c835c59a489b5e0
+    .agents/skills/unslop/agents/openai.yaml: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+    .config/claude/skills/unslop/SKILL.md: sha256:2b823fd069e031c1420180be8e0d4f5e2fd25bf2c428049e5c835c59a489b5e0
+    .config/claude/skills/unslop/agents/openai.yaml: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+  content_hash: sha256:6cb1a0c966c92d8f3802c610de34cf31b98fe8cc9b77c9484dde064e2a123bd5
+- repo_url: backnotprop/pstack
+  name: why
+  host: github.com
+  resolved_commit: a1940ee2ebf6759bf801878b114f895d40dd0e50
+  resolved_ref: a1940ee2ebf6759bf801878b114f895d40dd0e50
+  version: unknown
+  virtual_path: skills/why
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/why
+  - .agents/skills/why/SKILL.md
+  - .agents/skills/why/agents/openai.yaml
+  - .config/claude/skills/why
+  - .config/claude/skills/why/SKILL.md
+  - .config/claude/skills/why/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/why/SKILL.md: sha256:6b65b3180f1f1bd3b696d7933daf900747410c82931d220a3f57a98addb1c0fd
+    .agents/skills/why/agents/openai.yaml: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+    .config/claude/skills/why/SKILL.md: sha256:6b65b3180f1f1bd3b696d7933daf900747410c82931d220a3f57a98addb1c0fd
+    .config/claude/skills/why/agents/openai.yaml: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+  content_hash: sha256:42b002277d72708e867551e0b9b9acc299f2ed5727b1fb3a5fb928bab6ca8194
+- repo_url: ibelick/skills
+  name: baseline-ui
+  host: github.com
+  resolved_commit: 9cbc21ecaadc099e4ba6478b051b615cbe9d066a
+  version: unknown
+  virtual_path: skills/baseline-ui
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/baseline-ui
+  - .agents/skills/baseline-ui/SKILL.md
+  - .config/claude/skills/baseline-ui
+  - .config/claude/skills/baseline-ui/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/baseline-ui/SKILL.md: sha256:fea3322f36d58fdafafce2aef56e4556dd2ac7b20876b7dff7d8be7f25fa597f
+    .config/claude/skills/baseline-ui/SKILL.md: sha256:fea3322f36d58fdafafce2aef56e4556dd2ac7b20876b7dff7d8be7f25fa597f
+  content_hash: sha256:dfcb3e778b57ad1cba92375689bb8265fa5aef78fba523a744f5220b3c619901
+- repo_url: ibelick/skills
+  name: create-design-md
+  host: github.com
+  resolved_commit: 9cbc21ecaadc099e4ba6478b051b615cbe9d066a
+  version: unknown
+  virtual_path: skills/create-design-md
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/create-design-md
+  - .agents/skills/create-design-md/SKILL.md
+  - .config/claude/skills/create-design-md
+  - .config/claude/skills/create-design-md/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/create-design-md/SKILL.md: sha256:adba4fa94a9ca0291811ac26405e8fe15c1a6375743a80971c6f895bb837eeed
+    .config/claude/skills/create-design-md/SKILL.md: sha256:adba4fa94a9ca0291811ac26405e8fe15c1a6375743a80971c6f895bb837eeed
+  content_hash: sha256:5376526e2d60d21ab85fdba2ae15d1ee7be41fa3ee5b76a8717a08327d6459b1
+- repo_url: ibelick/skills
+  name: fixing-accessibility
+  host: github.com
+  resolved_commit: 9cbc21ecaadc099e4ba6478b051b615cbe9d066a
+  version: unknown
+  virtual_path: skills/fixing-accessibility
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/fixing-accessibility
+  - .agents/skills/fixing-accessibility/SKILL.md
+  - .config/claude/skills/fixing-accessibility
+  - .config/claude/skills/fixing-accessibility/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/fixing-accessibility/SKILL.md: sha256:549261e8a53b53a1a20c0ddbf736821e5fc0876ad82eee76e0efab8e9ee9dadf
+    .config/claude/skills/fixing-accessibility/SKILL.md: sha256:549261e8a53b53a1a20c0ddbf736821e5fc0876ad82eee76e0efab8e9ee9dadf
+  content_hash: sha256:4fa8f5a772b4eef3d28a54c136b507d070e54e2c326578f65eaf5e5a0118b38a
+- repo_url: ibelick/skills
+  name: fixing-metadata
+  host: github.com
+  resolved_commit: 9cbc21ecaadc099e4ba6478b051b615cbe9d066a
+  version: unknown
+  virtual_path: skills/fixing-metadata
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/fixing-metadata
+  - .agents/skills/fixing-metadata/SKILL.md
+  - .config/claude/skills/fixing-metadata
+  - .config/claude/skills/fixing-metadata/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/fixing-metadata/SKILL.md: sha256:b8315ff95a92dcfa48c33e2b4838a31d9448bd46252aab45726549ce865d6547
+    .config/claude/skills/fixing-metadata/SKILL.md: sha256:b8315ff95a92dcfa48c33e2b4838a31d9448bd46252aab45726549ce865d6547
+  content_hash: sha256:699e13890fb50acffa02dfd2d5b0e719bd916a9e2b7e6035bdc4513fc73d9174
+- repo_url: ibelick/skills
+  name: fixing-motion-performance
+  host: github.com
+  resolved_commit: 9cbc21ecaadc099e4ba6478b051b615cbe9d066a
+  version: unknown
+  virtual_path: skills/fixing-motion-performance
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/fixing-motion-performance
+  - .agents/skills/fixing-motion-performance/SKILL.md
+  - .config/claude/skills/fixing-motion-performance
+  - .config/claude/skills/fixing-motion-performance/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/fixing-motion-performance/SKILL.md: sha256:0a2d654902bc04263ce68c8c02967ef03f17b482e855360a5463211d99d7baa9
+    .config/claude/skills/fixing-motion-performance/SKILL.md: sha256:0a2d654902bc04263ce68c8c02967ef03f17b482e855360a5463211d99d7baa9
+  content_hash: sha256:426dcf33f23419643f2aab71e2253e1a5b5684a808fabb8a4ad135e489ed7a0f
+- repo_url: ibelick/skills
+  name: improve-ui
+  host: github.com
+  resolved_commit: 9cbc21ecaadc099e4ba6478b051b615cbe9d066a
+  version: unknown
+  virtual_path: skills/improve-ui
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/improve-ui
+  - .agents/skills/improve-ui/SKILL.md
+  - .agents/skills/improve-ui/agents/openai.yaml
+  - .agents/skills/improve-ui/references/plan-template.md
+  - .config/claude/skills/improve-ui
+  - .config/claude/skills/improve-ui/SKILL.md
+  - .config/claude/skills/improve-ui/agents/openai.yaml
+  - .config/claude/skills/improve-ui/references/plan-template.md
+  deployed_file_hashes:
+    .agents/skills/improve-ui/SKILL.md: sha256:fa2ac808f6d9dab7bb3620880b014d2c18e227e5b006102856038096e573e69a
+    .agents/skills/improve-ui/agents/openai.yaml: sha256:933af431364517518cbcfcd4e70eb8e8b390ead920abc48c071a4eedb6747183
+    .agents/skills/improve-ui/references/plan-template.md: sha256:8faca7a14659a7f951d3b89fb730a43a4ce99966cc00481bf83d82b90f34b868
+    .config/claude/skills/improve-ui/SKILL.md: sha256:fa2ac808f6d9dab7bb3620880b014d2c18e227e5b006102856038096e573e69a
+    .config/claude/skills/improve-ui/agents/openai.yaml: sha256:933af431364517518cbcfcd4e70eb8e8b390ead920abc48c071a4eedb6747183
+    .config/claude/skills/improve-ui/references/plan-template.md: sha256:8faca7a14659a7f951d3b89fb730a43a4ce99966cc00481bf83d82b90f34b868
+  content_hash: sha256:60ffe2cfab2fe0fde3fb483dec28c48dacbff361df7096648a3f794c7c519110
+- repo_url: ibelick/skills
+  name: ui-skills-root
+  host: github.com
+  resolved_commit: 9cbc21ecaadc099e4ba6478b051b615cbe9d066a
+  version: unknown
+  virtual_path: skills/ui-skills-root
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/ui-skills-root
+  - .agents/skills/ui-skills-root/SKILL.md
+  - .config/claude/skills/ui-skills-root
+  - .config/claude/skills/ui-skills-root/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/ui-skills-root/SKILL.md: sha256:d4e1033f910467164a9cd3931277c1b309cb87c6d23cb5f184a65bfdf92b1c9c
+    .config/claude/skills/ui-skills-root/SKILL.md: sha256:d4e1033f910467164a9cd3931277c1b309cb87c6d23cb5f184a65bfdf92b1c9c
+  content_hash: sha256:e3120361faa5a0ef5fba9b67d91e00c90002f3c9ca092c5325d2391dab8c619e
+- repo_url: mattpocock/skills
+  name: codebase-design
+  host: github.com
+  resolved_commit: 3cca18b368ae95cdbdebbff572ccafa662551015
+  version: unknown
+  virtual_path: skills/engineering/codebase-design
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/codebase-design
+  - .agents/skills/codebase-design/DEEPENING.md
+  - .agents/skills/codebase-design/DESIGN-IT-TWICE.md
+  - .agents/skills/codebase-design/SKILL.md
+  - .agents/skills/codebase-design/agents/openai.yaml
+  - .config/claude/skills/codebase-design
+  - .config/claude/skills/codebase-design/DEEPENING.md
+  - .config/claude/skills/codebase-design/DESIGN-IT-TWICE.md
+  - .config/claude/skills/codebase-design/SKILL.md
+  - .config/claude/skills/codebase-design/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/codebase-design/DEEPENING.md: sha256:f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1
+    .agents/skills/codebase-design/DESIGN-IT-TWICE.md: sha256:8e740bf98446dbd4dfdc132ac4346d9a7eedaf93de6a495889171cf7f99f16bd
+    .agents/skills/codebase-design/SKILL.md: sha256:2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2
+    .agents/skills/codebase-design/agents/openai.yaml: sha256:edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f
+    .config/claude/skills/codebase-design/DEEPENING.md: sha256:f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1
+    .config/claude/skills/codebase-design/DESIGN-IT-TWICE.md: sha256:8e740bf98446dbd4dfdc132ac4346d9a7eedaf93de6a495889171cf7f99f16bd
+    .config/claude/skills/codebase-design/SKILL.md: sha256:2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2
+    .config/claude/skills/codebase-design/agents/openai.yaml: sha256:edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f
+  content_hash: sha256:d1762a59416f411caa1e9a38dc07f091487b0491c15ba6031c1e33beee8e004d
+- repo_url: mattpocock/skills
+  name: diagnosing-bugs
+  host: github.com
+  resolved_commit: 3cca18b368ae95cdbdebbff572ccafa662551015
+  version: unknown
+  virtual_path: skills/engineering/diagnosing-bugs
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/diagnosing-bugs
+  - .agents/skills/diagnosing-bugs/SKILL.md
+  - .agents/skills/diagnosing-bugs/agents/openai.yaml
+  - .agents/skills/diagnosing-bugs/scripts/hitl-loop.template.sh
+  - .config/claude/skills/diagnosing-bugs
+  - .config/claude/skills/diagnosing-bugs/SKILL.md
+  - .config/claude/skills/diagnosing-bugs/agents/openai.yaml
+  - .config/claude/skills/diagnosing-bugs/scripts/hitl-loop.template.sh
+  deployed_file_hashes:
+    .agents/skills/diagnosing-bugs/SKILL.md: sha256:77f3cf31bc99b2f49af943222526531fcc9fc41d047626d3640e875e85af3e84
+    .agents/skills/diagnosing-bugs/agents/openai.yaml: sha256:3e430dbe4334a87597488c060cb3dc3786bb00c9182877d6f5ec41f62490e90b
+    .agents/skills/diagnosing-bugs/scripts/hitl-loop.template.sh: sha256:35103539fc36873eea36074769ad454f9379d6fc8b2dc0e26ce987fd3bfe5503
+    .config/claude/skills/diagnosing-bugs/SKILL.md: sha256:77f3cf31bc99b2f49af943222526531fcc9fc41d047626d3640e875e85af3e84
+    .config/claude/skills/diagnosing-bugs/agents/openai.yaml: sha256:3e430dbe4334a87597488c060cb3dc3786bb00c9182877d6f5ec41f62490e90b
+    .config/claude/skills/diagnosing-bugs/scripts/hitl-loop.template.sh: sha256:35103539fc36873eea36074769ad454f9379d6fc8b2dc0e26ce987fd3bfe5503
+  content_hash: sha256:251e085e9d789c31d8b526929e62f57f668a21c2cc0d7bf185f0fba591a8ac60
+- repo_url: mattpocock/skills
+  name: domain-modeling
+  host: github.com
+  resolved_commit: 3cca18b368ae95cdbdebbff572ccafa662551015
+  version: unknown
+  virtual_path: skills/engineering/domain-modeling
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/domain-modeling
+  - .agents/skills/domain-modeling/ADR-FORMAT.md
+  - .agents/skills/domain-modeling/CONTEXT-FORMAT.md
+  - .agents/skills/domain-modeling/SKILL.md
+  - .agents/skills/domain-modeling/agents/openai.yaml
+  - .config/claude/skills/domain-modeling
+  - .config/claude/skills/domain-modeling/ADR-FORMAT.md
+  - .config/claude/skills/domain-modeling/CONTEXT-FORMAT.md
+  - .config/claude/skills/domain-modeling/SKILL.md
+  - .config/claude/skills/domain-modeling/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/domain-modeling/ADR-FORMAT.md: sha256:944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0
+    .agents/skills/domain-modeling/CONTEXT-FORMAT.md: sha256:17ab16ce783e4d2801ee52fd9acdf550cbf44de65ae76797a93943bbedf22a13
+    .agents/skills/domain-modeling/SKILL.md: sha256:327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e
+    .agents/skills/domain-modeling/agents/openai.yaml: sha256:f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b
+    .config/claude/skills/domain-modeling/ADR-FORMAT.md: sha256:944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0
+    .config/claude/skills/domain-modeling/CONTEXT-FORMAT.md: sha256:17ab16ce783e4d2801ee52fd9acdf550cbf44de65ae76797a93943bbedf22a13
+    .config/claude/skills/domain-modeling/SKILL.md: sha256:327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e
+    .config/claude/skills/domain-modeling/agents/openai.yaml: sha256:f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b
+  content_hash: sha256:18a4b1d415a1851129c26a65cbd9ff63978e2cf66752c05e70b8889a6b002d24
+- repo_url: mattpocock/skills
+  name: prototype
+  host: github.com
+  resolved_commit: 3cca18b368ae95cdbdebbff572ccafa662551015
+  version: unknown
+  virtual_path: skills/engineering/prototype
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/prototype
+  - .agents/skills/prototype/LOGIC.md
+  - .agents/skills/prototype/SKILL.md
+  - .agents/skills/prototype/UI.md
+  - .agents/skills/prototype/agents/openai.yaml
+  - .config/claude/skills/prototype
+  - .config/claude/skills/prototype/LOGIC.md
+  - .config/claude/skills/prototype/SKILL.md
+  - .config/claude/skills/prototype/UI.md
+  - .config/claude/skills/prototype/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/prototype/LOGIC.md: sha256:f61c7d249e786a79ef289018901c348271e1798dd0b0bc5607b5c6f4d4a01ab9
+    .agents/skills/prototype/SKILL.md: sha256:714de632d116bb73f65cdb5a882db15b9369a6713b9a47c0fad827848f0bfbe3
+    .agents/skills/prototype/UI.md: sha256:723211e878acbc7b6ff09755263f3295cde724ba902ff0064da41eed51d45ad3
+    .agents/skills/prototype/agents/openai.yaml: sha256:5af65e43ab41a350436697b81e27b7f848d36782043b73c322bb2c9fa9cc55dc
+    .config/claude/skills/prototype/LOGIC.md: sha256:f61c7d249e786a79ef289018901c348271e1798dd0b0bc5607b5c6f4d4a01ab9
+    .config/claude/skills/prototype/SKILL.md: sha256:714de632d116bb73f65cdb5a882db15b9369a6713b9a47c0fad827848f0bfbe3
+    .config/claude/skills/prototype/UI.md: sha256:723211e878acbc7b6ff09755263f3295cde724ba902ff0064da41eed51d45ad3
+    .config/claude/skills/prototype/agents/openai.yaml: sha256:5af65e43ab41a350436697b81e27b7f848d36782043b73c322bb2c9fa9cc55dc
+  content_hash: sha256:090ae76b97353255ca29be783d69bcc1029e0195bdf43118d0b6f7ea9acc89b0
+- repo_url: mattpocock/skills
+  name: research
+  host: github.com
+  resolved_commit: 3cca18b368ae95cdbdebbff572ccafa662551015
+  version: unknown
+  virtual_path: skills/engineering/research
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/research
+  - .agents/skills/research/SKILL.md
+  - .agents/skills/research/agents/openai.yaml
+  - .config/claude/skills/research
+  - .config/claude/skills/research/SKILL.md
+  - .config/claude/skills/research/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/research/SKILL.md: sha256:985569f15739c713d6784887c3d186d4ef9ac85bec5ad9c068d25bf0739928e4
+    .agents/skills/research/agents/openai.yaml: sha256:9b4c470d63221c1f68f22df70b83e2f12401b317babe0d1b7b5f24a974474d0d
+    .config/claude/skills/research/SKILL.md: sha256:985569f15739c713d6784887c3d186d4ef9ac85bec5ad9c068d25bf0739928e4
+    .config/claude/skills/research/agents/openai.yaml: sha256:9b4c470d63221c1f68f22df70b83e2f12401b317babe0d1b7b5f24a974474d0d
+  content_hash: sha256:d293faf4e4da791b8046cd2eed5b4dce46f591f1a26be4099a55b968b5dbe9c9
+- repo_url: mattpocock/skills
+  name: tdd
+  host: github.com
+  resolved_commit: 3cca18b368ae95cdbdebbff572ccafa662551015
+  version: unknown
+  virtual_path: skills/engineering/tdd
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/tdd
+  - .agents/skills/tdd/SKILL.md
+  - .agents/skills/tdd/agents/openai.yaml
+  - .agents/skills/tdd/mocking.md
+  - .agents/skills/tdd/tests.md
+  - .config/claude/skills/tdd
+  - .config/claude/skills/tdd/SKILL.md
+  - .config/claude/skills/tdd/agents/openai.yaml
+  - .config/claude/skills/tdd/mocking.md
+  - .config/claude/skills/tdd/tests.md
+  deployed_file_hashes:
+    .agents/skills/tdd/SKILL.md: sha256:cb01f66bebfaa25fa1f88e6b7e769cd9fd9f35b1120b8563749820738814c927
+    .agents/skills/tdd/agents/openai.yaml: sha256:ea6f01cf1b8c06a4b0f5b649d74b1b8ce8685e72af1b38d70d877693e092af0b
+    .agents/skills/tdd/mocking.md: sha256:3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef
+    .agents/skills/tdd/tests.md: sha256:859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a
+    .config/claude/skills/tdd/SKILL.md: sha256:cb01f66bebfaa25fa1f88e6b7e769cd9fd9f35b1120b8563749820738814c927
+    .config/claude/skills/tdd/agents/openai.yaml: sha256:ea6f01cf1b8c06a4b0f5b649d74b1b8ce8685e72af1b38d70d877693e092af0b
+    .config/claude/skills/tdd/mocking.md: sha256:3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef
+    .config/claude/skills/tdd/tests.md: sha256:859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a
+  content_hash: sha256:640e03b03610a0cd793a9474f41715802e1a5ba439681c970b03ba7b190cd817
+- repo_url: mattpocock/skills
+  name: grilling
+  host: github.com
+  resolved_commit: 3cca18b368ae95cdbdebbff572ccafa662551015
+  version: unknown
+  virtual_path: skills/productivity/grilling
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/grilling
+  - .agents/skills/grilling/SKILL.md
+  - .agents/skills/grilling/agents/openai.yaml
+  - .config/claude/skills/grilling
+  - .config/claude/skills/grilling/SKILL.md
+  - .config/claude/skills/grilling/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/grilling/SKILL.md: sha256:10ff989e7498b23b5acb49d5048f11dcd906757d2f79c5cdf8a00001381296f2
+    .agents/skills/grilling/agents/openai.yaml: sha256:1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b
+    .config/claude/skills/grilling/SKILL.md: sha256:10ff989e7498b23b5acb49d5048f11dcd906757d2f79c5cdf8a00001381296f2
+    .config/claude/skills/grilling/agents/openai.yaml: sha256:1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b
+  content_hash: sha256:e98f109bca3d8889f673d9f32bf84086f85a70ff9e241f8a34a4560a07ab5a39
+- repo_url: mattpocock/skills
+  name: resolving-merge-conflicts
+  host: github.com
+  resolved_commit: 3cca18b368ae95cdbdebbff572ccafa662551015
+  version: unknown
+  virtual_path: skills/engineering/resolving-merge-conflicts
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .config/claude/skills/resolving-merge-conflicts
+  - .config/claude/skills/resolving-merge-conflicts/SKILL.md
+  - .config/claude/skills/resolving-merge-conflicts/agents/openai.yaml
+  deployed_file_hashes:
+    .config/claude/skills/resolving-merge-conflicts/SKILL.md: sha256:9d8114f8ef0b31f535a265fc05c364bd8cf2e2895a830040e06c22acb11f54b0
+    .config/claude/skills/resolving-merge-conflicts/agents/openai.yaml: sha256:a1f4f96838f2ed6282eb28abbbf99029cb8fadce552baf53da90a025b8bffddf
+  content_hash: sha256:a8ddc5a6b083bbbada1e711b97b47de4bbf7d51415b4cca38d41853061dcd576
+- repo_url: mattpocock/skills
+  name: code-review
+  host: github.com
+  resolved_commit: 3cca18b368ae95cdbdebbff572ccafa662551015
+  version: unknown
+  virtual_path: skills/engineering/code-review
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .config/claude/skills/code-review
+  - .config/claude/skills/code-review/SKILL.md
+  - .config/claude/skills/code-review/agents/openai.yaml
+  deployed_file_hashes:
+    .config/claude/skills/code-review/SKILL.md: sha256:47f4e52c21694def9c7c11cbfbf891ca35eac7a93e395797515be3c8a409ae50
+    .config/claude/skills/code-review/agents/openai.yaml: sha256:8229ca854e11dc8e6aef2131ee03f31fb1561cf905fab9ccc325180cf3331352
+  content_hash: sha256:19b97436badcccd942152eb8fadad598f20444c4ee7d40eb971f36d65be8ba59
+- repo_url: mizchi/explainer
+  name: explainer
+  host: github.com
+  resolved_commit: ccdd7bacfb47451e38506d837af8a629504960b2
+  version: unknown
+  virtual_path: skills/explainer
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/explainer
+  - .agents/skills/explainer/SKILL.md
+  - .agents/skills/explainer/references/figures.md
+  - .agents/skills/explainer/references/persona.md
+  - .agents/skills/explainer/references/writing.md
+  - .agents/skills/explainer/scripts/build-html.mjs
+  - .agents/skills/explainer/scripts/figure-arrows.mjs
+  - .agents/skills/explainer/scripts/figure-check.mjs
+  - .agents/skills/explainer/scripts/figure-variants.mjs
+  - .agents/skills/explainer/scripts/icons.mjs
+  - .agents/skills/explainer/scripts/tlc-to-mermaid.mjs
+  - .agents/skills/explainer/scripts/verify-doc.mjs
+  - .config/claude/skills/explainer
+  - .config/claude/skills/explainer/SKILL.md
+  - .config/claude/skills/explainer/references/figures.md
+  - .config/claude/skills/explainer/references/persona.md
+  - .config/claude/skills/explainer/references/writing.md
+  - .config/claude/skills/explainer/scripts/build-html.mjs
+  - .config/claude/skills/explainer/scripts/figure-arrows.mjs
+  - .config/claude/skills/explainer/scripts/figure-check.mjs
+  - .config/claude/skills/explainer/scripts/figure-variants.mjs
+  - .config/claude/skills/explainer/scripts/icons.mjs
+  - .config/claude/skills/explainer/scripts/tlc-to-mermaid.mjs
+  - .config/claude/skills/explainer/scripts/verify-doc.mjs
+  deployed_file_hashes:
+    .agents/skills/explainer/SKILL.md: sha256:99e089961affbf6f52dcc9ddb78ef4af886c35cb4b1616d350888b72e93778ea
+    .agents/skills/explainer/references/figures.md: sha256:84fd0e8cb8c82d98520241f6dec71147f8f0d0c160df335c0c5cb88e8e885912
+    .agents/skills/explainer/references/persona.md: sha256:701c296db39bf22c0afff3a97a256cf98f8ed5427d9408d241f0222f344d518e
+    .agents/skills/explainer/references/writing.md: sha256:9c38b31474296f0b045c5ee24ab35d81362e8b95ad62a1ccc488bbd7f3a040a6
+    .agents/skills/explainer/scripts/build-html.mjs: sha256:c05ee674936b2af1094ae22eea34b1d05a107122c7e94f691ba8693098265b16
+    .agents/skills/explainer/scripts/figure-arrows.mjs: sha256:7099992138a441cead13642eb2ed256219b68933dfdb0edbcab20158bc3909eb
+    .agents/skills/explainer/scripts/figure-check.mjs: sha256:83e55a25bbac2c16f69667b169825c09cc983e2cf596035d272a122e747a4a35
+    .agents/skills/explainer/scripts/figure-variants.mjs: sha256:330c1c9e2dd50aa1a533054270ddcbc4c53977919c48a0c78009549343c85d30
+    .agents/skills/explainer/scripts/icons.mjs: sha256:b33cd85be42e29c81a370ba3e497c1fc4f67ac2f079cace63899dedd2c57e944
+    .agents/skills/explainer/scripts/tlc-to-mermaid.mjs: sha256:91999c925194e8403cd6c6ff8df5fac28f31b4ef5f8dc5b3c23e30d0c4ebe0d2
+    .agents/skills/explainer/scripts/verify-doc.mjs: sha256:05fc79132c7c4a63714a1ddb42083fe358264f3f49566c2c9de09ddc88f45362
+    .config/claude/skills/explainer/SKILL.md: sha256:99e089961affbf6f52dcc9ddb78ef4af886c35cb4b1616d350888b72e93778ea
+    .config/claude/skills/explainer/references/figures.md: sha256:84fd0e8cb8c82d98520241f6dec71147f8f0d0c160df335c0c5cb88e8e885912
+    .config/claude/skills/explainer/references/persona.md: sha256:701c296db39bf22c0afff3a97a256cf98f8ed5427d9408d241f0222f344d518e
+    .config/claude/skills/explainer/references/writing.md: sha256:9c38b31474296f0b045c5ee24ab35d81362e8b95ad62a1ccc488bbd7f3a040a6
+    .config/claude/skills/explainer/scripts/build-html.mjs: sha256:c05ee674936b2af1094ae22eea34b1d05a107122c7e94f691ba8693098265b16
+    .config/claude/skills/explainer/scripts/figure-arrows.mjs: sha256:7099992138a441cead13642eb2ed256219b68933dfdb0edbcab20158bc3909eb
+    .config/claude/skills/explainer/scripts/figure-check.mjs: sha256:83e55a25bbac2c16f69667b169825c09cc983e2cf596035d272a122e747a4a35
+    .config/claude/skills/explainer/scripts/figure-variants.mjs: sha256:330c1c9e2dd50aa1a533054270ddcbc4c53977919c48a0c78009549343c85d30
+    .config/claude/skills/explainer/scripts/icons.mjs: sha256:b33cd85be42e29c81a370ba3e497c1fc4f67ac2f079cace63899dedd2c57e944
+    .config/claude/skills/explainer/scripts/tlc-to-mermaid.mjs: sha256:91999c925194e8403cd6c6ff8df5fac28f31b4ef5f8dc5b3c23e30d0c4ebe0d2
+    .config/claude/skills/explainer/scripts/verify-doc.mjs: sha256:05fc79132c7c4a63714a1ddb42083fe358264f3f49566c2c9de09ddc88f45362
+  content_hash: sha256:6045d2567fc64f6cf00aed8b19dcae68d277e57d23f178e731d0acdbc203d3e9
+- repo_url: mizchi/explainer
+  name: first-reader
+  host: github.com
+  resolved_commit: ccdd7bacfb47451e38506d837af8a629504960b2
+  version: unknown
+  virtual_path: skills/first-reader
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/first-reader
+  - .agents/skills/first-reader/LICENSE
+  - .agents/skills/first-reader/NOTICE
+  - .agents/skills/first-reader/README.md
+  - .agents/skills/first-reader/SKILL.md
+  - .agents/skills/first-reader/references/interview.md
+  - .agents/skills/first-reader/references/personas.md
+  - .agents/skills/first-reader/references/report.md
+  - .agents/skills/first-reader/references/room.md
+  - .agents/skills/first-reader/scripts/ask.py
+  - .agents/skills/first-reader/scripts/feed.py
+  - .agents/skills/first-reader/scripts/recall.py
+  - .agents/skills/first-reader/scripts/room.py
+  - .agents/skills/first-reader/scripts/room_template.html
+  - .agents/skills/first-reader/scripts/signals.py
+  - .agents/skills/first-reader/scripts/skim.py
+  - .config/claude/skills/first-reader
+  - .config/claude/skills/first-reader/LICENSE
+  - .config/claude/skills/first-reader/NOTICE
+  - .config/claude/skills/first-reader/README.md
+  - .config/claude/skills/first-reader/SKILL.md
+  - .config/claude/skills/first-reader/references/interview.md
+  - .config/claude/skills/first-reader/references/personas.md
+  - .config/claude/skills/first-reader/references/report.md
+  - .config/claude/skills/first-reader/references/room.md
+  - .config/claude/skills/first-reader/scripts/ask.py
+  - .config/claude/skills/first-reader/scripts/feed.py
+  - .config/claude/skills/first-reader/scripts/recall.py
+  - .config/claude/skills/first-reader/scripts/room.py
+  - .config/claude/skills/first-reader/scripts/room_template.html
+  - .config/claude/skills/first-reader/scripts/signals.py
+  - .config/claude/skills/first-reader/scripts/skim.py
+  deployed_file_hashes:
+    .agents/skills/first-reader/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+    .agents/skills/first-reader/NOTICE: sha256:87ee09615b36efd2e9b1c60a93224441c2c9958f54b7fb6131249d472ba4b6d6
+    .agents/skills/first-reader/README.md: sha256:b21d577ae0c25a04fe1fbface5f19e18f79d8ddcf724198b700e3295b026e193
+    .agents/skills/first-reader/SKILL.md: sha256:51ead158e27a65eff7c1bacc5db8a89d1ed1101b44b3b57fa05440f60582d55d
+    .agents/skills/first-reader/references/interview.md: sha256:1cfe4df25d1f5db6e1ecb869172ed4cc59cdf7c1ce21036a521d6f7336513093
+    .agents/skills/first-reader/references/personas.md: sha256:80ed354630f231235f47b096b6d6feb0b2ae854ff0beb47c6e72ac99d892aa02
+    .agents/skills/first-reader/references/report.md: sha256:eb79fcd5800ee7500257bd01e9da09e38c9fb048a17242feaa81c7c053e66cb8
+    .agents/skills/first-reader/references/room.md: sha256:4ab04a5d7ed4fa0795de189d4e6cc0370d566aedf5aff5f2b6e9741133a907b9
+    .agents/skills/first-reader/scripts/ask.py: sha256:4f474f8e7e41808fba18152b0edc4d84333e6fdda877b622ad9ef6cc8c5c680e
+    .agents/skills/first-reader/scripts/feed.py: sha256:2f1267f7367f4bcf548fa28151ebdc713511a26a43f85dcc5ba7c3addcd669a7
+    .agents/skills/first-reader/scripts/recall.py: sha256:77d54c219d721f9cd56db710af17efed79750fde69a5647908861f212724ea9f
+    .agents/skills/first-reader/scripts/room.py: sha256:100b61bd9e1d8ac0af8e51c7c630e133bc1cd3b2f9acb3b5c5cf1c7c72030657
+    .agents/skills/first-reader/scripts/room_template.html: sha256:8631c113a79ff74c25df88267342a690badc634a3fe6d9e578d48d8d7da0f32e
+    .agents/skills/first-reader/scripts/signals.py: sha256:4e9096ac2e5dac1ff8707689e9b816f6cc52de9872b5ed42d2342cb012f981aa
+    .agents/skills/first-reader/scripts/skim.py: sha256:47ceffc0b6c2a737e206a97b34fba2dff493e328bb8f68c371fd810201335ecb
+    .config/claude/skills/first-reader/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+    .config/claude/skills/first-reader/NOTICE: sha256:87ee09615b36efd2e9b1c60a93224441c2c9958f54b7fb6131249d472ba4b6d6
+    .config/claude/skills/first-reader/README.md: sha256:b21d577ae0c25a04fe1fbface5f19e18f79d8ddcf724198b700e3295b026e193
+    .config/claude/skills/first-reader/SKILL.md: sha256:51ead158e27a65eff7c1bacc5db8a89d1ed1101b44b3b57fa05440f60582d55d
+    .config/claude/skills/first-reader/references/interview.md: sha256:1cfe4df25d1f5db6e1ecb869172ed4cc59cdf7c1ce21036a521d6f7336513093
+    .config/claude/skills/first-reader/references/personas.md: sha256:80ed354630f231235f47b096b6d6feb0b2ae854ff0beb47c6e72ac99d892aa02
+    .config/claude/skills/first-reader/references/report.md: sha256:eb79fcd5800ee7500257bd01e9da09e38c9fb048a17242feaa81c7c053e66cb8
+    .config/claude/skills/first-reader/references/room.md: sha256:4ab04a5d7ed4fa0795de189d4e6cc0370d566aedf5aff5f2b6e9741133a907b9
+    .config/claude/skills/first-reader/scripts/ask.py: sha256:4f474f8e7e41808fba18152b0edc4d84333e6fdda877b622ad9ef6cc8c5c680e
+    .config/claude/skills/first-reader/scripts/feed.py: sha256:2f1267f7367f4bcf548fa28151ebdc713511a26a43f85dcc5ba7c3addcd669a7
+    .config/claude/skills/first-reader/scripts/recall.py: sha256:77d54c219d721f9cd56db710af17efed79750fde69a5647908861f212724ea9f
+    .config/claude/skills/first-reader/scripts/room.py: sha256:100b61bd9e1d8ac0af8e51c7c630e133bc1cd3b2f9acb3b5c5cf1c7c72030657
+    .config/claude/skills/first-reader/scripts/room_template.html: sha256:8631c113a79ff74c25df88267342a690badc634a3fe6d9e578d48d8d7da0f32e
+    .config/claude/skills/first-reader/scripts/signals.py: sha256:4e9096ac2e5dac1ff8707689e9b816f6cc52de9872b5ed42d2342cb012f981aa
+    .config/claude/skills/first-reader/scripts/skim.py: sha256:47ceffc0b6c2a737e206a97b34fba2dff493e328bb8f68c371fd810201335ecb
+  content_hash: sha256:18cd3997f6b931f4535c9647a29627395fc8627a4afd6fe5da908dbf197d12c9
+- repo_url: stablyai/orca
+  name: orca-cli
+  host: github.com
+  resolved_commit: 637dc30a3211ec0667c55118a4d17edbee5cff80
+  version: unknown
+  virtual_path: skills/orca-cli
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/orca-cli
+  - .agents/skills/orca-cli/SKILL.md
+  - .config/claude/skills/orca-cli
+  - .config/claude/skills/orca-cli/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/orca-cli/SKILL.md: sha256:6dcbd69045c74787be3385198750c67223709c5fa63a2ba3cfbbe0403e1219f5
+    .config/claude/skills/orca-cli/SKILL.md: sha256:6dcbd69045c74787be3385198750c67223709c5fa63a2ba3cfbbe0403e1219f5
+  content_hash: sha256:83ece910d035d0684195095bb9df5911a028002b2efba1ebbeb4ae66de5e0903
+- repo_url: stablyai/orca
+  name: orca-computer-use
+  host: github.com
+  resolved_commit: fd07f97d64c1bb3b6a706c1ac85244f675afd50e
+  version: unknown
+  virtual_path: skills/orca-computer-use
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/orca-computer-use
+  - .agents/skills/orca-computer-use/SKILL.md
+  - .config/claude/skills/orca-computer-use
+  - .config/claude/skills/orca-computer-use/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/orca-computer-use/SKILL.md: sha256:69376456185483ea494eb354be09bce5b8bde9d1c792e8cb1ce7687691d1a021
+    .config/claude/skills/orca-computer-use/SKILL.md: sha256:69376456185483ea494eb354be09bce5b8bde9d1c792e8cb1ce7687691d1a021
+  content_hash: sha256:0366d4f7a72fc8b89b15a14c5cb05ee23a9377d94b200cdbed011e4b2013f184
+- repo_url: stablyai/orca
+  name: orca-linear
+  host: github.com
+  resolved_commit: 637dc30a3211ec0667c55118a4d17edbee5cff80
+  version: unknown
+  virtual_path: skills/orca-linear
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/orca-linear
+  - .agents/skills/orca-linear/SKILL.md
+  - .config/claude/skills/orca-linear
+  - .config/claude/skills/orca-linear/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/orca-linear/SKILL.md: sha256:39241e0aa2929344e3b38407215d737fb35de8421b4efb5cf2c767f91d0e7a9b
+    .config/claude/skills/orca-linear/SKILL.md: sha256:39241e0aa2929344e3b38407215d737fb35de8421b4efb5cf2c767f91d0e7a9b
+  content_hash: sha256:1f33df439a944da163a57abd13d60097d27ab2f241ca0c26848d7a3dc900f2fa
+- repo_url: stablyai/orca
+  name: orchestration
+  host: github.com
+  resolved_commit: 637dc30a3211ec0667c55118a4d17edbee5cff80
+  version: unknown
+  virtual_path: skills/orchestration
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/orchestration
+  - .agents/skills/orchestration/SKILL.md
+  - .config/claude/skills/orchestration
+  - .config/claude/skills/orchestration/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/orchestration/SKILL.md: sha256:a7e3350f037698ebbce36b2818d8383ec6e96c2a4825537caab39a83b4fb4b7f
+    .config/claude/skills/orchestration/SKILL.md: sha256:a7e3350f037698ebbce36b2818d8383ec6e96c2a4825537caab39a83b4fb4b7f
+  content_hash: sha256:e611e8065f08f308823d063bb3cd8d4e283242202456b8a3e80058b2f59f0c3a
+- repo_url: stablyai/orca
+  name: computer-use
+  host: github.com
+  resolved_commit: 637dc30a3211ec0667c55118a4d17edbee5cff80
+  version: unknown
+  virtual_path: skills/computer-use
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .config/claude/skills/computer-use
+  - .config/claude/skills/computer-use/SKILL.md
+  deployed_file_hashes:
+    .config/claude/skills/computer-use/SKILL.md: sha256:a3fcca06875e354a470e7daef5619172a3615fbbf82900ff3e0a65636fc694c6
+  content_hash: sha256:eaa770000cf2e806485dc142c815580de3c6df4dfdd0afc792c79498aa93cfec
+- repo_url: vercel-labs/agent-browser
+  name: agent-browser
+  host: github.com
+  resolved_commit: 4a98df79bd232fcde5ca3a4a48e1337b8108b160
+  version: unknown
+  virtual_path: skills/agent-browser
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/agent-browser
+  - .agents/skills/agent-browser/SKILL.md
+  - .config/claude/skills/agent-browser
+  - .config/claude/skills/agent-browser/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/agent-browser/SKILL.md: sha256:3a7520e64de2dfaa516b6721c001e84e06e3c06a187b82af029ae721540ebfac
+    .config/claude/skills/agent-browser/SKILL.md: sha256:3a7520e64de2dfaa516b6721c001e84e06e3c06a187b82af029ae721540ebfac
+  content_hash: sha256:dd491d53824ad9286ec950aee667098446332429a6d41fe28b4ba11f1959264c
+- repo_url: vercel-labs/skills
+  name: find-skills
+  host: github.com
+  resolved_commit: 435076e78988e1e6ec40d00b0b1d76bdbbc5419a
+  version: unknown
+  virtual_path: skills/find-skills
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/find-skills
+  - .agents/skills/find-skills/SKILL.md
+  - .config/claude/skills/find-skills
+  - .config/claude/skills/find-skills/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/find-skills/SKILL.md: sha256:c00eeea0e13e74fe4a9d84ba0a8542205a1b736d65f13134fe1a6647eb14976f
+    .config/claude/skills/find-skills/SKILL.md: sha256:c00eeea0e13e74fe4a9d84ba0a8542205a1b736d65f13134fe1a6647eb14976f
+  content_hash: sha256:913b9d37d0d54047dd65222bb8c67b2bf04e3cb87dcad1729068d7a8b2c8c396
+deployments:
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/add-cookbook
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/add-cookbook/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:89f9b4fd6ada5428498ca07fbf44ac5fe743f78584a73378b27d14d10d8dbe28
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-browser
+  runtime: null
+  scope: project
+  owners:
+  - vercel-labs/agent-browser/skills/agent-browser
+  active_owner: vercel-labs/agent-browser/skills/agent-browser
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-browser/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - vercel-labs/agent-browser/skills/agent-browser
+  active_owner: vercel-labs/agent-browser/skills/agent-browser
+  content_hash: sha256:3a7520e64de2dfaa516b6721c001e84e06e3c06a187b82af029ae721540ebfac
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/architect
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/architect
+  active_owner: backnotprop/pstack/skills/architect
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/architect/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/architect
+  active_owner: backnotprop/pstack/skills/architect
+  content_hash: sha256:aea83d7aa109eb73402182701b14c289844663ad9c8f959fedbef2df66787ce0
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/architect/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/architect
+  active_owner: backnotprop/pstack/skills/architect
+  content_hash: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/arena
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/arena
+  active_owner: backnotprop/pstack/skills/arena
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/arena/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/arena
+  active_owner: backnotprop/pstack/skills/arena
+  content_hash: sha256:378f97354f4b8151f3e70c29e8828d0ca04275de1b3cfbba947e30aaa35a175d
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/arena/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/arena
+  active_owner: backnotprop/pstack/skills/arena
+  content_hash: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/baseline-ui
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/baseline-ui
+  active_owner: ibelick/skills/skills/baseline-ui
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/baseline-ui/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/baseline-ui
+  active_owner: ibelick/skills/skills/baseline-ui
+  content_hash: sha256:fea3322f36d58fdafafce2aef56e4556dd2ac7b20876b7dff7d8be7f25fa597f
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/blast-radius
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/blast-radius
+  active_owner: backnotprop/pstack/skills/blast-radius
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/blast-radius/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/blast-radius
+  active_owner: backnotprop/pstack/skills/blast-radius
+  content_hash: sha256:4248d03e22365207d2e5f90c9542720f80a88a6b42fd542ef88dde3cf9f9223f
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/blast-radius/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/blast-radius
+  active_owner: backnotprop/pstack/skills/blast-radius
+  content_hash: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/codebase-design
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/codebase-design
+  active_owner: mattpocock/skills/skills/engineering/codebase-design
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/codebase-design/DEEPENING.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/codebase-design
+  active_owner: mattpocock/skills/skills/engineering/codebase-design
+  content_hash: sha256:f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/codebase-design/DESIGN-IT-TWICE.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/codebase-design
+  active_owner: mattpocock/skills/skills/engineering/codebase-design
+  content_hash: sha256:8e740bf98446dbd4dfdc132ac4346d9a7eedaf93de6a495889171cf7f99f16bd
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/codebase-design/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/codebase-design
+  active_owner: mattpocock/skills/skills/engineering/codebase-design
+  content_hash: sha256:2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/codebase-design/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/codebase-design
+  active_owner: mattpocock/skills/skills/engineering/codebase-design
+  content_hash: sha256:edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/commit
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/commit/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:ccebb3c290b3eda1f639161ec2e2e8a96c77ecd1a8aa55892ca34be88d1faf42
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/create-design-md
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/create-design-md
+  active_owner: ibelick/skills/skills/create-design-md
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/create-design-md/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/create-design-md
+  active_owner: ibelick/skills/skills/create-design-md
+  content_hash: sha256:adba4fa94a9ca0291811ac26405e8fe15c1a6375743a80971c6f895bb837eeed
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/diagnosing-bugs
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/diagnosing-bugs
+  active_owner: mattpocock/skills/skills/engineering/diagnosing-bugs
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/diagnosing-bugs/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/diagnosing-bugs
+  active_owner: mattpocock/skills/skills/engineering/diagnosing-bugs
+  content_hash: sha256:77f3cf31bc99b2f49af943222526531fcc9fc41d047626d3640e875e85af3e84
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/diagnosing-bugs/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/diagnosing-bugs
+  active_owner: mattpocock/skills/skills/engineering/diagnosing-bugs
+  content_hash: sha256:3e430dbe4334a87597488c060cb3dc3786bb00c9182877d6f5ec41f62490e90b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/diagnosing-bugs/scripts/hitl-loop.template.sh
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/diagnosing-bugs
+  active_owner: mattpocock/skills/skills/engineering/diagnosing-bugs
+  content_hash: sha256:35103539fc36873eea36074769ad454f9379d6fc8b2dc0e26ce987fd3bfe5503
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/domain-modeling
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/domain-modeling
+  active_owner: mattpocock/skills/skills/engineering/domain-modeling
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/domain-modeling/ADR-FORMAT.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/domain-modeling
+  active_owner: mattpocock/skills/skills/engineering/domain-modeling
+  content_hash: sha256:944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/domain-modeling/CONTEXT-FORMAT.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/domain-modeling
+  active_owner: mattpocock/skills/skills/engineering/domain-modeling
+  content_hash: sha256:17ab16ce783e4d2801ee52fd9acdf550cbf44de65ae76797a93943bbedf22a13
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/domain-modeling/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/domain-modeling
+  active_owner: mattpocock/skills/skills/engineering/domain-modeling
+  content_hash: sha256:327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/domain-modeling/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/domain-modeling
+  active_owner: mattpocock/skills/skills/engineering/domain-modeling
+  content_hash: sha256:f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/explainer
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/explainer/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:99e089961affbf6f52dcc9ddb78ef4af886c35cb4b1616d350888b72e93778ea
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/explainer/references/figures.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:84fd0e8cb8c82d98520241f6dec71147f8f0d0c160df335c0c5cb88e8e885912
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/explainer/references/persona.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:701c296db39bf22c0afff3a97a256cf98f8ed5427d9408d241f0222f344d518e
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/explainer/references/writing.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:9c38b31474296f0b045c5ee24ab35d81362e8b95ad62a1ccc488bbd7f3a040a6
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/explainer/scripts/build-html.mjs
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:c05ee674936b2af1094ae22eea34b1d05a107122c7e94f691ba8693098265b16
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/explainer/scripts/figure-arrows.mjs
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:7099992138a441cead13642eb2ed256219b68933dfdb0edbcab20158bc3909eb
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/explainer/scripts/figure-check.mjs
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:83e55a25bbac2c16f69667b169825c09cc983e2cf596035d272a122e747a4a35
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/explainer/scripts/figure-variants.mjs
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:330c1c9e2dd50aa1a533054270ddcbc4c53977919c48a0c78009549343c85d30
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/explainer/scripts/icons.mjs
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:b33cd85be42e29c81a370ba3e497c1fc4f67ac2f079cace63899dedd2c57e944
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/explainer/scripts/tlc-to-mermaid.mjs
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:91999c925194e8403cd6c6ff8df5fac28f31b4ef5f8dc5b3c23e30d0c4ebe0d2
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/explainer/scripts/verify-doc.mjs
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:05fc79132c7c4a63714a1ddb42083fe358264f3f49566c2c9de09ddc88f45362
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/find-skills
+  runtime: null
+  scope: project
+  owners:
+  - vercel-labs/skills/skills/find-skills
+  active_owner: vercel-labs/skills/skills/find-skills
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/find-skills/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - vercel-labs/skills/skills/find-skills
+  active_owner: vercel-labs/skills/skills/find-skills
+  content_hash: sha256:c00eeea0e13e74fe4a9d84ba0a8542205a1b736d65f13134fe1a6647eb14976f
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/first-reader
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/first-reader/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/first-reader/NOTICE
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:87ee09615b36efd2e9b1c60a93224441c2c9958f54b7fb6131249d472ba4b6d6
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/first-reader/README.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:b21d577ae0c25a04fe1fbface5f19e18f79d8ddcf724198b700e3295b026e193
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/first-reader/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:51ead158e27a65eff7c1bacc5db8a89d1ed1101b44b3b57fa05440f60582d55d
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/first-reader/references/interview.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:1cfe4df25d1f5db6e1ecb869172ed4cc59cdf7c1ce21036a521d6f7336513093
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/first-reader/references/personas.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:80ed354630f231235f47b096b6d6feb0b2ae854ff0beb47c6e72ac99d892aa02
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/first-reader/references/report.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:eb79fcd5800ee7500257bd01e9da09e38c9fb048a17242feaa81c7c053e66cb8
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/first-reader/references/room.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:4ab04a5d7ed4fa0795de189d4e6cc0370d566aedf5aff5f2b6e9741133a907b9
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/first-reader/scripts/ask.py
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:4f474f8e7e41808fba18152b0edc4d84333e6fdda877b622ad9ef6cc8c5c680e
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/first-reader/scripts/feed.py
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:2f1267f7367f4bcf548fa28151ebdc713511a26a43f85dcc5ba7c3addcd669a7
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/first-reader/scripts/recall.py
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:77d54c219d721f9cd56db710af17efed79750fde69a5647908861f212724ea9f
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/first-reader/scripts/room.py
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:100b61bd9e1d8ac0af8e51c7c630e133bc1cd3b2f9acb3b5c5cf1c7c72030657
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/first-reader/scripts/room_template.html
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:8631c113a79ff74c25df88267342a690badc634a3fe6d9e578d48d8d7da0f32e
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/first-reader/scripts/signals.py
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:4e9096ac2e5dac1ff8707689e9b816f6cc52de9872b5ed42d2342cb012f981aa
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/first-reader/scripts/skim.py
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:47ceffc0b6c2a737e206a97b34fba2dff493e328bb8f68c371fd810201335ecb
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/fixing-accessibility
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/fixing-accessibility
+  active_owner: ibelick/skills/skills/fixing-accessibility
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/fixing-accessibility/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/fixing-accessibility
+  active_owner: ibelick/skills/skills/fixing-accessibility
+  content_hash: sha256:549261e8a53b53a1a20c0ddbf736821e5fc0876ad82eee76e0efab8e9ee9dadf
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/fixing-metadata
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/fixing-metadata
+  active_owner: ibelick/skills/skills/fixing-metadata
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/fixing-metadata/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/fixing-metadata
+  active_owner: ibelick/skills/skills/fixing-metadata
+  content_hash: sha256:b8315ff95a92dcfa48c33e2b4838a31d9448bd46252aab45726549ce865d6547
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/fixing-motion-performance
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/fixing-motion-performance
+  active_owner: ibelick/skills/skills/fixing-motion-performance
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/fixing-motion-performance/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/fixing-motion-performance
+  active_owner: ibelick/skills/skills/fixing-motion-performance
+  content_hash: sha256:0a2d654902bc04263ce68c8c02967ef03f17b482e855360a5463211d99d7baa9
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/frontend-design
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/frontend-design
+  active_owner: anthropics/skills/skills/frontend-design
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/frontend-design/LICENSE.txt
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/frontend-design
+  active_owner: anthropics/skills/skills/frontend-design
+  content_hash: sha256:0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/frontend-design/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/frontend-design
+  active_owner: anthropics/skills/skills/frontend-design
+  content_hash: sha256:1608ea77fbb6fc30d13a97d12cfa8ebf31358d40f0dd97beed24829d6b3f45dd
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/git-wt
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/git-wt/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:7c075e5cd5bf134677e7e60f763f8c79d5fa5fa68e8fdfad602ba29729f2d1a9
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/grilling
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/grilling
+  active_owner: mattpocock/skills/skills/productivity/grilling
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/grilling/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/grilling
+  active_owner: mattpocock/skills/skills/productivity/grilling
+  content_hash: sha256:10ff989e7498b23b5acb49d5048f11dcd906757d2f79c5cdf8a00001381296f2
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/grilling/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/grilling
+  active_owner: mattpocock/skills/skills/productivity/grilling
+  content_hash: sha256:1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/how
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/how
+  active_owner: backnotprop/pstack/skills/how
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/how/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/how
+  active_owner: backnotprop/pstack/skills/how
+  content_hash: sha256:b911c4eac292e458e6685e445562c3aed98155b2be80b43d6d1ed1aa2b13c154
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/how/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/how
+  active_owner: backnotprop/pstack/skills/how
+  content_hash: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/improve-ui
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/improve-ui
+  active_owner: ibelick/skills/skills/improve-ui
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/improve-ui/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/improve-ui
+  active_owner: ibelick/skills/skills/improve-ui
+  content_hash: sha256:fa2ac808f6d9dab7bb3620880b014d2c18e227e5b006102856038096e573e69a
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/improve-ui/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/improve-ui
+  active_owner: ibelick/skills/skills/improve-ui
+  content_hash: sha256:933af431364517518cbcfcd4e70eb8e8b390ead920abc48c071a4eedb6747183
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/improve-ui/references/plan-template.md
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/improve-ui
+  active_owner: ibelick/skills/skills/improve-ui
+  content_hash: sha256:8faca7a14659a7f951d3b89fb730a43a4ce99966cc00481bf83d82b90f34b868
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/init-agents-repo
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/init-agents-repo/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:c1b0b5bb6d2f3436620e7e665abb3836b345b15df32f4ecc0a3d93f75e7c074f
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/init-infra
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/init-infra/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:663bbde451a2b1e9cd4d156dcd1cb64e8796ee55a863b7bcdb786a59c4b4fb1c
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/orca-cli
+  runtime: null
+  scope: project
+  owners:
+  - stablyai/orca/skills/orca-cli
+  active_owner: stablyai/orca/skills/orca-cli
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/orca-cli/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - stablyai/orca/skills/orca-cli
+  active_owner: stablyai/orca/skills/orca-cli
+  content_hash: sha256:6dcbd69045c74787be3385198750c67223709c5fa63a2ba3cfbbe0403e1219f5
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/orca-computer-use
+  runtime: null
+  scope: project
+  owners:
+  - stablyai/orca/skills/orca-computer-use
+  active_owner: stablyai/orca/skills/orca-computer-use
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/orca-computer-use/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - stablyai/orca/skills/orca-computer-use
+  active_owner: stablyai/orca/skills/orca-computer-use
+  content_hash: sha256:69376456185483ea494eb354be09bce5b8bde9d1c792e8cb1ce7687691d1a021
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/orca-linear
+  runtime: null
+  scope: project
+  owners:
+  - stablyai/orca/skills/orca-linear
+  active_owner: stablyai/orca/skills/orca-linear
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/orca-linear/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - stablyai/orca/skills/orca-linear
+  active_owner: stablyai/orca/skills/orca-linear
+  content_hash: sha256:39241e0aa2929344e3b38407215d737fb35de8421b4efb5cf2c767f91d0e7a9b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/orchestration
+  runtime: null
+  scope: project
+  owners:
+  - stablyai/orca/skills/orchestration
+  active_owner: stablyai/orca/skills/orchestration
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/orchestration/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - stablyai/orca/skills/orchestration
+  active_owner: stablyai/orca/skills/orchestration
+  content_hash: sha256:a7e3350f037698ebbce36b2818d8383ec6e96c2a4825537caab39a83b4fb4b7f
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/pr-map
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/pr-map/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:278852a3eb9a766ddc7f551958f4cc2177db8da32f94b6e9f7cc718e14fb6da9
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/pr-map/references/png-diagram.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:689c5e27da70fd0ef808b03dda55d0f1db323e1fe616ff1da5f160ce1497fc68
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/pr-map/references/reviewer-mode.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:243f48d6630d5bad51df30ba71b1bf02e72d187bd7524a2f9f467f420acfb504
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/pr-map/references/staleness.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:decdca684c528d887bdc42646e5c4f5327236f8d9cfc13a50174068e82855066
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/pr-map/scripts/_refs.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:e02e27792e08cb6b5455c1080c9e792232c760c40645aab58fec0455bff4be06
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/pr-map/scripts/_stale.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:bc3f644c5d2ac0507f0f09d6113b89306ac5bec0d6d11fb7ed05030f30d1da23
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/pr-map/scripts/check-model.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:d6f73d86584a2dd0f34e7457fc5406da763dd8ccb39d903c202448ffa8fbd648
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/pr-map/scripts/check-refs.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:ebcb38b691e8dd5a84d89929223db0953ecdced662bdb9a66d498ca5e869e940
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/pr-map/scripts/link-refs.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:11a9db6addbdbbb2cbb350e3daf1acc01bab227c8f626de1577093c24363ae74
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/pr-map/scripts/nudge.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:2b4fb0a5050eaa513cba54ba55acb14f1e08d9af412d813dc173210626b8cb05
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/pr-map/scripts/publish-asset.sh
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:046d775d8d6fc8ca0e83d6d647144f16049cc4292dd5a0b27893d3ae3cb30fad
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/pr-map/scripts/rasterize.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:2cb0c315b13ad49cdd58faa5327331c90454cfaf31890ce42b934ed1fd08b419
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/pr-map/scripts/render-section.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:fb75503c25efeb6b381b4fee11b0e6726091ccb25068d648573b0862d492a379
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/pr-map/scripts/stale-check.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:f30500cb4714323cbc59ac81c38a1638323e94b7848e85172f0102a83d94eaa5
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/pr-map/scripts/verify-evidence.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:c00aace4e66281ab265b5d722b03d1737f7eb71a5c7ced79d78df5dd6904a82b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/principle-prove-it-works
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/principle-prove-it-works
+  active_owner: backnotprop/pstack/skills/principle-prove-it-works
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/principle-prove-it-works/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/principle-prove-it-works
+  active_owner: backnotprop/pstack/skills/principle-prove-it-works
+  content_hash: sha256:3d6c482e341974cfcb8d19ebf66fb1d4274d8673af35e36d3c231a6aa9e03f25
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/principle-prove-it-works/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/principle-prove-it-works
+  active_owner: backnotprop/pstack/skills/principle-prove-it-works
+  content_hash: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/prototype
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/prototype
+  active_owner: mattpocock/skills/skills/engineering/prototype
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/prototype/LOGIC.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/prototype
+  active_owner: mattpocock/skills/skills/engineering/prototype
+  content_hash: sha256:f61c7d249e786a79ef289018901c348271e1798dd0b0bc5607b5c6f4d4a01ab9
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/prototype/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/prototype
+  active_owner: mattpocock/skills/skills/engineering/prototype
+  content_hash: sha256:714de632d116bb73f65cdb5a882db15b9369a6713b9a47c0fad827848f0bfbe3
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/prototype/UI.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/prototype
+  active_owner: mattpocock/skills/skills/engineering/prototype
+  content_hash: sha256:723211e878acbc7b6ff09755263f3295cde724ba902ff0064da41eed51d45ad3
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/prototype/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/prototype
+  active_owner: mattpocock/skills/skills/engineering/prototype
+  content_hash: sha256:5af65e43ab41a350436697b81e27b7f848d36782043b73c322bb2c9fa9cc55dc
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/research
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/research
+  active_owner: mattpocock/skills/skills/engineering/research
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/research/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/research
+  active_owner: mattpocock/skills/skills/engineering/research
+  content_hash: sha256:985569f15739c713d6784887c3d186d4ef9ac85bec5ad9c068d25bf0739928e4
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/research/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/research
+  active_owner: mattpocock/skills/skills/engineering/research
+  content_hash: sha256:9b4c470d63221c1f68f22df70b83e2f12401b317babe0d1b7b5f24a974474d0d
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/review-pr-comments
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/review-pr-comments/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:0a526a46c122de5eae80efa9db36783f5d36fed76644618cd591ee22798b0794
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/session-grep
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/session-grep/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:ed69db9c32880345f5e5d1c755414561c2d15849ee8178e1ac37cbb3cb925f20
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/session-grep/exclude.conf
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:6a5d3c6140e3332e625cd457a9a9bdd7fcb60a1723eccd2d0f743016405c95a2
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/session-grep/scripts/search.sh
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:385632d6df6128e1e5f39901a637ed5ab7769f64eeddcbd0b84d68d174bc95c5
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/show-me-your-work
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/show-me-your-work
+  active_owner: backnotprop/pstack/skills/show-me-your-work
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/show-me-your-work/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/show-me-your-work
+  active_owner: backnotprop/pstack/skills/show-me-your-work
+  content_hash: sha256:c681a767b7b59d064ee721b38afa6148cbdbc06f6392c0b7e23bd72840fb3098
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/show-me-your-work/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/show-me-your-work
+  active_owner: backnotprop/pstack/skills/show-me-your-work
+  content_hash: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/show-me-your-work/references/decision-log-template.tsv
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/show-me-your-work
+  active_owner: backnotprop/pstack/skills/show-me-your-work
+  content_hash: sha256:6779378006a2f5225e8c06deb84f1d913fb532041ebbb6e50d94600bfe3f4b76
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/show-me-your-work/scripts/log.sh
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/show-me-your-work
+  active_owner: backnotprop/pstack/skills/show-me-your-work
+  content_hash: sha256:a65a4bc5fb7cdeadbdb7b7ff1ca4682f4d9c42420942b2977cd17b46c4ac338e
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/skill-audit
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/skill-audit/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:bb2431a0bebadc21c593e0b8af63e04ea25acf681be2b05f31ae4d07e8d9b0c2
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/skill-audit/scripts/collect.sh
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:3ce302ecd8cf218a04fb8e0ac0665e3bd2db561b3129432bef6a0631c68ecf76
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/tdd
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/tdd
+  active_owner: mattpocock/skills/skills/engineering/tdd
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/tdd/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/tdd
+  active_owner: mattpocock/skills/skills/engineering/tdd
+  content_hash: sha256:cb01f66bebfaa25fa1f88e6b7e769cd9fd9f35b1120b8563749820738814c927
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/tdd/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/tdd
+  active_owner: mattpocock/skills/skills/engineering/tdd
+  content_hash: sha256:ea6f01cf1b8c06a4b0f5b649d74b1b8ce8685e72af1b38d70d877693e092af0b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/tdd/mocking.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/tdd
+  active_owner: mattpocock/skills/skills/engineering/tdd
+  content_hash: sha256:3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/tdd/tests.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/tdd
+  active_owner: mattpocock/skills/skills/engineering/tdd
+  content_hash: sha256:859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/ui-skills-root
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/ui-skills-root
+  active_owner: ibelick/skills/skills/ui-skills-root
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/ui-skills-root/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/ui-skills-root
+  active_owner: ibelick/skills/skills/ui-skills-root
+  content_hash: sha256:d4e1033f910467164a9cd3931277c1b309cb87c6d23cb5f184a65bfdf92b1c9c
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/unslop
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/unslop
+  active_owner: backnotprop/pstack/skills/unslop
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/unslop/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/unslop
+  active_owner: backnotprop/pstack/skills/unslop
+  content_hash: sha256:2b823fd069e031c1420180be8e0d4f5e2fd25bf2c428049e5c835c59a489b5e0
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/unslop/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/unslop
+  active_owner: backnotprop/pstack/skills/unslop
+  content_hash: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/why
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/why
+  active_owner: backnotprop/pstack/skills/why
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/why/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/why
+  active_owner: backnotprop/pstack/skills/why
+  content_hash: sha256:6b65b3180f1f1bd3b696d7933daf900747410c82931d220a3f57a98addb1c0fd
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/why/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/why
+  active_owner: backnotprop/pstack/skills/why
+  content_hash: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/work-digest
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/work-digest/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:03e383bb9a4c1fc82391cc56f01c92a3314718d37203e42fbb55ba6f57f99491
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/work-digest/scripts/collect.sh
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:ed10baf54692f0ff1cb8a2c204c1d6b7521e866cd0d212811c1db79db36a6241
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/add-cookbook
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/add-cookbook/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:89f9b4fd6ada5428498ca07fbf44ac5fe743f78584a73378b27d14d10d8dbe28
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/agent-browser
+  runtime: null
+  scope: project
+  owners:
+  - vercel-labs/agent-browser/skills/agent-browser
+  active_owner: vercel-labs/agent-browser/skills/agent-browser
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/agent-browser/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - vercel-labs/agent-browser/skills/agent-browser
+  active_owner: vercel-labs/agent-browser/skills/agent-browser
+  content_hash: sha256:3a7520e64de2dfaa516b6721c001e84e06e3c06a187b82af029ae721540ebfac
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/architect
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/architect
+  active_owner: backnotprop/pstack/skills/architect
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/architect/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/architect
+  active_owner: backnotprop/pstack/skills/architect
+  content_hash: sha256:aea83d7aa109eb73402182701b14c289844663ad9c8f959fedbef2df66787ce0
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/architect/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/architect
+  active_owner: backnotprop/pstack/skills/architect
+  content_hash: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/arena
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/arena
+  active_owner: backnotprop/pstack/skills/arena
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/arena/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/arena
+  active_owner: backnotprop/pstack/skills/arena
+  content_hash: sha256:378f97354f4b8151f3e70c29e8828d0ca04275de1b3cfbba947e30aaa35a175d
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/arena/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/arena
+  active_owner: backnotprop/pstack/skills/arena
+  content_hash: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/baseline-ui
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/baseline-ui
+  active_owner: ibelick/skills/skills/baseline-ui
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/baseline-ui/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/baseline-ui
+  active_owner: ibelick/skills/skills/baseline-ui
+  content_hash: sha256:fea3322f36d58fdafafce2aef56e4556dd2ac7b20876b7dff7d8be7f25fa597f
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/blast-radius
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/blast-radius
+  active_owner: backnotprop/pstack/skills/blast-radius
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/blast-radius/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/blast-radius
+  active_owner: backnotprop/pstack/skills/blast-radius
+  content_hash: sha256:4248d03e22365207d2e5f90c9542720f80a88a6b42fd542ef88dde3cf9f9223f
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/blast-radius/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/blast-radius
+  active_owner: backnotprop/pstack/skills/blast-radius
+  content_hash: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/codebase-design
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/codebase-design
+  active_owner: mattpocock/skills/skills/engineering/codebase-design
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/codebase-design/DEEPENING.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/codebase-design
+  active_owner: mattpocock/skills/skills/engineering/codebase-design
+  content_hash: sha256:f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/codebase-design/DESIGN-IT-TWICE.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/codebase-design
+  active_owner: mattpocock/skills/skills/engineering/codebase-design
+  content_hash: sha256:8e740bf98446dbd4dfdc132ac4346d9a7eedaf93de6a495889171cf7f99f16bd
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/codebase-design/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/codebase-design
+  active_owner: mattpocock/skills/skills/engineering/codebase-design
+  content_hash: sha256:2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/codebase-design/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/codebase-design
+  active_owner: mattpocock/skills/skills/engineering/codebase-design
+  content_hash: sha256:edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/commit
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/commit/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:ccebb3c290b3eda1f639161ec2e2e8a96c77ecd1a8aa55892ca34be88d1faf42
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/create-design-md
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/create-design-md
+  active_owner: ibelick/skills/skills/create-design-md
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/create-design-md/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/create-design-md
+  active_owner: ibelick/skills/skills/create-design-md
+  content_hash: sha256:adba4fa94a9ca0291811ac26405e8fe15c1a6375743a80971c6f895bb837eeed
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/diagnosing-bugs
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/diagnosing-bugs
+  active_owner: mattpocock/skills/skills/engineering/diagnosing-bugs
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/diagnosing-bugs/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/diagnosing-bugs
+  active_owner: mattpocock/skills/skills/engineering/diagnosing-bugs
+  content_hash: sha256:77f3cf31bc99b2f49af943222526531fcc9fc41d047626d3640e875e85af3e84
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/diagnosing-bugs/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/diagnosing-bugs
+  active_owner: mattpocock/skills/skills/engineering/diagnosing-bugs
+  content_hash: sha256:3e430dbe4334a87597488c060cb3dc3786bb00c9182877d6f5ec41f62490e90b
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/diagnosing-bugs/scripts/hitl-loop.template.sh
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/diagnosing-bugs
+  active_owner: mattpocock/skills/skills/engineering/diagnosing-bugs
+  content_hash: sha256:35103539fc36873eea36074769ad454f9379d6fc8b2dc0e26ce987fd3bfe5503
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/domain-modeling
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/domain-modeling
+  active_owner: mattpocock/skills/skills/engineering/domain-modeling
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/domain-modeling/ADR-FORMAT.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/domain-modeling
+  active_owner: mattpocock/skills/skills/engineering/domain-modeling
+  content_hash: sha256:944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/domain-modeling/CONTEXT-FORMAT.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/domain-modeling
+  active_owner: mattpocock/skills/skills/engineering/domain-modeling
+  content_hash: sha256:17ab16ce783e4d2801ee52fd9acdf550cbf44de65ae76797a93943bbedf22a13
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/domain-modeling/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/domain-modeling
+  active_owner: mattpocock/skills/skills/engineering/domain-modeling
+  content_hash: sha256:327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/domain-modeling/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/domain-modeling
+  active_owner: mattpocock/skills/skills/engineering/domain-modeling
+  content_hash: sha256:f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/explainer
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/explainer/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:99e089961affbf6f52dcc9ddb78ef4af886c35cb4b1616d350888b72e93778ea
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/explainer/references/figures.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:84fd0e8cb8c82d98520241f6dec71147f8f0d0c160df335c0c5cb88e8e885912
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/explainer/references/persona.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:701c296db39bf22c0afff3a97a256cf98f8ed5427d9408d241f0222f344d518e
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/explainer/references/writing.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:9c38b31474296f0b045c5ee24ab35d81362e8b95ad62a1ccc488bbd7f3a040a6
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/explainer/scripts/build-html.mjs
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:c05ee674936b2af1094ae22eea34b1d05a107122c7e94f691ba8693098265b16
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/explainer/scripts/figure-arrows.mjs
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:7099992138a441cead13642eb2ed256219b68933dfdb0edbcab20158bc3909eb
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/explainer/scripts/figure-check.mjs
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:83e55a25bbac2c16f69667b169825c09cc983e2cf596035d272a122e747a4a35
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/explainer/scripts/figure-variants.mjs
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:330c1c9e2dd50aa1a533054270ddcbc4c53977919c48a0c78009549343c85d30
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/explainer/scripts/icons.mjs
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:b33cd85be42e29c81a370ba3e497c1fc4f67ac2f079cace63899dedd2c57e944
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/explainer/scripts/tlc-to-mermaid.mjs
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:91999c925194e8403cd6c6ff8df5fac28f31b4ef5f8dc5b3c23e30d0c4ebe0d2
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/explainer/scripts/verify-doc.mjs
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/explainer
+  active_owner: mizchi/explainer/skills/explainer
+  content_hash: sha256:05fc79132c7c4a63714a1ddb42083fe358264f3f49566c2c9de09ddc88f45362
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/find-skills
+  runtime: null
+  scope: project
+  owners:
+  - vercel-labs/skills/skills/find-skills
+  active_owner: vercel-labs/skills/skills/find-skills
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/find-skills/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - vercel-labs/skills/skills/find-skills
+  active_owner: vercel-labs/skills/skills/find-skills
+  content_hash: sha256:c00eeea0e13e74fe4a9d84ba0a8542205a1b736d65f13134fe1a6647eb14976f
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/first-reader
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/first-reader/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/first-reader/NOTICE
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:87ee09615b36efd2e9b1c60a93224441c2c9958f54b7fb6131249d472ba4b6d6
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/first-reader/README.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:b21d577ae0c25a04fe1fbface5f19e18f79d8ddcf724198b700e3295b026e193
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/first-reader/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:51ead158e27a65eff7c1bacc5db8a89d1ed1101b44b3b57fa05440f60582d55d
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/first-reader/references/interview.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:1cfe4df25d1f5db6e1ecb869172ed4cc59cdf7c1ce21036a521d6f7336513093
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/first-reader/references/personas.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:80ed354630f231235f47b096b6d6feb0b2ae854ff0beb47c6e72ac99d892aa02
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/first-reader/references/report.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:eb79fcd5800ee7500257bd01e9da09e38c9fb048a17242feaa81c7c053e66cb8
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/first-reader/references/room.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:4ab04a5d7ed4fa0795de189d4e6cc0370d566aedf5aff5f2b6e9741133a907b9
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/first-reader/scripts/ask.py
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:4f474f8e7e41808fba18152b0edc4d84333e6fdda877b622ad9ef6cc8c5c680e
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/first-reader/scripts/feed.py
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:2f1267f7367f4bcf548fa28151ebdc713511a26a43f85dcc5ba7c3addcd669a7
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/first-reader/scripts/recall.py
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:77d54c219d721f9cd56db710af17efed79750fde69a5647908861f212724ea9f
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/first-reader/scripts/room.py
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:100b61bd9e1d8ac0af8e51c7c630e133bc1cd3b2f9acb3b5c5cf1c7c72030657
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/first-reader/scripts/room_template.html
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:8631c113a79ff74c25df88267342a690badc634a3fe6d9e578d48d8d7da0f32e
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/first-reader/scripts/signals.py
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:4e9096ac2e5dac1ff8707689e9b816f6cc52de9872b5ed42d2342cb012f981aa
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/first-reader/scripts/skim.py
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/explainer/skills/first-reader
+  active_owner: mizchi/explainer/skills/first-reader
+  content_hash: sha256:47ceffc0b6c2a737e206a97b34fba2dff493e328bb8f68c371fd810201335ecb
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/fixing-accessibility
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/fixing-accessibility
+  active_owner: ibelick/skills/skills/fixing-accessibility
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/fixing-accessibility/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/fixing-accessibility
+  active_owner: ibelick/skills/skills/fixing-accessibility
+  content_hash: sha256:549261e8a53b53a1a20c0ddbf736821e5fc0876ad82eee76e0efab8e9ee9dadf
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/fixing-metadata
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/fixing-metadata
+  active_owner: ibelick/skills/skills/fixing-metadata
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/fixing-metadata/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/fixing-metadata
+  active_owner: ibelick/skills/skills/fixing-metadata
+  content_hash: sha256:b8315ff95a92dcfa48c33e2b4838a31d9448bd46252aab45726549ce865d6547
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/fixing-motion-performance
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/fixing-motion-performance
+  active_owner: ibelick/skills/skills/fixing-motion-performance
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/fixing-motion-performance/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/fixing-motion-performance
+  active_owner: ibelick/skills/skills/fixing-motion-performance
+  content_hash: sha256:0a2d654902bc04263ce68c8c02967ef03f17b482e855360a5463211d99d7baa9
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/frontend-design
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/frontend-design
+  active_owner: anthropics/skills/skills/frontend-design
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/frontend-design/LICENSE.txt
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/frontend-design
+  active_owner: anthropics/skills/skills/frontend-design
+  content_hash: sha256:0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/frontend-design/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/frontend-design
+  active_owner: anthropics/skills/skills/frontend-design
+  content_hash: sha256:1608ea77fbb6fc30d13a97d12cfa8ebf31358d40f0dd97beed24829d6b3f45dd
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/git-wt
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/git-wt/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:7c075e5cd5bf134677e7e60f763f8c79d5fa5fa68e8fdfad602ba29729f2d1a9
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/grilling
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/grilling
+  active_owner: mattpocock/skills/skills/productivity/grilling
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/grilling/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/grilling
+  active_owner: mattpocock/skills/skills/productivity/grilling
+  content_hash: sha256:10ff989e7498b23b5acb49d5048f11dcd906757d2f79c5cdf8a00001381296f2
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/grilling/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/grilling
+  active_owner: mattpocock/skills/skills/productivity/grilling
+  content_hash: sha256:1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/how
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/how
+  active_owner: backnotprop/pstack/skills/how
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/how/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/how
+  active_owner: backnotprop/pstack/skills/how
+  content_hash: sha256:b911c4eac292e458e6685e445562c3aed98155b2be80b43d6d1ed1aa2b13c154
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/how/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/how
+  active_owner: backnotprop/pstack/skills/how
+  content_hash: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/improve-ui
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/improve-ui
+  active_owner: ibelick/skills/skills/improve-ui
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/improve-ui/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/improve-ui
+  active_owner: ibelick/skills/skills/improve-ui
+  content_hash: sha256:fa2ac808f6d9dab7bb3620880b014d2c18e227e5b006102856038096e573e69a
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/improve-ui/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/improve-ui
+  active_owner: ibelick/skills/skills/improve-ui
+  content_hash: sha256:933af431364517518cbcfcd4e70eb8e8b390ead920abc48c071a4eedb6747183
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/improve-ui/references/plan-template.md
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/improve-ui
+  active_owner: ibelick/skills/skills/improve-ui
+  content_hash: sha256:8faca7a14659a7f951d3b89fb730a43a4ce99966cc00481bf83d82b90f34b868
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/init-agents-repo
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/init-agents-repo/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:c1b0b5bb6d2f3436620e7e665abb3836b345b15df32f4ecc0a3d93f75e7c074f
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/init-infra
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/init-infra/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:663bbde451a2b1e9cd4d156dcd1cb64e8796ee55a863b7bcdb786a59c4b4fb1c
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/orca-cli
+  runtime: null
+  scope: project
+  owners:
+  - stablyai/orca/skills/orca-cli
+  active_owner: stablyai/orca/skills/orca-cli
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/orca-cli/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - stablyai/orca/skills/orca-cli
+  active_owner: stablyai/orca/skills/orca-cli
+  content_hash: sha256:6dcbd69045c74787be3385198750c67223709c5fa63a2ba3cfbbe0403e1219f5
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/orca-computer-use
+  runtime: null
+  scope: project
+  owners:
+  - stablyai/orca/skills/orca-computer-use
+  active_owner: stablyai/orca/skills/orca-computer-use
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/orca-computer-use/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - stablyai/orca/skills/orca-computer-use
+  active_owner: stablyai/orca/skills/orca-computer-use
+  content_hash: sha256:69376456185483ea494eb354be09bce5b8bde9d1c792e8cb1ce7687691d1a021
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/orca-linear
+  runtime: null
+  scope: project
+  owners:
+  - stablyai/orca/skills/orca-linear
+  active_owner: stablyai/orca/skills/orca-linear
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/orca-linear/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - stablyai/orca/skills/orca-linear
+  active_owner: stablyai/orca/skills/orca-linear
+  content_hash: sha256:39241e0aa2929344e3b38407215d737fb35de8421b4efb5cf2c767f91d0e7a9b
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/orchestration
+  runtime: null
+  scope: project
+  owners:
+  - stablyai/orca/skills/orchestration
+  active_owner: stablyai/orca/skills/orchestration
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/orchestration/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - stablyai/orca/skills/orchestration
+  active_owner: stablyai/orca/skills/orchestration
+  content_hash: sha256:a7e3350f037698ebbce36b2818d8383ec6e96c2a4825537caab39a83b4fb4b7f
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-explainer
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-explainer/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:226ab60dfc543523325b6e91419fe6d8c352924d84a2ea766ecdb53ba0acf754
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-explainer/references/reviewer-mode.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:86198eb7aea057eba2fc1ca015e317f07cb86e98f13fbcc744178f0c85bec557
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-explainer/scripts/_refs.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:bf9755249b03cd631cdd808faaf4b98df35a3f840020f3e4f076d819aef116bb
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-explainer/scripts/_stale.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:bc3f644c5d2ac0507f0f09d6113b89306ac5bec0d6d11fb7ed05030f30d1da23
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-explainer/scripts/check-model.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:4f5b71cfcdb3246e2dfb802a9db2fdac33a240b596c9cd8c4dcf3769028c46ef
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-explainer/scripts/check-refs.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:ebcb38b691e8dd5a84d89929223db0953ecdced662bdb9a66d498ca5e869e940
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-explainer/scripts/link-refs.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:11a9db6addbdbbb2cbb350e3daf1acc01bab227c8f626de1577093c24363ae74
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-explainer/scripts/nudge.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:dc2792f19880e8fb8c5adcf101a0b1cd551d54e78777ad4eec34959417aee82e
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-explainer/scripts/publish-asset.sh
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:046d775d8d6fc8ca0e83d6d647144f16049cc4292dd5a0b27893d3ae3cb30fad
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-explainer/scripts/rasterize.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:2cb0c315b13ad49cdd58faa5327331c90454cfaf31890ce42b934ed1fd08b419
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-explainer/scripts/stale-check.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:536968590709d5a411506e1ec52c245e1f28e5803acd6ef320a48d43379f2e91
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-map
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-map/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:278852a3eb9a766ddc7f551958f4cc2177db8da32f94b6e9f7cc718e14fb6da9
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-map/references/png-diagram.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:689c5e27da70fd0ef808b03dda55d0f1db323e1fe616ff1da5f160ce1497fc68
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-map/references/reviewer-mode.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:243f48d6630d5bad51df30ba71b1bf02e72d187bd7524a2f9f467f420acfb504
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-map/references/staleness.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:decdca684c528d887bdc42646e5c4f5327236f8d9cfc13a50174068e82855066
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-map/scripts/__pycache__/_refs.cpython-314.pyc
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:f5fdb0f858fde1b67bc1a2cb3b3ece07fb84e245729a12fccbb16db1b50c9cd9
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-map/scripts/__pycache__/_refs.cpython-315.pyc
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:779789b0ba9752c5964ef56e2d1d3bf22b770b91b8ada12a584efb5821052391
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-map/scripts/__pycache__/_stale.cpython-314.pyc
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:d68205c75888fafc1c732977646d2450f139a7b11261db0595c506af6b6439c7
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-map/scripts/__pycache__/_stale.cpython-315.pyc
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:b41ab2842c2fb6e392ba5a830b834e34a7e74d31bc5d321dcee323e212f6448c
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-map/scripts/_refs.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:e02e27792e08cb6b5455c1080c9e792232c760c40645aab58fec0455bff4be06
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-map/scripts/_stale.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:bc3f644c5d2ac0507f0f09d6113b89306ac5bec0d6d11fb7ed05030f30d1da23
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-map/scripts/check-model.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:d6f73d86584a2dd0f34e7457fc5406da763dd8ccb39d903c202448ffa8fbd648
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-map/scripts/check-refs.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:ebcb38b691e8dd5a84d89929223db0953ecdced662bdb9a66d498ca5e869e940
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-map/scripts/link-refs.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:11a9db6addbdbbb2cbb350e3daf1acc01bab227c8f626de1577093c24363ae74
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-map/scripts/nudge.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:2b4fb0a5050eaa513cba54ba55acb14f1e08d9af412d813dc173210626b8cb05
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-map/scripts/publish-asset.sh
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:046d775d8d6fc8ca0e83d6d647144f16049cc4292dd5a0b27893d3ae3cb30fad
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-map/scripts/rasterize.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:2cb0c315b13ad49cdd58faa5327331c90454cfaf31890ce42b934ed1fd08b419
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-map/scripts/render-section.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:fb75503c25efeb6b381b4fee11b0e6726091ccb25068d648573b0862d492a379
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-map/scripts/stale-check.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:f30500cb4714323cbc59ac81c38a1638323e94b7848e85172f0102a83d94eaa5
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/pr-map/scripts/verify-evidence.py
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:c00aace4e66281ab265b5d722b03d1737f7eb71a5c7ced79d78df5dd6904a82b
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/principle-prove-it-works
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/principle-prove-it-works
+  active_owner: backnotprop/pstack/skills/principle-prove-it-works
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/principle-prove-it-works/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/principle-prove-it-works
+  active_owner: backnotprop/pstack/skills/principle-prove-it-works
+  content_hash: sha256:3d6c482e341974cfcb8d19ebf66fb1d4274d8673af35e36d3c231a6aa9e03f25
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/principle-prove-it-works/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/principle-prove-it-works
+  active_owner: backnotprop/pstack/skills/principle-prove-it-works
+  content_hash: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/prototype
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/prototype
+  active_owner: mattpocock/skills/skills/engineering/prototype
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/prototype/LOGIC.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/prototype
+  active_owner: mattpocock/skills/skills/engineering/prototype
+  content_hash: sha256:f61c7d249e786a79ef289018901c348271e1798dd0b0bc5607b5c6f4d4a01ab9
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/prototype/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/prototype
+  active_owner: mattpocock/skills/skills/engineering/prototype
+  content_hash: sha256:714de632d116bb73f65cdb5a882db15b9369a6713b9a47c0fad827848f0bfbe3
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/prototype/UI.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/prototype
+  active_owner: mattpocock/skills/skills/engineering/prototype
+  content_hash: sha256:723211e878acbc7b6ff09755263f3295cde724ba902ff0064da41eed51d45ad3
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/prototype/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/prototype
+  active_owner: mattpocock/skills/skills/engineering/prototype
+  content_hash: sha256:5af65e43ab41a350436697b81e27b7f848d36782043b73c322bb2c9fa9cc55dc
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/research
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/research
+  active_owner: mattpocock/skills/skills/engineering/research
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/research/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/research
+  active_owner: mattpocock/skills/skills/engineering/research
+  content_hash: sha256:985569f15739c713d6784887c3d186d4ef9ac85bec5ad9c068d25bf0739928e4
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/research/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/research
+  active_owner: mattpocock/skills/skills/engineering/research
+  content_hash: sha256:9b4c470d63221c1f68f22df70b83e2f12401b317babe0d1b7b5f24a974474d0d
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/review-pr-comments
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/review-pr-comments/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:0a526a46c122de5eae80efa9db36783f5d36fed76644618cd591ee22798b0794
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/session-grep
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/session-grep/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:ed69db9c32880345f5e5d1c755414561c2d15849ee8178e1ac37cbb3cb925f20
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/session-grep/exclude.conf
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:6a5d3c6140e3332e625cd457a9a9bdd7fcb60a1723eccd2d0f743016405c95a2
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/session-grep/scripts/search.sh
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:385632d6df6128e1e5f39901a637ed5ab7769f64eeddcbd0b84d68d174bc95c5
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/show-me-your-work
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/show-me-your-work
+  active_owner: backnotprop/pstack/skills/show-me-your-work
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/show-me-your-work/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/show-me-your-work
+  active_owner: backnotprop/pstack/skills/show-me-your-work
+  content_hash: sha256:c681a767b7b59d064ee721b38afa6148cbdbc06f6392c0b7e23bd72840fb3098
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/show-me-your-work/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/show-me-your-work
+  active_owner: backnotprop/pstack/skills/show-me-your-work
+  content_hash: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/show-me-your-work/references/decision-log-template.tsv
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/show-me-your-work
+  active_owner: backnotprop/pstack/skills/show-me-your-work
+  content_hash: sha256:6779378006a2f5225e8c06deb84f1d913fb532041ebbb6e50d94600bfe3f4b76
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/show-me-your-work/scripts/log.sh
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/show-me-your-work
+  active_owner: backnotprop/pstack/skills/show-me-your-work
+  content_hash: sha256:a65a4bc5fb7cdeadbdb7b7ff1ca4682f4d9c42420942b2977cd17b46c4ac338e
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/skill-audit
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/skill-audit/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:bb2431a0bebadc21c593e0b8af63e04ea25acf681be2b05f31ae4d07e8d9b0c2
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/skill-audit/scripts/collect.sh
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:3ce302ecd8cf218a04fb8e0ac0665e3bd2db561b3129432bef6a0631c68ecf76
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/tdd
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/tdd
+  active_owner: mattpocock/skills/skills/engineering/tdd
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/tdd/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/tdd
+  active_owner: mattpocock/skills/skills/engineering/tdd
+  content_hash: sha256:cb01f66bebfaa25fa1f88e6b7e769cd9fd9f35b1120b8563749820738814c927
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/tdd/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/tdd
+  active_owner: mattpocock/skills/skills/engineering/tdd
+  content_hash: sha256:ea6f01cf1b8c06a4b0f5b649d74b1b8ce8685e72af1b38d70d877693e092af0b
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/tdd/mocking.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/tdd
+  active_owner: mattpocock/skills/skills/engineering/tdd
+  content_hash: sha256:3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/tdd/tests.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/tdd
+  active_owner: mattpocock/skills/skills/engineering/tdd
+  content_hash: sha256:859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/ui-skills-root
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/ui-skills-root
+  active_owner: ibelick/skills/skills/ui-skills-root
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/ui-skills-root/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ibelick/skills/skills/ui-skills-root
+  active_owner: ibelick/skills/skills/ui-skills-root
+  content_hash: sha256:d4e1033f910467164a9cd3931277c1b309cb87c6d23cb5f184a65bfdf92b1c9c
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/unslop
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/unslop
+  active_owner: backnotprop/pstack/skills/unslop
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/unslop/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/unslop
+  active_owner: backnotprop/pstack/skills/unslop
+  content_hash: sha256:2b823fd069e031c1420180be8e0d4f5e2fd25bf2c428049e5c835c59a489b5e0
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/unslop/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/unslop
+  active_owner: backnotprop/pstack/skills/unslop
+  content_hash: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/why
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/why
+  active_owner: backnotprop/pstack/skills/why
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/why/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/why
+  active_owner: backnotprop/pstack/skills/why
+  content_hash: sha256:6b65b3180f1f1bd3b696d7933daf900747410c82931d220a3f57a98addb1c0fd
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/why/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - backnotprop/pstack/skills/why
+  active_owner: backnotprop/pstack/skills/why
+  content_hash: sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/work-digest
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/work-digest/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:03e383bb9a4c1fc82391cc56f01c92a3314718d37203e42fbb55ba6f57f99491
+- kind: project-relative
+  target: claude
+  value: .config/claude/skills/work-digest/scripts/collect.sh
+  runtime: null
+  scope: project
+  owners:
+  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  content_hash: sha256:ed10baf54692f0ff1cb8a2c204c1d6b7521e866cd0d212811c1db79db36a6241
+- kind: project-relative
+  target: legacy
+  value: .config/claude/skills/code-review
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/code-review
+  active_owner: mattpocock/skills/skills/engineering/code-review
+  content_hash: null
+- kind: project-relative
+  target: legacy
+  value: .config/claude/skills/code-review/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/code-review
+  active_owner: mattpocock/skills/skills/engineering/code-review
+  content_hash: sha256:47f4e52c21694def9c7c11cbfbf891ca35eac7a93e395797515be3c8a409ae50
+- kind: project-relative
+  target: legacy
+  value: .config/claude/skills/code-review/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/code-review
+  active_owner: mattpocock/skills/skills/engineering/code-review
+  content_hash: sha256:8229ca854e11dc8e6aef2131ee03f31fb1561cf905fab9ccc325180cf3331352
+- kind: project-relative
+  target: legacy
+  value: .config/claude/skills/computer-use
+  runtime: null
+  scope: project
+  owners:
+  - stablyai/orca/skills/computer-use
+  active_owner: stablyai/orca/skills/computer-use
+  content_hash: null
+- kind: project-relative
+  target: legacy
+  value: .config/claude/skills/computer-use/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - stablyai/orca/skills/computer-use
+  active_owner: stablyai/orca/skills/computer-use
+  content_hash: sha256:a3fcca06875e354a470e7daef5619172a3615fbbf82900ff3e0a65636fc694c6
+- kind: project-relative
+  target: legacy
+  value: .config/claude/skills/resolving-merge-conflicts
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/resolving-merge-conflicts
+  active_owner: mattpocock/skills/skills/engineering/resolving-merge-conflicts
+  content_hash: null
+- kind: project-relative
+  target: legacy
+  value: .config/claude/skills/resolving-merge-conflicts/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/resolving-merge-conflicts
+  active_owner: mattpocock/skills/skills/engineering/resolving-merge-conflicts
+  content_hash: sha256:9d8114f8ef0b31f535a265fc05c364bd8cf2e2895a830040e06c22acb11f54b0
+- kind: project-relative
+  target: legacy
+  value: .config/claude/skills/resolving-merge-conflicts/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/resolving-merge-conflicts
+  active_owner: mattpocock/skills/skills/engineering/resolving-merge-conflicts
+  content_hash: sha256:a1f4f96838f2ed6282eb28abbbf99029cb8fadce552baf53da90a025b8bffddf
+- kind: uri
+  target: mcp
+  value: context7
+  runtime: antigravity
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+- kind: uri
+  target: mcp
+  value: context7
+  runtime: claude
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+- kind: uri
+  target: mcp
+  value: context7
+  runtime: codex
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+mcp_servers:
+- context7
+mcp_configs:
+  context7:
+    name: context7
+    transport: http
+    url: https://mcp.context7.com/mcp
+mcp_target_servers:
+  antigravity:
+  - context7
+  claude:
+  - context7
+  codex:
+  - context7

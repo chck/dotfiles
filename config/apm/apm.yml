@@ -9,6 +9,10 @@
 # drop the `--only apm` either: a plain `apm install -g` also takes over the MCP
 # block, resolves its target set from `targets:` below, and prunes the servers
 # of every runtime outside it — which strips context7 from Codex and Antigravity.
+# The versions apm resolved are recorded in apm.lock.yaml next to this file. It is
+# copied to ~/.apm/ on a machine that has none (cookbooks/claude), never linked:
+# apm replaces its lock file on every run, which would turn a symlink into a plain
+# file. After `apm update`, copy ~/.apm/apm.lock.yaml back here and commit it.
 name: chck-dotfiles
 version: 1.0.0
 description: Agent skills for chck/dotfiles
