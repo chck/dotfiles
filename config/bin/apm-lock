@@ -1,0 +1,70 @@
+#!/usr/bin/env zsh
+# Refresh the apm skills and record the result in config/apm/apm.lock.yaml.
+#
+# `apm update` moves every skill to the latest upstream commit and rewrites
+# ~/.apm/apm.lock.yaml. That file is only a machine-local copy; the one a fresh
+# Mac is seeded from lives in this repository (see cookbooks/claude), so the
+# update is not finished until the lock is copied back and committed.
+#
+# Usage:
+#   apm-lock         update, copy the lock back, show what changed
+#   apm-lock -n      show the update plan and stop; nothing is changed
+#
+# The copy goes to the checkout that ~/.apm/apm.yml points at. Commit it from a
+# worktree like any other change; the script never commits.
+
+emulate -L zsh
+setopt no_unset pipe_fail
+
+dry_run=0
+case "${1:-}" in
+  '') ;;
+  -n | --dry-run) dry_run=1 ;;
+  *)
+    print -u2 "usage: apm-lock [-n|--dry-run]"
+    exit 2
+    ;;
+esac
+
+if ! command -v apm > /dev/null 2>&1; then
+  print -u2 "apm-lock: apm is not on PATH. Run \`mise install\` and try again."
+  exit 1
+fi
+
+manifest="$HOME/.apm/apm.yml"
+if [[ ! -L $manifest ]]; then
+  print -u2 "apm-lock: $manifest is not a symlink into the dotfiles repository. Provision with ./install.sh first."
+  exit 1
+fi
+repo_lock="${manifest:A:h}/apm.lock.yaml"
+
+if (( dry_run )); then
+  apm update --global --dry-run
+  exit $?
+fi
+
+apm update --global --yes || {
+  print -u2 "apm-lock: apm update failed; the lock in the repository was not touched."
+  exit 1
+}
+
+# `apm update -g` also rewrites the MCP config and drops context7 from Codex
+# (measured: config.toml went from 2 matches to 0). cookbooks/codex owns the one
+# run that writes every target at once, so repeat it here with the same flags.
+CODEX_HOME="$HOME/.codex" apm install --global --only mcp --target claude,agy,codex || {
+  print -u2 "apm-lock: restoring the MCP servers failed. Run \`CODEX_HOME=\$HOME/.codex apm install -g --only mcp --target claude,agy,codex\` before using Codex."
+  exit 1
+}
+
+cp "$HOME/.apm/apm.lock.yaml" "$repo_lock" || {
+  print -u2 "apm-lock: could not copy the lock to $repo_lock."
+  exit 1
+}
+
+repo_dir="${repo_lock:h}"
+if git -C "$repo_dir" diff --quiet -- "$repo_lock"; then
+  print "apm-lock: no change; $repo_lock is already current."
+else
+  git -C "$repo_dir" diff --stat -- "$repo_lock"
+  print "apm-lock: $repo_lock now differs from the committed lock. Review the diff and commit it from a worktree."
+fi
