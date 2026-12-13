@@ -85,6 +85,23 @@ dependencies:
     # which are installed there and not in the repository being explained.
     - mizchi/explainer/skills/explainer
     - mizchi/explainer/skills/first-reader
+    # backnotprop/pstack — standalone mirror of cursor/plugins/pstack (Poteto).
+    # Curated: only the verification and design layer that the first-party skills
+    # lack. `tdd` and `interrogate` are left out because `tdd` and `grilling`
+    # above cover them, and `poteto-mode` with the other `principle-*` skills is
+    # left out because it would compete with the terse style in config/AGENTS.md.
+    # The skills that name `poteto-mode` only use it to pick subagent effort and
+    # fall back to the default without it. `arena`, `how`, `why` and `unslop` are
+    # dependencies of `blast-radius` and `architect`. Pinned to one commit, like
+    # obsidian-vault's apm.yml, so an upstream change is a reviewed diff here.
+    - backnotprop/pstack/skills/blast-radius#a1940ee2ebf6759bf801878b114f895d40dd0e50
+    - backnotprop/pstack/skills/architect#a1940ee2ebf6759bf801878b114f895d40dd0e50
+    - backnotprop/pstack/skills/principle-prove-it-works#a1940ee2ebf6759bf801878b114f895d40dd0e50
+    - backnotprop/pstack/skills/show-me-your-work#a1940ee2ebf6759bf801878b114f895d40dd0e50
+    - backnotprop/pstack/skills/arena#a1940ee2ebf6759bf801878b114f895d40dd0e50
+    - backnotprop/pstack/skills/how#a1940ee2ebf6759bf801878b114f895d40dd0e50
+    - backnotprop/pstack/skills/why#a1940ee2ebf6759bf801878b114f895d40dd0e50
+    - backnotprop/pstack/skills/unslop#a1940ee2ebf6759bf801878b114f895d40dd0e50
   # Context7 is registered in the apm MCP registry and can be deployed to each
   # target. MCP entries are registry-resolved by apm, even when a URL is also
   # supplied, so keep unregistered servers out of this manifest.

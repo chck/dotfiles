@@ -81,6 +81,15 @@ src/app_name
   speaks only when a map already in the body has gone stale. `PR_MAP_AUTO=0` silences the hooks, `=always`
   makes the first one say to run the skill without asking.
 
+## Verification
+- Before non-trivial implementation, run the `architect` skill to sketch types,
+  signatures and module layout first
+- When reviewing a diff, run the `blast-radius` skill on top of the `review` skill
+  to find what the change could break outside the diff
+- Before declaring work done, follow the `principle-prove-it-works` skill: check
+  the real artifact, not a proxy
+- `poteto-mode` is deliberately not installed; ignore its mentions inside pstack skills
+
 ## Commands
 - Use cargo-make as command launcher, alias is `makers`
 - Show all commands: `makers help`
