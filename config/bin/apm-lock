@@ -80,17 +80,29 @@ restore_mcp() {
   done
 }
 
-update_rc=0
-{
-  apm update --global --yes || {
-    print -u2 "apm-lock: apm update failed; the lock in the repository was not touched."
-    update_rc=1
-  }
-} always {
+# Runs once, on the normal path right after the update and, through the traps,
+# when Ctrl-C, kill or a closed terminal ends the script during it: zsh's
+# `always` block does not run on a signal (measured: the Codex config stayed
+# clobbered and the backup directory leaked).
+restored=0
+cleanup() {
+  (( restored )) && return
+  restored=1
   restore_mcp
+  rm -rf "$backup_dir"
 }
-(( update_rc == 0 )) || { rm -rf "$backup_dir"; exit $update_rc; }
-rm -rf "$backup_dir"
+trap cleanup EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
+trap 'exit 129' HUP
+
+update_rc=0
+apm update --global --yes || {
+  print -u2 "apm-lock: apm update failed; the lock in the repository was not touched."
+  update_rc=1
+}
+cleanup
+(( update_rc == 0 )) || exit $update_rc
 
 cp "$HOME/.apm/apm.lock.yaml" "$repo_lock" || {
   print -u2 "apm-lock: could not copy the lock to $repo_lock."
