@@ -81,6 +81,18 @@ src/app_name
   speaks only when a map already in the body has gone stale. `PR_MAP_AUTO=0` silences the hooks, `=always`
   makes the first one say to run the skill without asking.
 
+## Verification
+- The pstack skills below set `disable-model-invocation: true`: the agent cannot
+  start them itself. Suggest the slash command to the user at the moment it applies,
+  and follow the skill once the user has run it
+- Before non-trivial implementation, suggest `/architect` to sketch types,
+  signatures and module layout first
+- When reviewing a diff, suggest `/blast-radius` on top of the `review` skill
+  to find what the change could break outside the diff
+- Before declaring work done, suggest `/principle-prove-it-works`: check
+  the real artifact, not a proxy
+- `poteto-mode` is deliberately not installed; ignore its mentions inside pstack skills
+
 ## Commands
 - Use cargo-make as command launcher, alias is `makers`
 - Show all commands: `makers help`
