@@ -47,6 +47,7 @@ include_cookbook 'peco'
 include_cookbook 'iterm2'
 include_cookbook 'ghostty'
 include_cookbook 'otty'
+include_cookbook 'rex'
 
 # --- git ---
 include_cookbook 'git-wt'
