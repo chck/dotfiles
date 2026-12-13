@@ -101,7 +101,7 @@ dependencies:
     # are one-line hints and are left out too. `arena`, `how`, `why` and `unslop`
     # are dependencies of `blast-radius` and `architect`. Not pinned with `#sha`:
     # `apm update` refuses to run while any entry carries one. The commit is held
-    # by apm.lock.yaml, so an upstream change is a reviewed diff there.
+    # by apm.lock.yaml, so an upstream change shows up as a diff there.
     - backnotprop/pstack/skills/blast-radius
     - backnotprop/pstack/skills/architect
     - backnotprop/pstack/skills/principle-prove-it-works

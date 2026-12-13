@@ -10,8 +10,13 @@
 #   apm-lock         update, copy the lock back, show what changed
 #   apm-lock -n      show the update plan and stop; nothing is changed
 #
-# The copy goes to the checkout that ~/.apm/apm.yml points at. Commit it from a
-# worktree like any other change; the script never commits.
+# The update deploys the new skills into the live agent directories right away;
+# the lock diff is reviewed after that, not before. Read the diff before you
+# commit it, and run `apm-lock -n` first when you want to see the plan.
+#
+# The lock is copied to the checkout that ~/.apm/apm.yml points at, which is
+# normally the main checkout: it is left with a modified tracked file until you
+# commit it from a worktree. The script never commits.
 
 emulate -L zsh
 setopt no_unset pipe_fail
@@ -43,18 +48,49 @@ if (( dry_run )); then
   exit $?
 fi
 
-apm update --global --yes || {
-  print -u2 "apm-lock: apm update failed; the lock in the repository was not touched."
-  exit 1
+# `apm update -g` also rewrites the MCP config of every agent, and removes
+# context7 from Codex (measured: config.toml went from 2 matches to 0). Those two
+# files are owned by cookbooks/codex, which applies its own fix-ups after apm
+# writes them, so they are put back byte for byte instead of re-deployed here.
+# Claude's own MCP entry is declared in apm.yml and stays as apm writes it.
+backup_dir="$(mktemp -d)" || exit 1
+mcp_files=("$HOME/.codex/config.toml" "$HOME/.gemini/config/mcp_config.json")
+typeset -A existed
+for f in $mcp_files; do
+  if [[ -f $f ]]; then
+    existed[$f]=1
+    cp -p "$f" "$backup_dir/${f:t}" || {
+      print -u2 "apm-lock: could not back up $f; nothing was changed."
+      rm -rf "$backup_dir"
+      exit 1
+    }
+  else
+    existed[$f]=0
+  fi
+done
+
+restore_mcp() {
+  local f
+  for f in $mcp_files; do
+    if [[ ${existed[$f]} == 1 ]]; then
+      cp -p "$backup_dir/${f:t}" "$f" || print -u2 "apm-lock: could not restore $f from $backup_dir; copy it back by hand."
+    elif [[ -f $f ]]; then
+      rm -f "$f"
+    fi
+  done
 }
 
-# `apm update -g` also rewrites the MCP config and drops context7 from Codex
-# (measured: config.toml went from 2 matches to 0). cookbooks/codex owns the one
-# run that writes every target at once, so repeat it here with the same flags.
-CODEX_HOME="$HOME/.codex" apm install --global --only mcp --target claude,agy,codex || {
-  print -u2 "apm-lock: restoring the MCP servers failed. Run \`CODEX_HOME=\$HOME/.codex apm install -g --only mcp --target claude,agy,codex\` before using Codex."
-  exit 1
+update_rc=0
+{
+  apm update --global --yes || {
+    print -u2 "apm-lock: apm update failed; the lock in the repository was not touched."
+    update_rc=1
+  }
+} always {
+  restore_mcp
 }
+(( update_rc == 0 )) || { rm -rf "$backup_dir"; exit $update_rc; }
+rm -rf "$backup_dir"
 
 cp "$HOME/.apm/apm.lock.yaml" "$repo_lock" || {
   print -u2 "apm-lock: could not copy the lock to $repo_lock."
@@ -62,9 +98,15 @@ cp "$HOME/.apm/apm.lock.yaml" "$repo_lock" || {
 }
 
 repo_dir="${repo_lock:h}"
-if git -C "$repo_dir" diff --quiet -- "$repo_lock"; then
-  print "apm-lock: no change; $repo_lock is already current."
-else
-  git -C "$repo_dir" diff --stat -- "$repo_lock"
-  print "apm-lock: $repo_lock now differs from the committed lock. Review the diff and commit it from a worktree."
-fi
+git -C "$repo_dir" diff --quiet HEAD -- "$repo_lock"
+case $? in
+  0) print "apm-lock: no change; $repo_lock matches the committed lock." ;;
+  1)
+    git -C "$repo_dir" diff --stat HEAD -- "$repo_lock"
+    print "apm-lock: $repo_lock now differs from the committed lock, and $repo_dir has a modified tracked file. Review the diff and commit it from a worktree."
+    ;;
+  *)
+    print -u2 "apm-lock: could not compare $repo_lock with HEAD (git failed in $repo_dir)."
+    exit 1
+    ;;
+esac
