@@ -12,8 +12,12 @@
     "defaultMode": "auto"
   },
   "skillOverrides": {
+    "explainer": "user-invocable-only",
+    "first-reader": "user-invocable-only",
     "init-infra": "user-invocable-only",
+    "literature-survey": "user-invocable-only",
     "skill-audit": "user-invocable-only",
+    "specs": "user-invocable-only",
     "work-digest": "user-invocable-only"
   },
   "enabledPlugins": {
