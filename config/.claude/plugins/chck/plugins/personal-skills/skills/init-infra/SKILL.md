@@ -126,8 +126,8 @@ terraform apply
 ## CI/CD (OpenTaco)
 | Trigger | Action |
 |---------|--------|
-| PR comment `/terraform plan` | Posts stg & prod plan results as PR comment |
-| PR comment `/terraform apply` | Applies to stg |
+| PR comment `digger plan` | Posts stg & prod plan results as PR comment |
+| PR comment `digger apply` | Applies to stg |
 | Merge to main (`infra/**` changed) | Auto-applies to prod |
 
 PRs with changes under `infra/**` run `terraform plan -detailed-exitcode` automatically — CI fails if the plan produces a non-empty diff.

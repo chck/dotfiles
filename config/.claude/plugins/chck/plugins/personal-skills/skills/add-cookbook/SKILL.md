@@ -80,8 +80,8 @@ A Claude Code **plugin** is not an apm package: plugins ship their own runtime
 (npm builds, self-installing binaries) and stay on the plugin CLI in
 `cookbooks/claude`. apm carries file primitives only.
 
-aqua is intentionally unused here — it manages no packages in this repo. Do not
-add aqua-based cookbooks.
+aqua itself is installed (`cookbooks/aqua`) but manages no packages in this repo. Do not
+add aqua-managed tools.
 
 ## Patterns
 
@@ -102,7 +102,7 @@ dependencies:
 ```
 
 `cookbooks/claude` symlinks that file to `~/.apm/apm.yml` and runs
-`apm install -g`. Three rules:
+`apm install -g --only apm`. Three rules:
 
 - **Never pass a package to the CLI** (`apm install -g <pkg>`). It rewrites the
   symlinked manifest, producing a diff in this repo.
@@ -113,7 +113,7 @@ dependencies:
 
 The last two are not caught by `apm install --dry-run`, which reports the package
 as installable either way. After editing, verify by listing
-`~/.config/claude/skills/` rather than trusting the exit code.
+`~/.config/claude/skills/` and `~/.agents/skills/` rather than trusting the exit code.
 
 ### mise-managed tool (no cookbook needed)
 
@@ -128,7 +128,7 @@ Add one line to `config/mise/config.toml`:
 
 - **Never write `mise use --global` in a cookbook.** It rewrites the symlinked
   file, producing a diff in this repo.
-- **Keep `"latest"`.** The `up` alias runs `mise up --bump`, which rewrites
+- **Keep `"latest"`.** The `up` script (`config/bin/up`) runs `mise up --bump`, which rewrites
   pinned versions in place. Pin in `~/.config/mise/conf.d/*.toml` instead, which
   is machine-local and untracked.
 

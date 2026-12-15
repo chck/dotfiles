@@ -129,7 +129,7 @@ invokes by name.
    To hide rather than remove, add the entry to `skillOverrides` in
    `config/.claude/settings.json`. To remove:
 
-   - apm skill → remove its line from `config/apm/apm.yml`, then `apm install -g`
+   - apm skill → remove its line from `config/apm/apm.yml`, then `apm install -g --only apm`
    - plugin → remove its `"<plugin>@<marketplace>": true` line from
      `config/.claude/settings.json`, then `claude plugins uninstall <plugin>@<marketplace>`
    - a marketplace with nothing left enabled → also drop its `extraKnownMarketplaces`
@@ -158,7 +158,7 @@ invokes by name.
    Expect `no` then `yes`, then the skill's heading. Always include a skill left listed
    as a control — otherwise a listing that failed to load reads as a success.
 
-   `apm install -g` cleans most stale files but has been seen to leave a skill directory
+   `apm install -g --only apm` cleans most stale files but has been seen to leave a skill directory
    behind in `~/.config/claude/skills/`. Check, and remove it by hand if so.
 
 ## What the numbers do not say
@@ -171,7 +171,7 @@ invokes by name.
   points at it, so grep the instruction files before proposing one:
 
   ```bash
-  rg -l '<name>' <dotfiles>/config/AGENTS.md <dotfiles>/config/*/AGENTS.md <dotfiles>/CLAUDE.md
+  rg -l '<name>' <dotfiles>/config/AGENTS.md <dotfiles>/config/*/AGENTS.md <dotfiles>/AGENTS.md
   ```
 - **Zero is expected for the seasonal.** A release skill used at each release, an
   onboarding skill used per new repository — the count is low because the event is rare,

@@ -18,7 +18,9 @@ argument-hint: "[PR number (defaults to the current branch's PR)]"
 
 ## Step 2: Fetch unresolved review comments
 
-Use the GitHub MCP `pull_request_read` tool (method: `get_review_comments`).
+Use the GitHub MCP `pull_request_read` tool (method: `get_review_comments`) if a GitHub MCP
+server is connected; otherwise read the comments from the GraphQL query below, which returns
+them with the thread IDs.
 Skip threads where `is_outdated: true` — they're already addressed.
 
 Also fetch the **review-thread node IDs** (needed to resolve threads in Step 4 —

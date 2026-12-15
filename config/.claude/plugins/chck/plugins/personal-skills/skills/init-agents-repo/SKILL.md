@@ -10,26 +10,24 @@ through the file name that host looks for. Only use this in repositories the use
 
 ## What each host reads
 
-Every host looks for a different file name, so a naive layout puts `AGENTS.md`, `CLAUDE.md` and
-`GEMINI.md` side by side in the root. Only the first one has to be there. Keep the root at one
-instruction file and give each host an entry point in its own directory.
+Most hosts read a root `AGENTS.md` on their own. Keep the root at one instruction file and add
+an entry point only for a host that needs one.
 
 | Host | Entry point | How it reaches `AGENTS.md` |
 |---|---|---|
-| Codex | `AGENTS.md` (root) | reads it directly |
-| Claude Code | `.claude/CLAUDE.md` | a `@../AGENTS.md` import line |
-| Gemini CLI | `.gemini/settings.json` | `context.fileName` lists `AGENTS.md` |
-| GitHub Copilot | `.github/copilot-instructions.md` | symlink |
+| Codex | none | reads `AGENTS.md` directly |
+| Claude Code | none (v2.1.277+) | reads `AGENTS.md` directly; older or opted-out sessions need a `CLAUDE.md` import, see below |
+| Gemini CLI | `.gemini/settings.json` | `context.fileName` lists `AGENTS.md`; not read by default |
+| GitHub Copilot | none (optional `.github/copilot-instructions.md`) | reads `AGENTS.md` directly, except on github.com Chat and VS Code code review |
 
 `AGENTS.md` cannot leave the root. Codex walks root-to-cwd against an allowlist of file *names*
-and has no import syntax, and Copilot's repository-level surfaces (cloud agent, code review,
-github.com chat) take no path configuration. A root symlink into `.agents/` is the only trick
-left, and no host documents symlink-following for instruction files — do not rely on it.
+and has no import syntax. A root symlink into `.agents/` is the only trick left, and no host
+documents symlink-following for instruction files — do not rely on it.
 
-Claude Code does **not** read `AGENTS.md`, which is why an entry point is needed at all. Its
-`@path` import resolves relative to the importing file, nests up to 4 hops, and works on every
-OS. Prefer the import over a symlink: it survives a Windows checkout and leaves room for
-Claude-only rules underneath.
+Claude Code reads `AGENTS.md` as the project instructions, but by default only when there is no
+`CLAUDE.md` in the working directory or above it. A `.claude/CLAUDE.md` or `CLAUDE.md` that holds
+only an `@AGENTS.md` import is therefore not needed, and a `CLAUDE.md` that holds other rules
+may shadow `AGENTS.md` (see step 3 and the `CLAUDE.md` bullet under Notes).
 
 ## Steps
 
@@ -47,14 +45,14 @@ Claude-only rules underneath.
    ("guide for Claude Code"), and every reference to the old path elsewhere in the repository.
    A renamed file that still calls itself `CLAUDE.md` is the most common leftover.
 
-3. **Point Claude Code at it.** Write `.claude/CLAUDE.md` as a single import line:
-
-   ```markdown
-   @../AGENTS.md
-   ```
-
-   Add a `## Claude Code specific` section below it only when there is something host-specific
-   to say (a skill to prefer, a permission note). Keep shared rules in `AGENTS.md`.
+3. **Claude Code needs nothing on v2.1.277+.** With no `CLAUDE.md` it reads the root `AGENTS.md`
+   itself, so create nothing in `.claude/`. Otherwise add a root `CLAUDE.md` whose first line is
+   `@AGENTS.md`, and put any Claude-only rules (a skill to prefer, a permission note) below it.
+   The docs list these cases as reading `CLAUDE.md` only: a version before v2.1.277, the built-in
+   plugin disabled via `/plugin`, the first session after an upgrade from v2.1.276 or earlier,
+   and some Bedrock or telemetry-off sessions before v2.1.281. Keep shared rules in `AGENTS.md`.
+   The import resolves relative to the importing file, nests up to 4 hops, and Claude Code does
+   not load the same file twice.
 
 4. **Set up the remaining hosts**, but only the ones the user actually uses — ask which ones:
 
@@ -63,9 +61,13 @@ Claude-only rules underneath.
    mkdir -p .gemini
    printf '{\n  "context": {\n    "fileName": [\n      "AGENTS.md"\n    ]\n  }\n}\n' > .gemini/settings.json
 
-   # GitHub Copilot
+   # GitHub Copilot — optional, only for surfaces that read nothing but this file
    mkdir -p .github && ln -s ../AGENTS.md .github/copilot-instructions.md
    ```
+
+   Copilot's cloud agent, GitHub.com code review, VS Code chat and Copilot CLI read `AGENTS.md`
+   directly. GitHub.com Chat and VS Code code review read only
+   `.github/copilot-instructions.md`, so skip the symlink unless someone uses those.
 
    `context.fileName` also accepts an array and a directory-qualified path, so an existing
    `GEMINI.md` can stay listed alongside `AGENTS.md`.
@@ -80,9 +82,10 @@ Claude-only rules underneath.
 6. **Verify, do not assume.** Put a unique marker in `AGENTS.md`, ask each installed host for
    it from the repository root, then remove the marker.
    - `claude -p "What marker string appears in the project instructions?" --output-format json`
+   - `codex exec "What marker string appears in the project instructions?"`
    - `gemini --skip-trust -p "What marker string appears in the project instructions?"`
-   - `git ls-files -s .github/copilot-instructions.md` — mode must be `120000`, otherwise git
-     stored a copy instead of a link
+   - if the Copilot symlink was created: `git ls-files -s .github/copilot-instructions.md` — mode
+     must be `120000`, otherwise git stored a copy instead of a link
    - hosts that are not installed cannot be verified. Say so instead of implying they work
 
 7. **Report** the files created, which hosts are covered, and what was left out.
@@ -90,10 +93,13 @@ Claude-only rules underneath.
 ## Notes
 
 - Commit every one of these files. They are part of the repository contract, not local setup
-- Do not add the host files to `.gitignore`. A gitignored `CLAUDE.md` defeats the whole layout
-- Symlinks need `core.symlinks` on a Windows checkout. Only Copilot's entry point is a symlink
-  in this layout; if the repository has Windows users, replace it with a one-line stub that
-  points at `AGENTS.md`
+- Do not add the host files to `.gitignore`. A gitignored `AGENTS.md` defeats the whole layout
+- A `CLAUDE.md` makes Claude Code skip `AGENTS.md` unless it imports it or the user sets
+  **Project instructions** to `claude-md-and-agents-md` in `/config`. An existing `CLAUDE.md`
+  that duplicates `AGENTS.md` should be removed, or reduced to `@AGENTS.md` plus Claude-only rules
+- Symlinks need `core.symlinks` on a Windows checkout. Only the optional Copilot entry point is
+  a symlink in this layout; if the repository has Windows users, replace it with a one-line stub
+  that points at `AGENTS.md`
 - A symlinked `~/.claude/CLAUDE.md` is skipped in Cowork desktop sessions. That affects the
   user-level dotfiles setup, not repository-level files
 - Keep `AGENTS.md` about the repository. Personal preferences belong in the user-level file
