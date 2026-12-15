@@ -16,7 +16,7 @@ an entry point only for a host that needs one.
 | Host | Entry point | How it reaches `AGENTS.md` |
 |---|---|---|
 | Codex | none | reads `AGENTS.md` directly |
-| Claude Code | none | reads `AGENTS.md` directly (v2.1.277+), see the note below |
+| Claude Code | none (v2.1.277+) | reads `AGENTS.md` directly; older or opted-out sessions need a `CLAUDE.md` import, see below |
 | Gemini CLI | `.gemini/settings.json` | `context.fileName` lists `AGENTS.md`; not read by default |
 | GitHub Copilot | none (optional `.github/copilot-instructions.md`) | reads `AGENTS.md` directly, except on github.com Chat and VS Code code review |
 
@@ -27,7 +27,7 @@ documents symlink-following for instruction files — do not rely on it.
 Claude Code reads `AGENTS.md` as the project instructions, but by default only when there is no
 `CLAUDE.md` in the working directory or above it. A `.claude/CLAUDE.md` or `CLAUDE.md` that holds
 only an `@AGENTS.md` import is therefore not needed, and a `CLAUDE.md` that holds other rules
-may shadow `AGENTS.md` (see the note on Claude-only rules below).
+may shadow `AGENTS.md` (see step 3 and the `CLAUDE.md` bullet under Notes).
 
 ## Steps
 
@@ -45,11 +45,14 @@ may shadow `AGENTS.md` (see the note on Claude-only rules below).
    ("guide for Claude Code"), and every reference to the old path elsewhere in the repository.
    A renamed file that still calls itself `CLAUDE.md` is the most common leftover.
 
-3. **Claude Code needs nothing.** With no `CLAUDE.md` it reads the root `AGENTS.md` itself, so
-   create nothing in `.claude/`. Only when there are Claude-only rules (a skill to prefer, a
-   permission note), add a root `CLAUDE.md` whose first line is `@AGENTS.md` and put those rules
-   below it. Keep shared rules in `AGENTS.md`. The import resolves relative to the importing
-   file, nests up to 4 hops, and Claude Code does not load the same file twice.
+3. **Claude Code needs nothing on v2.1.277+.** With no `CLAUDE.md` it reads the root `AGENTS.md`
+   itself, so create nothing in `.claude/`. Otherwise add a root `CLAUDE.md` whose first line is
+   `@AGENTS.md`, and put any Claude-only rules (a skill to prefer, a permission note) below it.
+   The docs list these cases as reading `CLAUDE.md` only: a version before v2.1.277, the built-in
+   plugin disabled via `/plugin`, the first session after an upgrade from v2.1.276 or earlier,
+   and some Bedrock or telemetry-off sessions before v2.1.281. Keep shared rules in `AGENTS.md`.
+   The import resolves relative to the importing file, nests up to 4 hops, and Claude Code does
+   not load the same file twice.
 
 4. **Set up the remaining hosts**, but only the ones the user actually uses — ask which ones:
 

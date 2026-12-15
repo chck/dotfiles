@@ -83,8 +83,9 @@ override it (`/work-digest 1ヶ月`, `--since 2026-07-27`).
    in each block's 進行中 box; sort them into 次 (picked up next) and 保留 (parked) only when
    the window ends with a clear split.
 
-6. **Publish an Artifact, always** — call the Artifact tool with `action: "quickstart"` (intent `other`) first, write the page to a file named
-   `work-digest-<until-date>.html`, then publish it. A new file path per period means each
+6. **Publish an Artifact, always** — call the Artifact tool with `action: "quickstart"`
+   (intent `other`) first, write the page to a file named `work-digest-<until-date>.html`,
+   then publish it. A new file path per period means each
    meeting keeps its own URL and the previous digest stays readable. Set the `<title>` to
    the period, e.g. 「進捗ダイジェスト 8/27–9/10」.
 
