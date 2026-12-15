@@ -80,8 +80,8 @@ A Claude Code **plugin** is not an apm package: plugins ship their own runtime
 (npm builds, self-installing binaries) and stay on the plugin CLI in
 `cookbooks/claude`. apm carries file primitives only.
 
-aqua is intentionally unused here — it manages no packages in this repo. Do not
-add aqua-based cookbooks.
+aqua itself is installed (`cookbooks/aqua`) but manages no packages in this repo. Do not
+add aqua-managed tools.
 
 ## Patterns
 
@@ -113,7 +113,7 @@ dependencies:
 
 The last two are not caught by `apm install --dry-run`, which reports the package
 as installable either way. After editing, verify by listing
-`~/.config/claude/skills/` rather than trusting the exit code.
+`~/.config/claude/skills/` and `~/.agents/skills/` rather than trusting the exit code.
 
 ### mise-managed tool (no cookbook needed)
 
