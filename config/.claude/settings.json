@@ -12,6 +12,8 @@
     "defaultMode": "auto"
   },
   "skillOverrides": {
+    "explainer": "user-invocable-only",
+    "first-reader": "user-invocable-only",
     "init-infra": "user-invocable-only",
     "skill-audit": "user-invocable-only",
     "work-digest": "user-invocable-only"
