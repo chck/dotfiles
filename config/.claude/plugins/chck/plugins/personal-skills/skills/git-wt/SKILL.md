@@ -13,7 +13,7 @@ description: >
 # Git Worktree Workflow
 
 Use `git-wt` to create a worktree and do all work there, keeping the main branch untouched.
-If anything goes wrong, `git wt -d` cleanly removes the worktree and branch.
+If anything goes wrong, `git wt -d` removes the worktree, and the branch when it is merged.
 
 ## Step 0: Skip if already in a linked worktree
 
@@ -74,7 +74,7 @@ git wt -D <branch-name>
 ```
 
 `-D`, not `-d`: a squash merge rewrites the commits, so the local branch never becomes an ancestor
-of `origin/main` and `git wt -d` refuses it as unmerged. Confirm `state: MERGED` before running
+of `origin/main` and `git wt -d` removes the worktree but keeps the branch (exit 0). Confirm `state: MERGED` before running
 `-D` — on a branch that was not merged, `-D` discards its commits.
 
 `gh pr merge --delete-branch` fails in this layout with

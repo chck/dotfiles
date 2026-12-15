@@ -102,7 +102,7 @@ dependencies:
 ```
 
 `cookbooks/claude` symlinks that file to `~/.apm/apm.yml` and runs
-`apm install -g`. Three rules:
+`apm install -g --only apm`. Three rules:
 
 - **Never pass a package to the CLI** (`apm install -g <pkg>`). It rewrites the
   symlinked manifest, producing a diff in this repo.
@@ -128,7 +128,7 @@ Add one line to `config/mise/config.toml`:
 
 - **Never write `mise use --global` in a cookbook.** It rewrites the symlinked
   file, producing a diff in this repo.
-- **Keep `"latest"`.** The `up` alias runs `mise up --bump`, which rewrites
+- **Keep `"latest"`.** The `up` script (`config/bin/up`) runs `mise up --bump`, which rewrites
   pinned versions in place. Pin in `~/.config/mise/conf.d/*.toml` instead, which
   is machine-local and untracked.
 
