@@ -28,6 +28,10 @@ tool already has (`~/.config/mise/conf.d/*.toml`, `~/.zshrc.local`,
 is the only secret-related hook and it matches PEM blocks only — it is not a
 scanner, so this check is yours.
 
+Before adding an app, tool, skill, MCP server or plugin, follow the
+`add-cookbook` skill's pre-addition conflict check, including additions managed
+directly through APM or mise that need no cookbook.
+
 ## The one rule that matters
 
 `config/` is the source. Everything under `$HOME` is a deployed artifact.

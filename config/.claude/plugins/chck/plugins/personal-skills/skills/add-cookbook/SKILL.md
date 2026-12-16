@@ -23,10 +23,14 @@ roles/base/default.rb             ← cross-platform role (rare)
    - macOS only, Ubuntu only, or both?
    - Any post-install config: aliases, env vars, dotfiles to symlink?
 
-2. **Create `cookbooks/<app-name>/default.rb`** following the patterns below.
+2. **Check for conflicts before editing or installing** — follow
+   [Pre-addition conflict check](#pre-addition-conflict-check), even when the
+   addition needs only an APM or mise entry and no cookbook.
+
+3. **Create `cookbooks/<app-name>/default.rb`** following the patterns below.
    - Only create `files/` and `templates/` subdirectories if the cookbook actually uses them. Do not create them with `.keep` files just for structure.
 
-3. **Add to role** — add `include_cookbook '<app-name>'` to the appropriate role file:
+4. **Add to role** — add `include_cookbook '<app-name>'` to the appropriate role file:
    - `roles/darwin/default.rb` — macOS-only or GUI apps
    - `roles/base/default.rb` — truly cross-platform CLI tools
 
@@ -38,7 +42,7 @@ roles/base/default.rb             ← cross-platform role (rare)
    place, and no cookbook carries a category comment of its own. If nothing
    fits, add a section rather than appending to an unrelated one.
 
-4. **Declare dependencies in the cookbook, not by position.** A cookbook that
+5. **Declare dependencies in the cookbook, not by position.** A cookbook that
    needs another one calls `include_cookbook '<other>'` at the top of its own
    recipe. `include_recipe` is idempotent in mitamae — the included recipe runs
    once no matter how many recipes ask for it — so this costs nothing and makes
@@ -59,6 +63,29 @@ roles/base/default.rb             ← cross-platform role (rare)
    `~/.zsh/lib/*.zsh` through the symlink the zsh cookbook creates, and
    appending before it exists writes a real file where the link belongs. It is
    first in the role file and depended on implicitly.
+
+## Pre-addition conflict check
+
+Use this check for apps, CLI tools, skills, MCP servers and plugins. Search by
+name, command, deployment path and purpose in `cookbooks/`, `roles/`,
+`config/apm/apm.yml` and `config/mise/config.toml`, then read only related
+configuration and skill definitions. Check the relevant live installation too:
+local overrides and manually installed items may not appear in the repository.
+Do not read credential values while inspecting configuration.
+
+- **Installation and ownership:** duplicate management across brew, mise, APM
+  or plugins; command or skill name collisions; overlapping deployment paths.
+- **Behavior and instructions:** competing services, ports, shortcuts, hooks or
+  environment settings. For skills, compare invocation conditions and
+  instructions, not just names or descriptions.
+- **Purpose:** identify overlapping capabilities and what the addition provides.
+  Overlap alone is not a blocker; describe when to use each tool or skill.
+
+Before making changes, briefly report relevant candidates, their impact and the
+proposed handling, or state the checked scope when no conflict was found. Mark
+anything inaccessible as unverified. Resolve material collisions before the
+affected install; if resolution needs a replacement, removal or policy choice
+outside the user's request, ask about that choice without changing existing tools.
 
 ## Choosing an install method
 
