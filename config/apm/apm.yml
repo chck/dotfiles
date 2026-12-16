@@ -56,6 +56,8 @@ dependencies:
     - ibelick/skills/skills/ui-skills-root
     # anthropics/skills
     - anthropics/skills/skills/frontend-design
+    # nanaism/yomiyasu — refine AI-generated Japanese (MIT)
+    - nanaism/yomiyasu/skills/yomiyasu
     # vercel-labs/skills — find-skills, the `npx skills` discovery skill (MIT)
     - vercel-labs/skills/skills/find-skills
     # stablyai/orca — Orca CLI skills, paired with cookbooks/orca (MIT)
