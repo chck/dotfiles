@@ -1,7 +1,7 @@
 [user]
 	name = chck
 	email = shimekiri.today@gmail.com
-	signingKey = E9BF122D
+	signingKey = BBF1BDE45E358FC4
 [include]
   	path = .gitconfig.local
 [color]
