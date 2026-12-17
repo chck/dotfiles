@@ -233,6 +233,14 @@ when 'darwin'
     end
   end
 
+  # headroom is not in the apm MCP registry, so apm cannot deploy it and it is
+  # registered with the claude CLI directly. `uvx` comes from the uv that
+  # cookbooks/mise installs; without it the server fails with
+  # "Executable not found in $PATH: uvx". User scope writes ~/.claude.json.
+  execute %q(mise exec -- claude mcp add --scope user headroom -- uvx --from 'headroom-ai[all]' headroom mcp serve) do
+    not_if 'mise exec -- claude mcp get headroom >/dev/null 2>&1'
+  end
+
   # Shared MCP servers are declared in config/apm/apm.yml alongside the skills,
   # and deployed by cookbooks/codex in a single run covering claude, agy and
   # codex. It belongs there because that recipe puts ~/.codex/config.toml in
