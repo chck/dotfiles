@@ -197,6 +197,7 @@ include_cookbook 'scrcpy'
 
 # --- desktop / window management ---
 include_cookbook 'raycast'
+include_cookbook 'macos-hotkeys'
 include_cookbook 'bettertouchtool'
 include_cookbook 'karabiner-elements'
 include_cookbook 'keyclu'
