@@ -241,6 +241,14 @@ when 'darwin'
     not_if 'mise exec -- claude mcp get headroom >/dev/null 2>&1'
   end
 
+  # Habitify is not in the apm MCP registry either. It is a remote server that
+  # signs in with OAuth, so no token lands in this repo; run `/mcp` in Claude
+  # Code once to authorize it. Codex and opencode carry the same URL in their
+  # own config files.
+  execute 'mise exec -- claude mcp add --scope user --transport http habitify https://mcp.habitify.me/mcp' do
+    not_if 'mise exec -- claude mcp get habitify >/dev/null 2>&1'
+  end
+
   # Shared MCP servers are declared in config/apm/apm.yml alongside the skills,
   # and deployed by cookbooks/codex in a single run covering claude, agy and
   # codex. It belongs there because that recipe puts ~/.codex/config.toml in
