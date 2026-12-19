@@ -66,6 +66,10 @@
           "{env:HOME}/.local/share/mise/installs/bun/latest/bin/bun",
           "{env:HOME}/.config/claude/plugins/marketplaces/thedotmack/plugin/scripts/mcp-server.cjs"
         ]
+      },
+      "habitify": {
+        "type": "remote",
+        "url": "https://mcp.habitify.me/mcp"
       }
     }
   }
