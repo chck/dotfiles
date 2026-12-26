@@ -65,10 +65,6 @@ include_cookbook 'vim'
 include_cookbook 'helix'
 include_cookbook 'zed'
 include_cookbook 'typora'
-include_cookbook 'pycharm'
-include_cookbook 'webstorm'
-include_cookbook 'rustrover'
-include_cookbook 'datagrip'
 
 # --- AI agents ---
 include_cookbook 'claude'

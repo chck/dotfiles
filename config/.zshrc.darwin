@@ -17,11 +17,6 @@ export LLVM_CONFIG=$(/opt/homebrew/bin/brew --prefix llvm@14)/bin/llvm-config
 export LDFLAGS="-L/opt/homebrew/lib"
 export CPPFLAGS="-I/opt/homebrew/include"
 
-# JetBrains
-export PATH="/Applications/WebStorm.app/Contents/MacOS:$PATH"
-export PATH="/Applications/PyCharm.app/Contents/MacOS:$PATH"
-export PATH="/Applications/RustRover.app/Contents/MacOS:$PATH"
-
 # GNU sed
 alias sed=gsed
 
