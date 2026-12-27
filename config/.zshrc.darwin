@@ -1,5 +1,9 @@
 # Homebrew
 eval "$(/opt/homebrew/bin/brew shellenv)"
+# brew shellenv does not move an entry that path_helper already put after
+# /usr/bin, so put Homebrew first (typeset -U path in .zshenv drops the later
+# duplicate). Without it `python3` is Apple's 3.9 and hooks using `X | None` fail.
+path=(/opt/homebrew/bin /opt/homebrew/sbin $path)
 export HOMEBREW_CASK_OPTS="--appdir=/Applications"
 export HOMEBREW_NO_ASK=1
 
