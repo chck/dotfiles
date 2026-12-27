@@ -21,10 +21,8 @@ when 'darwin'
             "<key>type</key><string>standard</string></dict></dict>'"
   end
 
-  # Raycast hotkey format is "<Modifier>-<keycode>"; 49 = Space.
-  execute 'set Raycast hotkey to Control+Space' do
-    command 'defaults write com.raycast.macos raycastGlobalHotkey -string "Control-49"'
-  end
+  # The Raycast hotkey (Control+Space) is set in Raycast > Settings > General;
+  # no `defaults` key for it was found, so it is not managed here.
 else
   raise NotImplementedError
 end
