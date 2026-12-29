@@ -37,6 +37,10 @@ network_access = false
 # prompt-history navigation while Codex owns the alternate screen.
 alternate_screen = "never"
 
+[mcp_servers.headroom]
+command = "uvx"
+args = ["--from", "headroom-ai[all]", "headroom", "mcp", "serve"]
+
 # Habitify is not in the apm MCP registry, so apm cannot deploy it. OAuth runs
 # per client: sign in once with `codex mcp login habitify`. No token is stored
 # here.

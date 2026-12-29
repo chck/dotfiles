@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>local.headroom.proxy</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/sh</string>
+    <string>-c</string>
+    <string>exec "$HOME/.local/share/mise/shims/uvx" --from 'headroom-ai[all]' headroom proxy --host 127.0.0.1 --port 8787 --no-telemetry</string>
+  </array>
+  <!-- Allow OpenCode's per-request upstream override only for local Ollama. -->
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>HEADROOM_ALLOWED_BASE_URLS</key>
+    <string>http://127.0.0.1:11434</string>
+  </dict>
+  <key>KeepAlive</key>
+  <true/>
+  <key>ThrottleInterval</key>
+  <integer>15</integer>
+</dict>
+</plist>

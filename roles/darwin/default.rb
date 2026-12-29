@@ -67,6 +67,7 @@ include_cookbook 'zed'
 include_cookbook 'typora'
 
 # --- AI agents ---
+include_cookbook 'headroom'
 include_cookbook 'claude'
 include_cookbook 'apm-lock'
 include_cookbook 'gemini'
