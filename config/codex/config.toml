@@ -9,6 +9,9 @@
 # shadows mise's executable on PATH.
 check_for_update_on_startup = false
 
+# Preserve the built-in provider and ChatGPT login through the shared proxy.
+openai_base_url = "http://127.0.0.1:8787/v1"
+
 # Escalations out of the sandbox — a write outside the workspace, or the network
 # below — go to automatic review instead of stopping for a human. A rejected
 # action comes back to the agent with instructions to find a safer route and to
@@ -36,6 +39,10 @@ network_access = false
 # Preserve terminal scrollback instead of translating mouse-wheel events into
 # prompt-history navigation while Codex owns the alternate screen.
 alternate_screen = "never"
+
+[mcp_servers.headroom]
+command = "uvx"
+args = ["--from", "headroom-ai[all]", "headroom", "mcp", "serve"]
 
 # Habitify is not in the apm MCP registry, so apm cannot deploy it. OAuth runs
 # per client: sign in once with `codex mcp login habitify`. No token is stored

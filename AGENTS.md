@@ -62,12 +62,16 @@ Search this repository instead — most of `$HOME`'s config originates here.
 | `execute` merge in `cookbooks/claude` | `config/.claude/settings.json` | `~/.config/claude/settings.json` | **merge tracked keys on every apply** |
 | `gh skill` in `cookbooks/private-skills` | `~/.config/dotfiles/private-skills` (untracked list) | `~/.config/claude/skills/<name>/` and `~/.agents/skills/<name>/` | **copy** |
 | Homebrew / cargo / `github_binary` | cookbook recipe | — | installs only |
-| LaunchAgent (`config/ollama/*.plist`) | tracked, symlinked | `~/Library/LaunchAgents/` | symlink + `launchctl bootstrap` |
+| LaunchAgent | `config/ollama/*.plist`, `config/headroom/*.plist` | `~/Library/LaunchAgents/` | symlink + `launchctl bootstrap` |
 
 A LaunchAgent is how a GUI app gets configuration it cannot read from the shell.
 Ollama.app spawns its server as a child process, so `~/.zshrc` never reaches it;
 only the launchd user session does. `launchctl bootstrap` is guarded by
 `launchctl print`, and the app must be restarted before new values take effect.
+
+The Headroom agent keeps a shared proxy on `127.0.0.1:8787` for Claude Code,
+Codex and OpenCode. Keep OpenCode’s `x-headroom-base-url` pointed at local
+Ollama and its origin in the plist’s `HEADROOM_ALLOWED_BASE_URLS`.
 
 The symlink/copy distinction is the trap:
 

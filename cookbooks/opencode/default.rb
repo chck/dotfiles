@@ -1,5 +1,6 @@
 case node[:platform]
 when 'darwin'
+  include_cookbook 'headroom'
   execute 'brew install opencode' do
     not_if 'which opencode'
   end
