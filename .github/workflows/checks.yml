@@ -12,10 +12,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4.4.0
         with:
           persist-credentials: false
-      - uses: astral-sh/setup-uv@v6
+      # Run gh actions-lock after changing any uses entry.
+      - uses: github/gh-actions-lock@verify/v0.5.1
+      - uses: astral-sh/setup-uv@v6.8.0
       - name: Check configuration syntax with repository exclusions
         run: |
           for hook in check-json check-toml check-yaml; do
