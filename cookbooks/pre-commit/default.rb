@@ -4,5 +4,5 @@ include_cookbook 'mise'
 # cookbooks/mise. Do not add `mise use --global` here: it rewrites the symlinked
 # config and surfaces as a diff in this repository.
 execute 'mise exec -- pre-commit install' do
-  not_if 'test -f .git/hooks/commit-msg'
+  not_if 'test -x "$(git rev-parse --git-path hooks/pre-commit)" && test -x "$(git rev-parse --git-path hooks/commit-msg)"'
 end

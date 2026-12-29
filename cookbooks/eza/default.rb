@@ -4,6 +4,7 @@ when 'darwin'
     not_if 'which eza'
   end
 when 'ubuntu'
+  include_cookbook 'rust'
   execute 'cargo install eza' do
     not_if "which eza"
   end

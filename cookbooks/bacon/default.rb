@@ -1,3 +1,5 @@
+include_cookbook 'rust'
+
 case node[:platform]
 when "darwin", "ubuntu"
   execute "cargo install --locked bacon" do
@@ -6,4 +8,3 @@ when "darwin", "ubuntu"
 else
   raise NotImplementedError
 end
-

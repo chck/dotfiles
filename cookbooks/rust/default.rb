@@ -1,27 +1,5 @@
-case node[:platform]
-when 'arch'
-  include_cookbook 'yaourt'
-  yaourt 'rust-src'
-else
-  local_ruby_block 'install rust' do
-    rustc_path = "#{ENV['HOME']}/.cargo/bin/rustc"
-
-    block do
-      system("curl https://sh.rustup.rs -sSf | sh")
-
-      until File.exist?(rustc_path)
-        sleep 1
-      end
-    end
-    not_if "test -f #{rustc_path}"
-  end
-  execute 'rustup component add rust-src' do
-    not_if 'rustup component list --installed | grep rust-src'
-  end
-  # Remove standalone rustfmt/cargo-fmt that shadow toolchain-managed ones
-  execute 'rm -f ~/.cargo/bin/rustfmt ~/.cargo/bin/cargo-fmt' do
-    only_if 'test -f ~/.cargo/bin/rustfmt'
-  end
+execute 'installer=$(curl -fsSL https://sh.rustup.rs) && sh -c "$installer" -- -y --no-modify-path && test -x ~/.cargo/bin/rustc' do
+  not_if 'test -x ~/.cargo/bin/rustup && test -x ~/.cargo/bin/rustc'
 end
 
 unless ENV['PATH'].include?("#{ENV['HOME']}/.cargo/bin:")
@@ -29,8 +7,24 @@ unless ENV['PATH'].include?("#{ENV['HOME']}/.cargo/bin:")
   ENV['PATH'] = "#{ENV['HOME']}/.cargo/bin:#{ENV['PATH']}"
 end
 
+# Migrate the old Cargo package and restore any missing rustup proxies below.
+execute 'cargo uninstall rustfmt' do
+  only_if 'cargo install --list | grep -q "^rustfmt v"'
+end
+
+%w[rust-src rustfmt].each do |component|
+  execute "rustup component add #{component}" do
+    not_if "rustup component list --installed | grep -Eq '^#{component}(-|$)'"
+  end
+end
+
+%w[rustfmt cargo-fmt].each do |proxy|
+  execute "ln -s rustup ~/.cargo/bin/#{proxy}" do
+    not_if "test -e ~/.cargo/bin/#{proxy}"
+  end
+end
+
 package 'cmake'
-cargo 'rustfmt'
 case node[:platform]
 when 'darwin'
   execute 'brew install openssl' do

@@ -1,3 +1,5 @@
+include_cookbook 'rust'
+
 execute "cargo install procs" do
   not_if "which procs"
 end
