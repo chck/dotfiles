@@ -93,7 +93,11 @@ when 'darwin'
     force true
   end
   personal_skills = File.join(dotfiles_root, 'config/.claude/plugins/chck/plugins/personal-skills')
-  link File.expand_path('~/.apm/personal-skills') do
+  package_link = File.expand_path('~/.apm/personal-skills')
+  if File.exist?(package_link) && !File.symlink?(package_link)
+    raise "Cannot link #{package_link}. Move the existing file or directory aside and retry."
+  end
+  link package_link do
     to personal_skills
     user node[:user]
   end
