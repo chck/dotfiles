@@ -82,6 +82,11 @@ src/app_name
   makes the first one say to run the skill without asking.
 
 ## Verification
+
+- Before reporting that all tests passed, check the test runner's exit status
+  or complete summary. Filtered or compressed output can hide failures.
+  When only a log is available, search it directly for failure markers
+  (e.g. `rg 'status=FAIL' orders.log`) and check that the run finished.
 - The pstack skills below set `disable-model-invocation: true`: the agent cannot
   start them itself. Suggest `/name` in Claude Code or `$name` in Codex
   (for example `$architect`), then wait for explicit invocation
