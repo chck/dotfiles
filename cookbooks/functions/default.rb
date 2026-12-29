@@ -21,7 +21,7 @@ define :dotfile, source: nil, destination: nil do
 end
 
 define :github_binary, raw_url: nil, version: nil, repository: nil, archive: nil, binary_path: nil do
-  sudo_prefix = 'sudo ' if node[:platform] == 'ubuntu' else ''
+  sudo_prefix = node[:platform] == "ubuntu" ? "sudo " : ""
   cmd = params[:name]
   bin_path = "/usr/local/bin/#{cmd}"
   archive = params[:archive]
