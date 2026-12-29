@@ -39,8 +39,15 @@ reads alongside it and this repo does not manage.
 ### Add an agent skill or MCP server
 
 Add an entry to [`config/apm/apm.yml`](config/apm/apm.yml) — no cookbook needed.
-`apm install -g` deploys skills to `~/.config/claude/skills/` for Claude Code and
-to `~/.agents/skills/` for every other agent (opencode reads that one), and MCP
-servers to Claude Code's config. Claude Code plugins are not managed there; they
-ship their own runtime and stay in
-[`cookbooks/claude`](cookbooks/claude/default.rb).
+From the main checkout, run the command for the section you changed.
+
+```shell
+# Skills, including the personal-skills plugin
+mise exec -- apm install -g --only apm
+# MCP servers for Claude Code, Antigravity and Codex
+CODEX_HOME="$HOME/.codex" mise exec -- apm install -g --only mcp --target claude,agy,codex
+```
+
+Keep all MCP targets together. Omitting a target can remove its registrations.
+See [the contribution guide](.github/CONTRIBUTING.md#adding-an-agent-skill-or-mcp-server)
+for deployment paths and lockfile updates.

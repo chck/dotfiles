@@ -15,7 +15,7 @@ it, not just its own cookbook. Guard installs with `not_if` / `only_if`, guard
 appends with a `grep` for a unique string, and never `sed -i` a tracked file
 unconditionally. Check with `./install.sh -n`, and make sure a second apply
 changes nothing. A few `execute` blocks deliberately run every time
-(`apm install -g`, `mise install`); they are safe only because those commands are
+(`apm install -g --only apm`, `mise install`); they are safe only because those commands are
 themselves idempotent, so keep any new unguarded command in that class.
 
 **Public.** Before committing, read the diff for anything that should not be
@@ -24,9 +24,8 @@ its owner beyond what already is: tokens and API keys, licence codes, internal
 hostnames and URLs, MAC or Bluetooth device addresses, hardware serials, other
 users' absolute paths. Machine-specific values belong in the local override each
 tool already has (`~/.config/mise/conf.d/*.toml`, `~/.zshrc.local`,
-`~/.wakatime.cfg`), referenced by a comment rather than by value. `detect-private-key`
-is the only secret-related hook and it matches PEM blocks only — it is not a
-scanner, so this check is yours.
+`~/.wakatime.cfg`), referenced by a comment rather than by value. The hooks run both Gitleaks and `detect-private-key`. Review the diff manually
+for identifiers and credentials that automated checks can miss.
 
 Before adding an app, tool, skill, MCP server or plugin, follow the
 `add-cookbook` skill's pre-addition conflict check, including additions managed
@@ -56,7 +55,8 @@ Search this repository instead — most of `$HOME`'s config originates here.
 | Mechanism | Source | Live path | Semantics |
 |-----------|--------|-----------|-----------|
 | `dotfile` / `link` in cookbooks | `config/<name>` | `$HOME/...` | **symlink** |
-| apm (`config/apm/apm.yml`) | `config/.claude/plugins/chck/plugins/personal-skills/skills/<name>/` | `~/.config/claude/skills/<name>/` and `~/.agents/skills/<name>/` | **copy** |
+| apm (personal skills) | `config/.claude/plugins/chck/plugins/personal-skills/skills/<name>/` | `~/.agents/plugins/personal-skills/skills/<name>/` (Claude Code plugin) and `~/.agents/skills/<name>/` | **copy** |
+| apm (standalone skills) | dependencies in `config/apm/apm.yml` | `~/.config/claude/skills/<name>/` and `~/.agents/skills/<name>/` | **copy** |
 | mise (`config/mise/config.toml`) | tracked, symlinked | `~/.config/mise/config.toml` | symlink |
 | `execute` merge in `cookbooks/codex` | `config/codex/{config,yolo.config}.toml` | `~/.codex/{config,yolo.config}.toml` | **merge managed keys on every apply** |
 | `execute` merge in `cookbooks/claude` | `config/.claude/settings.json` | `~/.config/claude/settings.json` | **merge tracked keys on every apply** |
@@ -87,9 +87,7 @@ The symlink/copy distinction is the trap:
 - **Symlinked** (`config/karabiner/`, `config/AGENTS.md`, `config/.zsh/`, …) —
   editing the live path edits a tracked file. Valid, but check `git status`
   afterwards; the change is real and needs a commit.
-- **Copied** (agent skills under `~/.config/claude/skills/` and
-  `~/.agents/skills/`) — editing either live path is lost the next time
-  `apm install -g` runs. Always edit
+- **Copied** — apm overwrites deployed copies. For personal skills edit
   `config/.claude/plugins/chck/plugins/personal-skills/skills/<name>/SKILL.md`,
   then redeploy. No version bump in `apm.yml` / `plugin.json` is needed.
 - **Merged** (`config/codex/config.toml`) — every apply synchronizes the keys
@@ -98,9 +96,10 @@ The symlink/copy distinction is the trap:
   from the source and add its component path to `config/codex/remove-keys.toml`.
   Removing it from the source alone releases management without deleting it live.
 
-apm deploys one copy per target. Claude Code reads only
-`~/.config/claude/skills/`; every other agent reads `~/.agents/skills/`, so both
-copies are live and a skill edited in one place is not edited in the other.
+For Claude Code, check the `personal-skills@apm-…` entry in `claude plugin list`
+for its status and `Read from` path. Codex also lists the local marketplace
+package via `codex plugin list --marketplace chck`. Check its installation status
+separately from the copy in `~/.agents/skills/`.
 
 `~/.claude/plugins/marketplaces/chck/` and `~/.claude/plugins/cache/chck/` hold
 retired copies of the same skills. They are not the source; do not edit them.
@@ -131,8 +130,12 @@ This repo has no `Makefile.toml` — the global `makers` convention does not app
 ```shell
 ./install.sh -n   # dry run; always do this before applying
 ./install.sh      # apply
-apm install -g    # redeploy skills / MCP config after editing config/apm/apm.yml
+mise exec -- apm install -g --only apm    # redeploy skills
+CODEX_HOME="$HOME/.codex" mise exec -- apm install -g --only mcp --target claude,agy,codex
 ```
+
+Keep all MCP targets in one invocation. A bare `apm install -g` uses the skill
+targets and can prune MCP registrations from Codex and Antigravity.
 
 **Apply only from the main checkout, never from a worktree.** `dotfile` / `link`
 resolve their source against the repository the run starts in, so applying from
@@ -200,7 +203,6 @@ Both rewrite a symlinked, tracked file and surface as a diff here.
 
 ## Before committing
 
-Run `./install.sh -n` for cookbook changes, and confirm what actually landed
-(`ls ~/.config/claude/skills/`, `ls ~/.agents/skills/`, `ls -l <live-path>`)
-rather than trusting an exit code — the apm and mitamae paths both report
-success while deploying nothing.
+Run `./install.sh -n` for cookbook changes. After deployment, verify symlinks
+with `ls -l <live-path>` and compare each deployed skill with its source using
+`diff -ru`. Both apm and mitamae can report success while deploying nothing.
