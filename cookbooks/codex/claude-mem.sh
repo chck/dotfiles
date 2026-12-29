@@ -14,7 +14,7 @@ installed() {
 
 if ! installed; then
   test "${1:-}" != --check || exit 1
-  CI=1 npx -y claude-mem@17.3.2 install --ide codex-cli --no-auto-start </dev/null
+  CI=1 npx -y claude-mem@latest install --ide codex-cli --no-auto-start </dev/null
   installed || { echo "Check the claude-mem plugin and $CODEX_HOME/hooks.json" >&2; exit 1; }
 fi
 
