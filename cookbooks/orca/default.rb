@@ -1,10 +1,16 @@
 case node[:platform]
 when 'darwin'
+  include_cookbook 'jq'
+  include_cookbook 'mise'
   execute 'brew tap stablyai/orca' do
     not_if 'brew tap | grep -q stablyai/orca'
   end
   execute 'brew install --cask stablyai/orca/orca' do
     not_if 'test -d /Applications/Orca.app/'
+  end
+  sync_python = %(sh "#{dotfiles_root}/cookbooks/orca/sync-python.sh")
+  execute sync_python do
+    not_if "#{sync_python} --check"
   end
 else
   raise NotImplementedError
