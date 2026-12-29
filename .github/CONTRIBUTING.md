@@ -16,7 +16,7 @@ cd dotfiles
 ### pre-commit hooks
 
 ```shell
-mise use --global pre-commit@latest
+mise install pre-commit
 pre-commit install
 ```
 
@@ -63,15 +63,16 @@ Refer to existing cookbooks (e.g. `cookbooks/bat/`, `cookbooks/awscli/`) as exam
 | Method | Use for |
 |--------|---------|
 | apm | Agent skills and MCP servers |
-| `brew install --cask` | GUI applications |
+| `brew install --cask` or `mas` | GUI applications |
 | `brew install` | CLI tools not in the mise registry, and build dependencies (openssl, cmake, pkg-config) |
 | mise | Language runtimes, anything whose version you want to control, and any CLI in `mise registry` |
 | `cargo` | `cargo-*` subcommands and crates that should track the Rust toolchain |
 | `github_binary` | One-off binaries available in no registry |
 
-Decide in this order: agent skill or MCP server → apm. GUI app → cask. Version
-needs controlling → mise. Otherwise check `mise registry <name>`, then fall back
-to `brew`, then `github_binary`.
+Use APM for skills and MCP servers, Homebrew Cask or mas for GUI apps,
+and mise for CLIs when available. Use a cookbook for tools that require
+custom setup or a different installer. Check existing declarations first
+to avoid installing the same tool twice.
 
 A package published as a Claude Code **plugin** still goes to apm when it ships
 skills and nothing else — apm deploys it to `~/.agents/skills/` as well, so codex
@@ -99,7 +100,7 @@ happened to ask for it.
 | The package ships | Install with | Reaches |
 |-------------------|--------------|---------|
 | skills only | apm | `~/.config/claude/skills/` and `~/.agents/skills/`, which Codex reads as well |
-| an MCP server | apm's `mcp:` block | claude, gemini and codex in one run |
+| an MCP server | apm's `mcp:` block | `claude,agy,codex` in one run |
 | commands, hooks or subagents | the plugin system, registered on **both** sides | whichever runtimes the plugin is added to |
 | skills from a repository this repository may not name | `cookbooks/private-skills` | the same two skill directories apm writes |
 
@@ -111,9 +112,9 @@ Codex picks out of the package. So a plugin added on one side is a gap on the
 other until it is added there too, never a limitation.
 
 The two sides are declared in different files, which is where they drift apart:
-Claude Code writes its own `config/.claude/settings.json` as you install, while
-Codex's are `execute` blocks in `cookbooks/codex/default.rb`. After installing a
-plugin in either agent, add it to the other and commit both.
+Declare shared Claude plugin settings in `config/.claude/settings.json`
+and Codex installations in `cookbooks/codex/default.rb`. The Claude cookbook
+merges tracked settings into the live file, preserving machine-local keys.
 
 Single-runtime is a last resort, and worth stating in the recipe when it happens.
 The language-server plugins (pyright, typescript, rust-analyzer) configure Claude
@@ -143,9 +144,9 @@ For the same reason every entry stays on `"latest"` — the `up` alias runs
 
 ### Adding an agent skill or MCP server
 
-Add an entry to `config/apm/apm.yml`, which is symlinked to `~/.apm/apm.yml` and
-applied by `apm install -g` from `cookbooks/claude`. Skills land in
-`~/.config/claude/skills/`, MCP servers in `~/.config/claude/.claude.json`.
+Add an entry to `config/apm/apm.yml`, which is symlinked to `~/.apm/apm.yml` by
+`cookbooks/claude`. Follow the [deployment commands](../README.md#add-an-agent-skill-or-mcp-server)
+for the section you edited. Keep all three MCP targets in one invocation.
 
 ```yaml
 dependencies:
@@ -159,8 +160,8 @@ dependencies:
       args: [...]
 ```
 
-As with mise, edit the file by hand and then run bare `apm install -g`. Passing a
-package (`apm install -g <pkg>`) rewrites the manifest and shows up as a diff.
+Edit the manifest by hand. Passing a package to the global install command
+rewrites the tracked file. A bare global install can prune MCP registrations.
 
 Two failure modes are worth knowing, because **both fail silently and
 `apm install --dry-run` reports success in either case**:
@@ -170,14 +171,13 @@ Two failure modes are worth knowing, because **both fail silently and
 - A local path must be absolute or `~`-expanded. A relative path resolves
   against `~/.apm/` rather than the manifest, and fails the same silent way.
 
-After changing the manifest, count what actually landed in
-`~/.config/claude/skills/` rather than trusting the exit code.
+Check standalone skills in both `~/.config/claude/skills/` and `~/.agents/skills/`.
+For personal skills, check `~/.agents/plugins/personal-skills/skills/` and
+`~/.agents/skills/`. Run `bin/check-skill-parity` to compare deployed copies.
 
-Dependencies are intentionally unpinned, so `apm install -g` follows upstream.
-Use `apm outdated -g` to see drift and `apm update -g` to refresh. Pinning is
-possible (`#<tag>`) but `apm update` will then skip that entry, and a `#<sha>`
-pin also makes `apm outdated` report `unknown` — you lose any signal that an
-update exists.
+Preview upstream updates with `apm-lock -n`. Running `apm-lock` updates live
+skills and copies the resolved lockfile into the linked checkout. Review
+and commit the lockfile changes. Avoid SHA pins because they block updates.
 
 ### Adding a skill that cannot be named here
 
@@ -213,17 +213,14 @@ specific to one machine.
 | `config/mise/config.toml` | yes | Global tool list |
 | `~/.config/mise/conf.d/*.toml` | no | Machine-local tools, pinned versions, `[env]` secrets |
 | `config/apm/apm.yml` | yes | Skill and MCP declarations |
-| `~/.apm/apm.lock.yaml` | no | Resolved commits and deployment state |
+| `config/apm/apm.lock.yaml` | yes | Seed for new installations |
+| `~/.apm/apm.lock.yaml` | no | Live resolution and deployment state |
 
 mise reads `conf.d/*.toml` alongside `config.toml`, so local additions need no
 changes here and never risk being committed.
 
-The apm lockfile stays untracked on purpose. It is stable and holds no secrets,
-so committing it would be safe, but it only takes effect with
-`apm install --frozen`, which refuses to install whenever the lockfile and
-manifest disagree — every manifest edit would then have to be paired with a
-lock refresh before `./install.sh` could run. Reproducibility here is not worth
-that, given the manifest deliberately follows upstream.
+The Claude cookbook seeds the live lockfile only when missing. APM replaces
+that file during installation, so it must remain a separate copy.
 
 The same split applies generally:
 if a config file is rewritten by the tool that owns it, or holds credentials,
@@ -264,7 +261,7 @@ The following checks run automatically on commit:
 | pre-commit | JSON auto-formatting |
 | pre-commit | Executable files have shebangs |
 | pre-commit | No merge conflict markers |
-| pre-commit | No private keys |
+| pre-commit | Private key detection and Gitleaks scanning |
 | pre-commit | Large file guard (≤ 100 MB) |
 | commit-msg | Conventional Commits format (commitizen) |
 
