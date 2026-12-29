@@ -4,8 +4,6 @@ when 'darwin'
     not_if 'which opencode'
   end
 
-  include_cookbook 'headroom'
-
   # opencode reads its user-wide config from ~/.config/opencode/, not from
   # $HOME directly, so every dotfile here needs an explicit destination.
   opencode_config = "#{ENV['HOME']}/.config/opencode"

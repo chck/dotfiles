@@ -69,9 +69,16 @@ Ollama.app spawns its server as a child process, so `~/.zshrc` never reaches it;
 only the launchd user session does. `launchctl bootstrap` is guarded by
 `launchctl print`, and the app must be restarted before new values take effect.
 
-The Headroom agent keeps a shared proxy on `127.0.0.1:8787` for Claude Code,
-Codex and OpenCode. Keep OpenCode’s `x-headroom-base-url` pointed at local
-Ollama and its origin in the plist’s `HEADROOM_ALLOWED_BASE_URLS`.
+Use `with-headroom claude`, `with-headroom codex` or `with-headroom opencode`
+to route one session through the local proxy. The wrapper checks readiness
+before launching and exits if the proxy is down. OpenCode uses a private
+server and routes only Ollama through the proxy. Other providers keep their
+own endpoints. Keep Ollama's origin in the plist's `HEADROOM_ALLOWED_BASE_URLS`.
+
+For machines that applied the earlier proxy defaults, remove only the
+`env.ANTHROPIC_BASE_URL` and `openai_base_url` overrides pointing at
+`127.0.0.1:8787` from the live Claude and Codex settings. The merge preserves
+keys that are no longer managed. Check shell overrides as well.
 
 The symlink/copy distinction is the trap:
 

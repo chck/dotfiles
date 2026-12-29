@@ -11,10 +11,7 @@
       "package": "@opencode/ai/providers/openai-compatible",
       "name": "Ollama (local)",
       "settings": {
-        "baseURL": "http://127.0.0.1:8787/v1"
-      },
-      "headers": {
-        "x-headroom-base-url": "http://127.0.0.1:11434/v1"
+        "baseURL": "http://127.0.0.1:11434/v1"
       },
       "compatibility": {
         "maxTokensField": "max_tokens"

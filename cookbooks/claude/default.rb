@@ -20,8 +20,6 @@ when 'darwin'
     not_if 'mise exec -- claude --version >/dev/null 2>&1'
   end
 
-  include_cookbook 'headroom'
-
   # settings.json is read from ~/.config/claude/ (new path since Claude Code 1.x).
   # Claude Code writes machine-local values (autoMode, model, plugin state) into
   # whichever settings.json it loads, and there is no user-scope settings.local.json

@@ -1,6 +1,5 @@
 {
   "env": {
-    "ANTHROPIC_BASE_URL": "http://127.0.0.1:8787",
     "CLAUDE_MEM_SKIP_SHELL_RC": "1"
   },
   "permissions": {

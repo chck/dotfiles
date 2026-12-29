@@ -9,9 +9,6 @@
 # shadows mise's executable on PATH.
 check_for_update_on_startup = false
 
-# Preserve the built-in provider and ChatGPT login through the shared proxy.
-openai_base_url = "http://127.0.0.1:8787/v1"
-
 # Escalations out of the sandbox — a write outside the workspace, or the network
 # below — go to automatic review instead of stopping for a human. A rejected
 # action comes back to the agent with instructions to find a safer route and to
