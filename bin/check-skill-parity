@@ -15,6 +15,8 @@ for root in "$claude_dir/skills" "$personal"; do
     [ -f "$file" ] || continue
     dir=${file%/*}
     name=${dir##*/}
+    # APM normalizes the shared directory but retains the plugin directory.
+    if [ "$root" = "$personal" ] && [ "$name" = clean_gone ]; then name=clean-gone; fi
     if ! cmp -s "$file" "$shared/$name/SKILL.md"; then
       echo "$name missing or different in $shared" >&2
       failed=1
@@ -25,6 +27,7 @@ for file in "$shared"/*/SKILL.md; do
   [ -f "$file" ] || continue
   dir=${file%/*}
   name=${dir##*/}
+  if [ "$name" = clean-gone ] && [ -f "$personal/clean_gone/SKILL.md" ]; then continue; fi
   if [ ! -f "$claude_dir/skills/$name/SKILL.md" ] && [ ! -f "$personal/$name/SKILL.md" ]; then
     echo "$name missing from Claude skill directories" >&2
     failed=1
