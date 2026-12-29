@@ -28,28 +28,28 @@ when 'darwin'
   # - context7 is declared once in config/apm/apm.yml and written by
   #   cookbooks/codex (`apm install -g --only mcp --target claude,agy,codex`),
   #   which preserves unmanaged entries in mcp_config.json.
-  # - headroom and habitify are not in the apm MCP registry, and notion
-  #   resolves there to an unrelated token-file stdio package that blocks
-  #   non-interactive runs, so all three are registered with `agy mcp add`.
+  # - headroom is not in the apm MCP registry, and notion resolves there to an
+  #   unrelated token-file stdio package that blocks non-interactive runs, so
+  #   both are registered with `agy mcp add`.
+  # - habitify is deliberately omitted here: `mcp.habitify.me` delegates OAuth
+  #   to `account.habitify.me` and returns 404 for both path-scoped
+  #   `/.well-known/oauth-protected-resource/mcp` and
+  #   `/.well-known/oauth-authorization-server`, so Antigravity's built-in HTTP
+  #   MCP client fails `initialize` with `Unauthorized`. Claude and Codex cover it.
   # - Notion is added here for Antigravity only: Claude Code already connects
   #   through the claude.ai Notion account connector, and Codex exposes Notion
   #   through ChatGPT's codex_apps connector (`apps = true`), so adding a
   #   second MCP registration there would duplicate the server.
   # - OAuth runs per client: sign in once with `/mcp` in Antigravity for
-  #   habitify and notion; no token is stored in this repository.
+  #   notion; no token is stored in this repository.
   agy_mcp_config = "$HOME/.gemini/config/mcp_config.json"
 
   execute %q(mise exec -- agy mcp add headroom -- uvx --from 'headroom-ai[all]' headroom mcp serve) do
     not_if %(jq -e '.mcpServers.headroom.command == "uvx" and .mcpServers.headroom.args == ["--from", "headroom-ai[all]", "headroom", "mcp", "serve"]' "#{agy_mcp_config}" >/dev/null 2>&1)
   end
 
-  {
-    'habitify' => 'https://mcp.habitify.me/mcp',
-    'notion' => 'https://mcp.notion.com/mcp',
-  }.each do |server, url|
-    execute %(mise exec -- agy mcp add #{server} #{url}) do
-      not_if %(jq -e '(.mcpServers.#{server}.url // .mcpServers.#{server}.serverUrl) == "#{url}"' "#{agy_mcp_config}" >/dev/null 2>&1)
-    end
+  execute 'mise exec -- agy mcp add notion https://mcp.notion.com/mcp' do
+    not_if %(jq -e '(.mcpServers.notion.url // .mcpServers.notion.serverUrl) == "https://mcp.notion.com/mcp"' "#{agy_mcp_config}" >/dev/null 2>&1)
   end
 
   # Plugins in ~/.gemini/config/plugins/, aligned with Claude Code and Codex.

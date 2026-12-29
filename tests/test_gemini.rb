@@ -161,15 +161,15 @@ Dir.mktmpdir do |home|
   end
 
   mcp = JSON.parse(File.read("#{home}/.gemini/config/mcp_config.json")).fetch('mcpServers')
-  raise "Missing MCP servers: #{mcp.keys.sort.inspect}" unless mcp.keys.sort == %w[context7 habitify headroom notion]
+  raise "Missing MCP servers: #{mcp.keys.sort.inspect}" unless mcp.keys.sort == %w[context7 headroom notion]
 
   plugins = Dir.children("#{home}/.gemini/config/plugins").sort
   expected_plugins = %w[caveman claude-mem diagram-design skill-creator slack superpowers terraform]
   raise "Unexpected plugins: #{plugins.inspect}" unless plugins == expected_plugins
 
-  # Second pass: every guard skips idempotently, even when a server is disabled.
-  mcp['notion']['disabled'] = true
-  mcp['habitify'] = { 'url' => 'https://mcp.habitify.me/mcp' }
+  # Second pass: every guard skips idempotently, even when a server is disabled
+  # or uses `url` instead of `serverUrl`.
+  mcp['notion'] = { 'disabled' => true, 'url' => 'https://mcp.notion.com/mcp' }
   File.write("#{home}/.gemini/config/mcp_config.json", JSON.generate('mcpServers' => mcp))
 
   managed.each do |res|
