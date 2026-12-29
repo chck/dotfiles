@@ -83,8 +83,8 @@ src/app_name
 
 ## Verification
 - The pstack skills below set `disable-model-invocation: true`: the agent cannot
-  start them itself. Suggest the slash command to the user at the moment it applies,
-  and follow the skill once the user has run it
+  start them itself. Suggest `/name` in Claude Code or `$name` in Codex
+  (for example `$architect`), then wait for explicit invocation
 - Before non-trivial implementation, suggest `/architect` to sketch types,
   signatures and module layout first
 - When reviewing a diff, suggest `/blast-radius` on top of the `review` skill
@@ -99,6 +99,11 @@ src/app_name
 - Enable commit hooks: `pre-commit install`
 
 ## Tools
+- For a Slack channel digest, use the connected Slack search and history tools,
+  summarize decisions and open tasks with message links, and keep drafts local
+  unless explicitly asked to post. For a document summary, read the requested
+  file with the connected provider or local file tools and cite pages or sections.
+  Report unavailable content instead of inferring it from search snippets.
 - For HTTP requests and HTML extraction, ax is installed. Run `ax agent-context` to learn it — use it instead of curl + throwaway scripts
 - For interactive terminal browsing or an explicitly requested Kitesurf engine check, use `kitesurf` (`kitesurf --help`). It is experimental: its ANSI output is a terminal display, not structured page extraction, and CDP support is partial. Keep ax for HTTP/extraction and the existing browser skills for routine web automation.
 - Kitesurf display modes require a TTY, including `--mode=ansi`. Allocate a PTY with nonzero rows/columns and use `--seconds <n>` for bounded agent runs. Without a TTY, use `--no-display --seconds <n>` only for rendering measurements; it does not return page content. See `cookbooks/kitesurf/README.md` for the macOS PTY command.
