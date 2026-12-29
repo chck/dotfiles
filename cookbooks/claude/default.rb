@@ -92,19 +92,31 @@ when 'darwin'
     user node[:user]
     force true
   end
+  personal_skills = File.join(dotfiles_root, 'config/.claude/plugins/chck/plugins/personal-skills')
+  link File.expand_path('~/.apm/personal-skills') do
+    to personal_skills
+    user node[:user]
+  end
 
   # Seed the lock on a machine that has none, so a fresh Mac resolves every
   # dependency to the commit recorded in the repository instead of to the latest.
   # A copy and not a symlink: apm rewrites the lock by replacing the file, even on
   # a run that changes nothing, so a symlink would be swapped for a real file on
   # the first install and the repository copy would go stale unnoticed. For the
-  # same reason this never overwrites an existing lock. `apm-lock` (cookbooks/apm-lock)
+  # same reason the seed step skips an existing lock. `apm-lock` (cookbooks/apm-lock)
   # runs the update and copies the lock back to config/apm/apm.lock.yaml.
   apm_lock = File.join(dotfiles_root, 'config/apm/apm.lock.yaml')
 
   execute "cp #{apm_lock} ~/.apm/apm.lock.yaml" do
     only_if "test -f #{apm_lock}"
     not_if 'test -f ~/.apm/apm.lock.yaml'
+  end
+
+  # Preserve existing pins and migrate the local path and its ownership records.
+  old_package = '~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills'
+  execute 'migrate personal skills in the APM lock' do
+    command %Q(OLD_PACKAGE='#{old_package}' perl -pi -e 's|\\Q$ENV{OLD_PACKAGE}\\E|~/.apm/personal-skills|g' ~/.apm/apm.lock.yaml)
+    only_if "test ! -L ~/.apm/apm.lock.yaml && grep -Fq '#{old_package}' ~/.apm/apm.lock.yaml"
   end
 
   # Runs on every provision so newly declared skills are picked up. Goes through
