@@ -62,12 +62,25 @@ Search this repository instead — most of `$HOME`'s config originates here.
 | `execute` merge in `cookbooks/claude` | `config/.claude/settings.json` | `~/.config/claude/settings.json` | **merge tracked keys on every apply** |
 | `gh skill` in `cookbooks/private-skills` | `~/.config/dotfiles/private-skills` (untracked list) | `~/.config/claude/skills/<name>/` and `~/.agents/skills/<name>/` | **copy** |
 | Homebrew / cargo / `github_binary` | cookbook recipe | — | installs only |
-| LaunchAgent (`config/ollama/*.plist`) | tracked, symlinked | `~/Library/LaunchAgents/` | symlink + `launchctl bootstrap` |
+| LaunchAgent | `config/ollama/*.plist`, `config/headroom/*.plist` | `~/Library/LaunchAgents/` | symlink + `launchctl bootstrap` |
 
 A LaunchAgent is how a GUI app gets configuration it cannot read from the shell.
 Ollama.app spawns its server as a child process, so `~/.zshrc` never reaches it;
 only the launchd user session does. `launchctl bootstrap` is guarded by
 `launchctl print`, and the app must be restarted before new values take effect.
+
+Use `with-headroom claude`, `with-headroom codex` or `with-headroom opencode`
+to route one session through the local proxy. The wrapper checks readiness
+before launching and exits if the proxy is down. OpenCode uses a private
+server and routes only Ollama through the proxy. Other providers keep their
+own endpoints. Keep Ollama's origin in the plist's `HEADROOM_ALLOWED_BASE_URLS`.
+
+See [Orca terminal launch settings](cookbooks/headroom/README.md) for per-agent defaults.
+
+For machines that applied the earlier proxy defaults, remove only the
+`env.ANTHROPIC_BASE_URL` and `openai_base_url` overrides pointing at
+`127.0.0.1:8787` from the live Claude and Codex settings. The merge preserves
+keys that are no longer managed. Check shell overrides as well.
 
 The symlink/copy distinction is the trap:
 

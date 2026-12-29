@@ -60,6 +60,17 @@
   },
   "mcp": {
     "servers": {
+      "headroom": {
+        "type": "local",
+        "command": [
+          "{env:HOME}/.local/share/mise/shims/uvx",
+          "--from",
+          "headroom-ai[all]",
+          "headroom",
+          "mcp",
+          "serve"
+        ]
+      },
       "claude-mem": {
         "type": "local",
         "command": [
