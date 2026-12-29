@@ -1,0 +1,29 @@
+#!/bin/sh
+set -eu
+
+case "${1:-}" in
+  claude|codex|opencode) client=$1; shift ;;
+  *) echo "Usage: with-headroom {claude|codex|opencode} [args...]" >&2; exit 2 ;;
+esac
+
+if ! ax -f -m 2 --body http://127.0.0.1:8787/readyz |
+  jq -se '.[0].service == "headroom-proxy" and .[0].ready == true' >/dev/null; then
+  echo "Headroom unavailable. Check launchctl print gui/$(id -u)/local.headroom.proxy or run $client directly." >&2
+  exit 1
+fi
+
+case "$client" in
+  claude)
+    export ANTHROPIC_BASE_URL=http://127.0.0.1:8787
+    exec claude "$@" ;;
+  codex)
+    exec codex -c 'openai_base_url="http://127.0.0.1:8787/v1"' "$@" ;;
+  opencode)
+    # Apply the override to this private server's Ollama provider only.
+    empty='{}'
+    overlay=$(printf '%s\n' "${OPENCODE_CONFIG_CONTENT:-$empty}" | jq -ce '
+      .providers.ollama.settings.baseURL = "http://127.0.0.1:8787/v1" |
+      .providers.ollama.headers["x-headroom-base-url"] = "http://127.0.0.1:11434/v1"')
+    export OPENCODE_CONFIG_CONTENT="$overlay"
+    exec opencode --standalone "$@" ;;
+esac

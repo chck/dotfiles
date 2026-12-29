@@ -1,3 +1,5 @@
+include_cookbook 'rust'
+
 execute "cargo install tailspin" do
   not_if "which tspin"
 end

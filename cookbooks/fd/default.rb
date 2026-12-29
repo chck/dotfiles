@@ -1,3 +1,5 @@
+include_cookbook 'rust'
+
 execute "cargo install fd-find" do
   not_if "which fd"
 end
