@@ -64,10 +64,10 @@ case "${0##*/}" in
   opencode) test "$1" = --standalone || exit 1; shift
     echo "$OPENCODE_CONFIG_CONTENT" | jq -e '.providers.ollama | .settings.baseURL == "http://127.0.0.1:8787/v1" and .headers["x-headroom-base-url"] == "http://127.0.0.1:11434/v1"' >/dev/null || exit 1 ;;
 esac
-test "$#" = 1 && test "$1" = 'two words'
+test "$#" = 3 && test "$1" = '--model' && test "$2" = 'test-model' && test "$3" = 'two words'
 MOCK
   chmod +x "$HOME/$client"
-  READY=true ../../config/bin/with-headroom "$client" 'two words'
+  READY=true ../../config/bin/with-headroom "$client" --model test-model 'two words'
 done
 if READY=false ../../config/bin/with-headroom claude 'two words'; then exit 1; fi
 test "$(wc -l < "$HOME/calls")" -eq 3

@@ -75,6 +75,8 @@ before launching and exits if the proxy is down. OpenCode uses a private
 server and routes only Ollama through the proxy. Other providers keep their
 own endpoints. Keep Ollama's origin in the plist's `HEADROOM_ALLOWED_BASE_URLS`.
 
+See [Orca terminal launch settings](cookbooks/headroom/README.md) for per-agent defaults.
+
 For machines that applied the earlier proxy defaults, remove only the
 `env.ANTHROPIC_BASE_URL` and `openai_base_url` overrides pointing at
 `127.0.0.1:8787` from the live Claude and Codex settings. The merge preserves
