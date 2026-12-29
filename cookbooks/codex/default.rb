@@ -73,10 +73,7 @@ when 'darwin'
   # while the guard reports the plugin as present.
   codex_cli = %(CODEX_HOME="#{codex_config}" mise exec -- codex)
 
-  # The personal skill source is also a Claude Code marketplace plugin. Codex
-  # can consume the same package from a local marketplace, so the skill
-  # definitions stay in one place instead of being copied into a Codex-only
-  # tree. The apm deployment remains for other agents that use ~/.agents/skills.
+  # APM exposes personal skills in ~/.agents/skills. Keep this marketplace optional.
   codex_marketplace = File.join(dotfiles_root, 'config/.claude/plugins/chck')
   execute "#{codex_cli} plugin marketplace add #{codex_marketplace}" do
     not_if {
@@ -86,10 +83,12 @@ when 'darwin'
 
   # Query only the target marketplace: listing all plugins can wait on unrelated
   # remote catalogs, blocking every install guard and the rest of provisioning.
-  execute "#{codex_cli} plugin add personal-skills@chck" do
-    not_if {
-      `#{codex_cli} plugin list --marketplace chck 2>/dev/null`.include?('personal-skills@chck')
-    }
+  # The table includes "not installed" rows. Respect disabled installations.
+  install_plugin = lambda do |plugin|
+    marketplace = plugin.split('@').last
+    execute "#{codex_cli} plugin add #{plugin}" do
+      not_if %(#{codex_cli} plugin list --marketplace #{marketplace} --json | jq -e 'any(.installed[]; .pluginId == "#{plugin}")' >/dev/null)
+    end
   end
 
   # WakaTime's official Codex plugin records prompts and file-edit events while
@@ -100,11 +99,7 @@ when 'darwin'
     }
   end
 
-  execute "#{codex_cli} plugin add codex-cli-wakatime@wakatime" do
-    not_if {
-      `#{codex_cli} plugin list --marketplace wakatime 2>/dev/null`.include?('codex-cli-wakatime@wakatime')
-    }
-  end
+  install_plugin.call('codex-cli-wakatime@wakatime')
 
   # Diagram Design publishes a native Codex plugin with the same diagram
   # skills and commands as its Claude Code plugin.
@@ -114,11 +109,7 @@ when 'darwin'
     }
   end
 
-  execute "#{codex_cli} plugin add diagram-design@diagram-design" do
-    not_if {
-      `#{codex_cli} plugin list --marketplace diagram-design 2>/dev/null`.include?('diagram-design@diagram-design')
-    }
-  end
+  install_plugin.call('diagram-design@diagram-design')
 
   # Plugins Claude Code also runs, registered here so the same task finds the
   # same commands and skills whichever agent starts it. Codex reads a
@@ -147,20 +138,19 @@ when 'darwin'
     end
   end
 
+  # Codex bundles skill-creator. APM supplies the Git workflows because
+  # Codex does not discover the Claude plugin commands as skills.
+  unless File.exist?("#{codex_config}/plugins/cache/openai-curated-remote/superpowers/.codex-remote-plugin-install.json")
+    install_plugin.call('superpowers@claude-plugins-official')
+  end
+
   %w[
-    superpowers@claude-plugins-official
-    commit-commands@claude-plugins-official
-    skill-creator@claude-plugins-official
     slack@claude-plugins-official
     terraform@claude-plugins-official
     caveman@caveman
     token-saver@claude-community
   ].each do |plugin|
-    execute "#{codex_cli} plugin add #{plugin}" do
-      not_if {
-        `#{codex_cli} plugin list --marketplace #{plugin.split('@').last} 2>/dev/null`.include?(plugin)
-      }
-    end
+    install_plugin.call(plugin)
   end
 
   memory_sync = %(CODEX_HOME="#{codex_config}" mise exec -- sh "#{dotfiles_root}/cookbooks/codex/claude-mem.sh")

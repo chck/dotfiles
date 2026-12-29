@@ -1,0 +1,40 @@
+#!/bin/sh
+# Compare deployed Claude skill definitions with the shared Codex directory.
+set -eu
+claude_dir=${CLAUDE_CONFIG_DIR:-${XDG_CONFIG_HOME:-$HOME/.config}/claude}
+personal="$HOME/.agents/plugins/personal-skills/skills"
+shared="$HOME/.agents/skills"
+failed=0
+for root in "$claude_dir/skills" "$personal"; do
+  if [ ! -d "$root" ]; then
+    echo "Missing $root. Check APM deployment." >&2
+    failed=1
+    continue
+  fi
+  for file in "$root"/*/SKILL.md; do
+    [ -f "$file" ] || continue
+    dir=${file%/*}
+    name=${dir##*/}
+    if ! cmp -s "$file" "$shared/$name/SKILL.md"; then
+      echo "$name missing or different in $shared" >&2
+      failed=1
+    fi
+  done
+done
+for file in "$shared"/*/SKILL.md; do
+  [ -f "$file" ] || continue
+  dir=${file%/*}
+  name=${dir##*/}
+  if [ ! -f "$claude_dir/skills/$name/SKILL.md" ] && [ ! -f "$personal/$name/SKILL.md" ]; then
+    echo "$name missing from Claude skill directories" >&2
+    failed=1
+  fi
+done
+for plugin in diagram-design@diagram-design caveman@caveman slack@claude-plugins-official; do
+  inventory=$(codex plugin list --marketplace "${plugin#*@}" --json)
+  if ! printf '%s\n' "$inventory" | jq -e --arg id "$plugin" 'any(.installed[]; .pluginId == $id and .enabled)' >/dev/null; then
+    echo "Check $plugin in ${CODEX_HOME:-$HOME/.codex}" >&2
+    failed=1
+  fi
+done
+exit "$failed"
