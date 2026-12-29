@@ -1,9 +1,10 @@
 case node[:platform]
 when 'darwin'
-  include_cookbook 'headroom'
   execute 'brew install opencode' do
     not_if 'which opencode'
   end
+
+  include_cookbook 'headroom'
 
   # opencode reads its user-wide config from ~/.config/opencode/, not from
   # $HOME directly, so every dotfile here needs an explicit destination.
