@@ -1,0 +1,34 @@
+name: Dotfiles checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v6
+      - name: Check configuration syntax with repository exclusions
+        run: |
+          for hook in check-json check-toml check-yaml; do
+            uvx pre-commit run "$hook" --all-files
+          done
+      - name: Check recipes and run regression tests
+        run: |
+          for file in roles/*/default.rb cookbooks/*/default.rb; do
+            ruby -c "$file" >/dev/null
+          done
+          for test in tests/test_*.rb; do ruby "$test"; done
+          shopt -s nullglob
+          for test in tests/test_*.sh; do sh "$test"; done
+      - name: Test Codex configuration sync
+        working-directory: cookbooks/codex/config-sync
+        run: uv run --locked pytest -q
