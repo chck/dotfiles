@@ -5,14 +5,17 @@ claude_dir=${CLAUDE_CONFIG_DIR:-${XDG_CONFIG_HOME:-$HOME/.config}/claude}
 personal="$HOME/.agents/plugins/personal-skills/skills"
 shared="$HOME/.agents/skills"
 failed=0
-for root in "$claude_dir/skills" "$personal"; do
+for root in "$claude_dir/skills" "$personal" "$shared"; do
   if [ ! -d "$root" ]; then
     echo "Missing $root. Check APM deployment." >&2
     failed=1
     continue
   fi
+  populated=0
   for file in "$root"/*/SKILL.md; do
     [ -f "$file" ] || continue
+    populated=1
+    [ "$root" != "$shared" ] || break
     dir=${file%/*}
     name=${dir##*/}
     # APM normalizes the shared directory but retains the plugin directory.
@@ -22,6 +25,10 @@ for root in "$claude_dir/skills" "$personal"; do
       failed=1
     fi
   done
+  if [ "$populated" = 0 ]; then
+    echo "No skills in $root. Check APM deployment." >&2
+    failed=1
+  fi
 done
 for file in "$shared"/*/SKILL.md; do
   [ -f "$file" ] || continue

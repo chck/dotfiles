@@ -172,7 +172,7 @@ dependencies:
     .config/claude/skills/work-digest/SKILL.md: sha256:03e383bb9a4c1fc82391cc56f01c92a3314718d37203e42fbb55ba6f57f99491
     .config/claude/skills/work-digest/scripts/collect.sh: sha256:ed10baf54692f0ff1cb8a2c204c1d6b7521e866cd0d212811c1db79db36a6241
   source: local
-  local_path: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  local_path: ~/.apm/personal-skills
 - repo_url: anthropics/skills
   name: frontend-design
   host: github.com
@@ -1102,8 +1102,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: null
 - kind: project-relative
   target: agent-skills
@@ -1111,8 +1111,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:89f9b4fd6ada5428498ca07fbf44ac5fe743f78584a73378b27d14d10d8dbe28
 - kind: project-relative
   target: agent-skills
@@ -1282,8 +1282,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: null
 - kind: project-relative
   target: agent-skills
@@ -1291,8 +1291,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:ccebb3c290b3eda1f639161ec2e2e8a96c77ecd1a8aa55892ca34be88d1faf42
 - kind: project-relative
   target: agent-skills
@@ -1750,8 +1750,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: null
 - kind: project-relative
   target: agent-skills
@@ -1759,8 +1759,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:7c075e5cd5bf134677e7e60f763f8c79d5fa5fa68e8fdfad602ba29729f2d1a9
 - kind: project-relative
   target: agent-skills
@@ -1858,8 +1858,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: null
 - kind: project-relative
   target: agent-skills
@@ -1867,8 +1867,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:c1b0b5bb6d2f3436620e7e665abb3836b345b15df32f4ecc0a3d93f75e7c074f
 - kind: project-relative
   target: agent-skills
@@ -1876,8 +1876,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: null
 - kind: project-relative
   target: agent-skills
@@ -1885,8 +1885,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:663bbde451a2b1e9cd4d156dcd1cb64e8796ee55a863b7bcdb786a59c4b4fb1c
 - kind: project-relative
   target: agent-skills
@@ -1966,8 +1966,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: null
 - kind: project-relative
   target: agent-skills
@@ -1975,8 +1975,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:278852a3eb9a766ddc7f551958f4cc2177db8da32f94b6e9f7cc718e14fb6da9
 - kind: project-relative
   target: agent-skills
@@ -1984,8 +1984,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:689c5e27da70fd0ef808b03dda55d0f1db323e1fe616ff1da5f160ce1497fc68
 - kind: project-relative
   target: agent-skills
@@ -1993,8 +1993,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:243f48d6630d5bad51df30ba71b1bf02e72d187bd7524a2f9f467f420acfb504
 - kind: project-relative
   target: agent-skills
@@ -2002,8 +2002,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:decdca684c528d887bdc42646e5c4f5327236f8d9cfc13a50174068e82855066
 - kind: project-relative
   target: agent-skills
@@ -2011,8 +2011,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:e02e27792e08cb6b5455c1080c9e792232c760c40645aab58fec0455bff4be06
 - kind: project-relative
   target: agent-skills
@@ -2020,8 +2020,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:bc3f644c5d2ac0507f0f09d6113b89306ac5bec0d6d11fb7ed05030f30d1da23
 - kind: project-relative
   target: agent-skills
@@ -2029,8 +2029,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:d6f73d86584a2dd0f34e7457fc5406da763dd8ccb39d903c202448ffa8fbd648
 - kind: project-relative
   target: agent-skills
@@ -2038,8 +2038,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:ebcb38b691e8dd5a84d89929223db0953ecdced662bdb9a66d498ca5e869e940
 - kind: project-relative
   target: agent-skills
@@ -2047,8 +2047,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:11a9db6addbdbbb2cbb350e3daf1acc01bab227c8f626de1577093c24363ae74
 - kind: project-relative
   target: agent-skills
@@ -2056,8 +2056,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:2b4fb0a5050eaa513cba54ba55acb14f1e08d9af412d813dc173210626b8cb05
 - kind: project-relative
   target: agent-skills
@@ -2065,8 +2065,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:046d775d8d6fc8ca0e83d6d647144f16049cc4292dd5a0b27893d3ae3cb30fad
 - kind: project-relative
   target: agent-skills
@@ -2074,8 +2074,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:2cb0c315b13ad49cdd58faa5327331c90454cfaf31890ce42b934ed1fd08b419
 - kind: project-relative
   target: agent-skills
@@ -2083,8 +2083,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:fb75503c25efeb6b381b4fee11b0e6726091ccb25068d648573b0862d492a379
 - kind: project-relative
   target: agent-skills
@@ -2092,8 +2092,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:f30500cb4714323cbc59ac81c38a1638323e94b7848e85172f0102a83d94eaa5
 - kind: project-relative
   target: agent-skills
@@ -2101,8 +2101,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:c00aace4e66281ab265b5d722b03d1737f7eb71a5c7ced79d78df5dd6904a82b
 - kind: project-relative
   target: agent-skills
@@ -2209,8 +2209,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: null
 - kind: project-relative
   target: agent-skills
@@ -2218,8 +2218,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:0a526a46c122de5eae80efa9db36783f5d36fed76644618cd591ee22798b0794
 - kind: project-relative
   target: agent-skills
@@ -2227,8 +2227,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: null
 - kind: project-relative
   target: agent-skills
@@ -2236,8 +2236,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:ed69db9c32880345f5e5d1c755414561c2d15849ee8178e1ac37cbb3cb925f20
 - kind: project-relative
   target: agent-skills
@@ -2245,8 +2245,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:6a5d3c6140e3332e625cd457a9a9bdd7fcb60a1723eccd2d0f743016405c95a2
 - kind: project-relative
   target: agent-skills
@@ -2254,8 +2254,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:385632d6df6128e1e5f39901a637ed5ab7769f64eeddcbd0b84d68d174bc95c5
 - kind: project-relative
   target: agent-skills
@@ -2308,8 +2308,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: null
 - kind: project-relative
   target: agent-skills
@@ -2317,8 +2317,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:bb2431a0bebadc21c593e0b8af63e04ea25acf681be2b05f31ae4d07e8d9b0c2
 - kind: project-relative
   target: agent-skills
@@ -2326,8 +2326,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:3ce302ecd8cf218a04fb8e0ac0665e3bd2db561b3129432bef6a0631c68ecf76
 - kind: project-relative
   target: agent-skills
@@ -2452,8 +2452,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: null
 - kind: project-relative
   target: agent-skills
@@ -2461,8 +2461,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:03e383bb9a4c1fc82391cc56f01c92a3314718d37203e42fbb55ba6f57f99491
 - kind: project-relative
   target: agent-skills
@@ -2470,8 +2470,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:ed10baf54692f0ff1cb8a2c204c1d6b7521e866cd0d212811c1db79db36a6241
 - kind: project-relative
   target: claude
@@ -2479,8 +2479,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: null
 - kind: project-relative
   target: claude
@@ -2488,8 +2488,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:89f9b4fd6ada5428498ca07fbf44ac5fe743f78584a73378b27d14d10d8dbe28
 - kind: project-relative
   target: claude
@@ -2659,8 +2659,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: null
 - kind: project-relative
   target: claude
@@ -2668,8 +2668,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:ccebb3c290b3eda1f639161ec2e2e8a96c77ecd1a8aa55892ca34be88d1faf42
 - kind: project-relative
   target: claude
@@ -3136,8 +3136,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: null
 - kind: project-relative
   target: claude
@@ -3145,8 +3145,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:7c075e5cd5bf134677e7e60f763f8c79d5fa5fa68e8fdfad602ba29729f2d1a9
 - kind: project-relative
   target: claude
@@ -3244,8 +3244,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: null
 - kind: project-relative
   target: claude
@@ -3253,8 +3253,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:c1b0b5bb6d2f3436620e7e665abb3836b345b15df32f4ecc0a3d93f75e7c074f
 - kind: project-relative
   target: claude
@@ -3262,8 +3262,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: null
 - kind: project-relative
   target: claude
@@ -3271,8 +3271,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:663bbde451a2b1e9cd4d156dcd1cb64e8796ee55a863b7bcdb786a59c4b4fb1c
 - kind: project-relative
   target: claude
@@ -3352,8 +3352,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: null
 - kind: project-relative
   target: claude
@@ -3361,8 +3361,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:226ab60dfc543523325b6e91419fe6d8c352924d84a2ea766ecdb53ba0acf754
 - kind: project-relative
   target: claude
@@ -3370,8 +3370,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:86198eb7aea057eba2fc1ca015e317f07cb86e98f13fbcc744178f0c85bec557
 - kind: project-relative
   target: claude
@@ -3379,8 +3379,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:bf9755249b03cd631cdd808faaf4b98df35a3f840020f3e4f076d819aef116bb
 - kind: project-relative
   target: claude
@@ -3388,8 +3388,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:bc3f644c5d2ac0507f0f09d6113b89306ac5bec0d6d11fb7ed05030f30d1da23
 - kind: project-relative
   target: claude
@@ -3397,8 +3397,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:4f5b71cfcdb3246e2dfb802a9db2fdac33a240b596c9cd8c4dcf3769028c46ef
 - kind: project-relative
   target: claude
@@ -3406,8 +3406,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:ebcb38b691e8dd5a84d89929223db0953ecdced662bdb9a66d498ca5e869e940
 - kind: project-relative
   target: claude
@@ -3415,8 +3415,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:11a9db6addbdbbb2cbb350e3daf1acc01bab227c8f626de1577093c24363ae74
 - kind: project-relative
   target: claude
@@ -3424,8 +3424,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:dc2792f19880e8fb8c5adcf101a0b1cd551d54e78777ad4eec34959417aee82e
 - kind: project-relative
   target: claude
@@ -3433,8 +3433,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:046d775d8d6fc8ca0e83d6d647144f16049cc4292dd5a0b27893d3ae3cb30fad
 - kind: project-relative
   target: claude
@@ -3442,8 +3442,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:2cb0c315b13ad49cdd58faa5327331c90454cfaf31890ce42b934ed1fd08b419
 - kind: project-relative
   target: claude
@@ -3451,8 +3451,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:536968590709d5a411506e1ec52c245e1f28e5803acd6ef320a48d43379f2e91
 - kind: project-relative
   target: claude
@@ -3460,8 +3460,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: null
 - kind: project-relative
   target: claude
@@ -3469,8 +3469,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:278852a3eb9a766ddc7f551958f4cc2177db8da32f94b6e9f7cc718e14fb6da9
 - kind: project-relative
   target: claude
@@ -3478,8 +3478,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:689c5e27da70fd0ef808b03dda55d0f1db323e1fe616ff1da5f160ce1497fc68
 - kind: project-relative
   target: claude
@@ -3487,8 +3487,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:243f48d6630d5bad51df30ba71b1bf02e72d187bd7524a2f9f467f420acfb504
 - kind: project-relative
   target: claude
@@ -3496,8 +3496,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:decdca684c528d887bdc42646e5c4f5327236f8d9cfc13a50174068e82855066
 - kind: project-relative
   target: claude
@@ -3505,8 +3505,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:f5fdb0f858fde1b67bc1a2cb3b3ece07fb84e245729a12fccbb16db1b50c9cd9
 - kind: project-relative
   target: claude
@@ -3514,8 +3514,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:779789b0ba9752c5964ef56e2d1d3bf22b770b91b8ada12a584efb5821052391
 - kind: project-relative
   target: claude
@@ -3523,8 +3523,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:d68205c75888fafc1c732977646d2450f139a7b11261db0595c506af6b6439c7
 - kind: project-relative
   target: claude
@@ -3532,8 +3532,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:b41ab2842c2fb6e392ba5a830b834e34a7e74d31bc5d321dcee323e212f6448c
 - kind: project-relative
   target: claude
@@ -3541,8 +3541,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:e02e27792e08cb6b5455c1080c9e792232c760c40645aab58fec0455bff4be06
 - kind: project-relative
   target: claude
@@ -3550,8 +3550,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:bc3f644c5d2ac0507f0f09d6113b89306ac5bec0d6d11fb7ed05030f30d1da23
 - kind: project-relative
   target: claude
@@ -3559,8 +3559,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:d6f73d86584a2dd0f34e7457fc5406da763dd8ccb39d903c202448ffa8fbd648
 - kind: project-relative
   target: claude
@@ -3568,8 +3568,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:ebcb38b691e8dd5a84d89929223db0953ecdced662bdb9a66d498ca5e869e940
 - kind: project-relative
   target: claude
@@ -3577,8 +3577,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:11a9db6addbdbbb2cbb350e3daf1acc01bab227c8f626de1577093c24363ae74
 - kind: project-relative
   target: claude
@@ -3586,8 +3586,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:2b4fb0a5050eaa513cba54ba55acb14f1e08d9af412d813dc173210626b8cb05
 - kind: project-relative
   target: claude
@@ -3595,8 +3595,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:046d775d8d6fc8ca0e83d6d647144f16049cc4292dd5a0b27893d3ae3cb30fad
 - kind: project-relative
   target: claude
@@ -3604,8 +3604,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:2cb0c315b13ad49cdd58faa5327331c90454cfaf31890ce42b934ed1fd08b419
 - kind: project-relative
   target: claude
@@ -3613,8 +3613,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:fb75503c25efeb6b381b4fee11b0e6726091ccb25068d648573b0862d492a379
 - kind: project-relative
   target: claude
@@ -3622,8 +3622,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:f30500cb4714323cbc59ac81c38a1638323e94b7848e85172f0102a83d94eaa5
 - kind: project-relative
   target: claude
@@ -3631,8 +3631,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:c00aace4e66281ab265b5d722b03d1737f7eb71a5c7ced79d78df5dd6904a82b
 - kind: project-relative
   target: claude
@@ -3739,8 +3739,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: null
 - kind: project-relative
   target: claude
@@ -3748,8 +3748,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:0a526a46c122de5eae80efa9db36783f5d36fed76644618cd591ee22798b0794
 - kind: project-relative
   target: claude
@@ -3757,8 +3757,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: null
 - kind: project-relative
   target: claude
@@ -3766,8 +3766,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:ed69db9c32880345f5e5d1c755414561c2d15849ee8178e1ac37cbb3cb925f20
 - kind: project-relative
   target: claude
@@ -3775,8 +3775,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:6a5d3c6140e3332e625cd457a9a9bdd7fcb60a1723eccd2d0f743016405c95a2
 - kind: project-relative
   target: claude
@@ -3784,8 +3784,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:385632d6df6128e1e5f39901a637ed5ab7769f64eeddcbd0b84d68d174bc95c5
 - kind: project-relative
   target: claude
@@ -3838,8 +3838,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: null
 - kind: project-relative
   target: claude
@@ -3847,8 +3847,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:bb2431a0bebadc21c593e0b8af63e04ea25acf681be2b05f31ae4d07e8d9b0c2
 - kind: project-relative
   target: claude
@@ -3856,8 +3856,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:3ce302ecd8cf218a04fb8e0ac0665e3bd2db561b3129432bef6a0631c68ecf76
 - kind: project-relative
   target: claude
@@ -3982,8 +3982,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: null
 - kind: project-relative
   target: claude
@@ -3991,8 +3991,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:03e383bb9a4c1fc82391cc56f01c92a3314718d37203e42fbb55ba6f57f99491
 - kind: project-relative
   target: claude
@@ -4000,8 +4000,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
-  active_owner: ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+  - ~/.apm/personal-skills
+  active_owner: ~/.apm/personal-skills
   content_hash: sha256:ed10baf54692f0ff1cb8a2c204c1d6b7521e866cd0d212811c1db79db36a6241
 - kind: uri
   target: mcp

@@ -40,12 +40,8 @@ targets:
   - agent-skills
 dependencies:
   apm:
-    # First-party skills, kept in this repo. The path must be absolute or
-    # tilde-expanded: a relative path is resolved against ~/.apm/ rather than
-    # this file, and apm then silently installs nothing (`apm install --dry-run`
-    # reports it as installable either way, so it will not catch the mistake).
-    # The ghq layout makes this path reproducible across machines.
-    - ~/Works/github.com/chck/dotfiles/config/.claude/plugins/chck/plugins/personal-skills
+    # cookbooks/claude links the package here from the current checkout.
+    - ~/.apm/personal-skills
     # ibelick/skills — design-engineer skills (MIT)
     - ibelick/skills/skills/baseline-ui
     - ibelick/skills/skills/create-design-md
